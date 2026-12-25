@@ -2,12 +2,13 @@
 <html lang="en">
 <meta charset="utf-8">
 <meta name="anchor-online" content="device">
+<link rel="preload" href="./lot/65d18a5a6a6445d97d50.jpg" as="image" fetchpriority="high">
 <meta name="robots" content="noindex,nofollow">
 <link rel="icon" href="./favicon.svg">
 <link rel="apple-touch-icon" href="./touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
-<link rel="preload" href="./lot/52b5b2c2bb3aa23d3dcc.js" as="script">
+<link rel="preload" href="./lot/44f0f44980d80404b160.js" as="script">
 <meta name="description" content="Defend the red car through 10 waves of alien invaders. Play on your phone, tablet or computer.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#162928">
@@ -17,6 +18,7 @@
 html,body,main{width:100%;height:100%;margin:0;overflow:hidden}
 body{background:#17201f;color:#fff;font:500 15px/1.4 "SF Pro Display","PingFang SC","Microsoft YaHei",system-ui,sans-serif;user-select:none;-webkit-user-select:none;overscroll-behavior:none;font-variant-numeric:tabular-nums}
 [hidden]{display:none!important}canvas,#pins,#vignette,#hurt{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none}
+#iris{position:absolute;inset:0;background:#051117;opacity:0;pointer-events:none}
 #world{cursor:grab}#world:active{cursor:grabbing}
 #vignette{background:linear-gradient(180deg,rgba(7,18,25,.32),transparent 19%,transparent 68%,rgba(4,9,15,.44)),radial-gradient(ellipse at 50% 40%,transparent 52%,rgba(5,11,13,.15));pointer-events:none}
 #hurt{pointer-events:none;background:radial-gradient(ellipse,transparent 35%,#ff4617a3);opacity:0}
@@ -483,19 +485,14 @@ h1,h2,h3,p{margin:0}#dialog h2{font-size:26px;line-height:1.35;letter-spacing:.0
  .triumph{padding:0 2px}
 }
 /* Patrol controls share the garage and remain reachable with both thumbs. */
-.sheet .demo{background:#ffce7130;color:#ffe4a7;gap:5px;font-size:13px;min-height:44px;padding:0 13px;border:1px solid #ffd59144}
 .sheet .maxed{display:flex;justify-content:center;text-align:center}
 .sheet #morph{background:#70f8da20;border-color:#77eedc70}
-#stages.drill{border-color:#ffcc7f8a;color:#ffe3a8}
-#stages.drill #steps{visibility:hidden}
-#stages.drill strong{color:#ffdf9c}
 .cars button small{font-size:11px;font-weight:450;color:#d7e1e3}
 .cars button.mine small{color:var(--ice)}
 #stance{right:calc(var(--end) + 52px);width:86px;min-height:44px;font-size:13px;color:var(--ice);font-weight:700;border-radius:24px}
 .mechPilot #stance{right:var(--end);color:var(--gold)}
 .mechPilot #vignette{box-shadow:inset 0 0 54px #002331de,inset 0 1px 0 #9bffed75}
 @media(max-width:760px),(max-height:510px){
- .sheet .demo{font-size:12px;padding:0 10px}
  .sheet .grow{min-width:0}
  .sheet h3 small{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;line-height:1.7}
  .cars button{padding:5px 0;gap:1px}
@@ -660,7 +657,6 @@ html[lang="en"] #story{letter-spacing:.015em;max-width:calc(100vw - 500px)}
  #dialog.settings #automatic{height:38px}
 }
 
-
 /* Match the score chip and battle report, including the compact landscape HUD. */
 #game #tally{pointer-events:auto;cursor:pointer}
 #game #tally:disabled{opacity:1;pointer-events:none}
@@ -795,11 +791,270 @@ html[lang="en"] #story{letter-spacing:.015em;max-width:calc(100vw - 500px)}
 @media(max-width:768px) and (orientation:portrait){
  #rankScope{letter-spacing:0}
 }
+
+/* Title screen / game-rendered plate. The charge readout and the next action
+   stay inside the cutouts on phones, even in very short landscape viewports. */
+#arrival,#lesson,#entryTools{
+ --gutter:max(env(safe-area-inset-left,0px) + 14px,clamp(22px,5.65vw,138px));
+ --rim:max(env(safe-area-inset-top,0px) + 10px,clamp(14px,5.44dvh,66px));
+ --foot:max(env(safe-area-inset-bottom,0px) + 10px,clamp(17px,5.75dvh,76px));
+ --mono:ui-monospace,"SFMono-Regular",Consolas,"Liberation Mono",monospace;
+ color:#f9fcff;isolation:isolate;touch-action:none
+}
+#arrival,#lesson{position:fixed;inset:0;z-index:15;overflow:hidden}
+#arrival{background:#0a1b23;display:flex;align-items:center;padding-left:var(--gutter)}
+#arrival .poster,#arrival:before,#arrival:after{position:absolute;inset:0;content:"";pointer-events:none}
+#arrival .poster{
+ --cover-image:url('./lot/65d18a5a6a6445d97d50.jpg');
+ background:linear-gradient(90deg,#05131cea 0%,#06171fd9 23%,#09162180 38%,#02162006 57%,transparent 100%),
+ radial-gradient(ellipse at 69% 51%,transparent 36%,#010b174f 82%),
+ var(--cover-image) 61% 46%/cover no-repeat;
+ z-index:-3
+}
+#arrival:before{background:linear-gradient(180deg,#04121ba1,transparent 21%,transparent 74%,#010b15a6);z-index:-2}
+#arrival:after{background:linear-gradient(107deg,#09172440 33%,transparent 33.1%,transparent 34.2%,#0d202937 34.3%,transparent 44%);z-index:-1}
+#arrival .plug,#entryTools,.lessonHead{position:fixed;top:var(--rim);display:flex;align-items:center}
+#arrival .plug{gap:10px;left:var(--gutter);color:#f3f9fdcf;letter-spacing:.1em;font:600 clamp(10px,1vw,14px) var(--mono);height:44px}
+#arrival .plug svg{width:31px;color:var(--ice)}
+#arrival .plug b{font-weight:650;font-size:1.18em;color:var(--ice);letter-spacing:.035em}
+#arrival .plug i{height:13px;width:1px;background:#e6f5fa54;margin:0 4px}
+.launch{width:min(40.5vw,860px);margin-top:6.2dvh;text-shadow:0 2px 20px #0006}
+.launch .kicker,.lessonHead{display:flex;gap:13px;align-items:center;font:700 clamp(11px,.985vw,18px) var(--mono);letter-spacing:.212em;color:#bbfff1}
+.launch .kicker i,.lessonHead i{display:inline-block;width:2.3em;height:3px;background:var(--ice);transform:skew(-32deg)}
+#gameTitle{line-height:1;margin:clamp(12px,2.75dvh,42px) 0 clamp(8px,1.24dvh,20px) -.241vw}
+#gameTitle svg{width:100%;display:block;filter:drop-shadow(0 4px 8px #020a1285)}
+#gameTitle .hanMark,html:lang(zh) #gameTitle .latinMark{display:none}
+html:lang(zh) #gameTitle .hanMark{display:inline}
+.launch h2{font-weight:770;font-size:clamp(22px,min(2.62vw,5.12dvh),53px);letter-spacing:-.026em;line-height:1.19;color:#fff}
+.launch p{max-width:min(31vw,33em);font-size:clamp(14px,min(1.32vw,2.58dvh),25px);font-weight:450;line-height:1.54;color:#e1ecf1;margin-top:clamp(10px,1.65dvh,24px);text-wrap:pretty}
+html:lang(zh) .launch p{letter-spacing:.029em;line-height:1.71}
+#arrival #load,#launchActions{position:static;background:none;backdrop-filter:none;text-align:left;min-height:57px;margin-top:clamp(21px,4.72dvh,72px)}
+#arrival #load{display:block}
+#arrival #loading{margin:0;font:500 clamp(12px,1.03vw,17px) var(--mono);max-width:36em;line-height:1.5}
+#arrival #progress{margin:14px 0;width:min(284px,74%)}
+#launchActions,.lessonActions{display:flex;align-items:center;gap:clamp(16px,2.31vw,41px)}
+#launchActions button,#lesson .lessonActions button,#entryTools button{font-size:clamp(14px,1.24vw,21px);font-weight:640;letter-spacing:0;height:clamp(50px,7.18dvh,76px);gap:10px;line-height:1.12}
+#launchActions button{font-size:clamp(15px,1.295vw,23px)}
+#launchActions button:first-child,#launchActions.returning #skipIntro,#lessonNext{
+ color:#082426;background:linear-gradient(116deg,#bcfff2 5%,#84f5db 100%);height:clamp(53px,7.46dvh,76px);
+ clip-path:polygon(13px 0,100% 0,100% calc(100% - 13px),calc(100% - 13px) 100%,0 100%,0 13px);
+ padding:0 clamp(20px,1.971vw,43px)
+}
+#launchActions.returning #skipIntro{order:-1}
+#launchActions.returning #briefing{background:none;color:#fff;padding:0;clip-path:none}
+#launchActions button:hover,#lessonNext:hover{filter:brightness(1.11)}
+#launchActions #briefing span{opacity:.78;font:.852em var(--mono);letter-spacing:0}
+#launchActions b{font-weight:700}
+#launchActions svg{display:block;width:1.125em;height:1.125em}
+#launchActions #briefing svg{width:.81em}
+#launchActions #skipIntro:hover span{transform:translateX(4px)}
+#launchActions #skipIntro span{transition:transform .25s}
+#entryTools{z-index:17;right:max(env(safe-area-inset-right,0px) + 11px,4.15vw);gap:9px}
+#entryTools button,#lessonPause{
+ min-width:44px;height:44px;border:1px solid #e2f5f44a;border-radius:50%;padding:0;
+ color:#fbffff;background:#0618209c;backdrop-filter:blur(9px)
+}
+#entryTools #introLanguage,#entryTools #lessonSkip{border-radius:26px;padding:0 18px;gap:6px;font-size:14px}
+#entryTools #lessonSkip{border-color:transparent;background:#05121ac7}
+#entryTools button svg,.lessonActions button svg{display:block;width:21px;height:21px}
+#entryTools button:hover,#lessonPause:hover{background:#253c41ed}
+#launchActions button:focus-visible,#lessonNext:focus-visible{outline:3px solid white;outline-offset:-6px}
+#lesson{pointer-events:auto;--gutter:max(env(safe-area-inset-left) + 15px,4.2vw)}
+#game.touring>:not(#world):not(#vignette){display:none!important}
+#game.touring.inside #hud{display:block!important}
+#lesson .frameGlow{position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,#04121ae6 0%,transparent 21%,transparent 54%,#040d16c4 80%,#050e17f5 100%)}
+.lessonHead{height:44px;left:var(--gutter);font-size:clamp(11px,1.21vw,18px);text-shadow:0 1px 4px #000;letter-spacing:.134em}
+#lessonPart{color:#fff;font-weight:500;letter-spacing:.02em}
+#lesson footer{position:absolute;bottom:calc(var(--foot) + 14px);left:var(--gutter);right:max(env(safe-area-inset-right) + 14px,4.15vw);display:flex;gap:2.2vw;align-items:flex-end;justify-content:space-between}
+#instructions{max-width:49em;text-shadow:0 2px 9px #021019}
+#lessonCaption{font-size:clamp(13px,1.12vw,22px);color:#9ef7df;font-weight:570;letter-spacing:.011em;line-height:1.4;min-height:1.4em}
+#lessonTitle{font-size:clamp(25px,min(3.41vw,5.6dvh),58px);letter-spacing:-.03em;line-height:1.22;margin:.26em 0 .21em}
+#lessonTip{font-size:clamp(15px,min(1.42vw,2.6dvh),27px);font-weight:500;color:#f1f5f9;line-height:1.46;text-wrap:pretty}
+.lessonActions{gap:13px;flex-shrink:0}
+#lesson .lessonActions button{height:clamp(46px,6.6dvh,62px)}
+#lesson #lessonPause{aspect-ratio:1;border-color:#daf5f58f}
+#lessonNext{min-width:8.43em}
+.lessonTrack{position:absolute;bottom:var(--foot);left:var(--gutter);right:max(env(safe-area-inset-right) + 15px,4.15vw);display:flex;gap:6px}
+.lessonTrack i{flex:1;height:3px;background:#d6f7ff4a;position:relative}
+.lessonTrack i:after{content:"";inset:0;position:absolute;background:var(--ice);transform-origin:left;transform:scaleX(var(--watched,0))}
+#lessonPointer{position:absolute;display:flex;flex-direction:column;align-items:center;transform:translate(-50%,-100%);filter:drop-shadow(0 2px 6px #091826b0)}
+#lessonPointer b{order:-1;background:#071b24e0;border:1px solid #a4fff5c2;border-radius:24px;padding:7px 15px;color:var(--ice);font-size:clamp(13px,1.15vw,20px);white-space:nowrap}
+#lessonPointer span{width:1px;height:clamp(22px,6dvh,84px);background:currentColor;color:var(--ice);position:relative}
+#lessonPointer span:after{content:"";position:absolute;left:-5.5px;bottom:-3px;width:11px;height:11px;border:2px solid #fff;border-radius:50%;background:#86fced;box-shadow:0 0 0 6px #6fffe34f,0 0 28px 8px #4ff9d371}
+#lessonPointer.enemy b{color:#ffd0a9;border-color:#ff9757}
+#lessonPointer.enemy span{color:#ff9858}
+#lessonPointer.enemy span:after{background:#ff7430;box-shadow:0 0 0 6px #ff8b4570,0 0 30px 8px #ff7b475d}
+#lessonPointer.aim{transform:translate(-50%,-50%);border:1px solid #9bfad9;border-radius:50%;width:54px;height:54px}
+#lessonPointer.aim span{position:absolute;top:50%;height:1px}
+#lessonPointer.aim span:after{width:5px;height:5px;left:-2px;top:-2px;border:none;box-shadow:none}
+#lessonPointer.aim b{position:absolute;top:115%;font-size:12px;padding:5px 11px}
+@media(min-aspect-ratio: 2/1){
+ #arrival .poster{inset:0 0 0 9%;background-position:50% 48%}
+ #arrival:before{background:linear-gradient(90deg,#06131b 10%,transparent 54%),linear-gradient(180deg,#0818276b,transparent 20%,transparent 75%,#08142175)}
+ .launch{width:min(41.8vw,84dvh)}
+}
+@media(max-aspect-ratio: 4/3){
+ #arrival .poster{background-position:77% center}
+ #arrival:before{background:linear-gradient(92deg,#071620f5,transparent 72%),linear-gradient(180deg,#061521aa,transparent 20%,transparent 75%,#04121bbd)}
+ .launch{width:45vw}.launch p{max-width:40vw}
+}
+@media(max-height:550px) and (orientation:landscape){
+ #arrival,#lesson,#entryTools{--rim:max(env(safe-area-inset-top) + 4px,9px);--foot:max(16px,env(safe-area-inset-bottom) + 8px)}
+ #arrival .plug{gap:7px;font-size:10px}#arrival .plug svg{width:25px}
+ #entryTools button{height:42px;min-width:42px}
+ .launch{margin-top:8.7dvh;width:42vw}
+ .launch .kicker{font-size:10px;gap:8px}
+ #gameTitle{margin:11px 0 7px}
+ .launch h2{font-size:clamp(17px,5.5dvh,27px)}
+ .launch p{max-width:39vw;font-size:clamp(12px,3.5dvh,16px);line-height:1.38;margin-top:7px}
+ #arrival #load,#launchActions{margin-top:4.2dvh;gap:14px;min-height:44px}
+ #launchActions button,#launchActions button:first-child,#launchActions.returning #skipIntro,#lesson .lessonActions button{height:44px;font-size:14px}
+ #launchActions button:first-child,#launchActions.returning #skipIntro{padding:0 15px;gap:7px}
+ .lessonHead{font-size:10px;gap:8px}
+ .lessonTrack i{height:2px}
+ #lessonTip{font-size:13px;line-height:1.29}
+ #lessonTitle{font-size:clamp(18px,5.73dvh,24px);margin:.13em 0}
+ #lessonCaption{font-size:12px}
+ #lessonNext{min-width:74px;padding:0 13px}
+ .lessonActions{gap:9px}
+ #lesson .frameGlow{background:linear-gradient(180deg,#04121ad9,transparent 25%,transparent 46%,#040f19e3 82%,#050e17f5)}
+ #lessonPointer b{padding:5px 11px;font-size:12px}
+ #lessonPointer span{height:22px}
+}
+@media(max-height:365px) and (orientation:landscape){
+ .launch .kicker{display:none}
+ #arrival .plug{font-size:9px}#launchActions{gap:12px}
+ .launch{width:42vw}.launch p{max-width:41vw}
+ #arrival:before{background:linear-gradient(90deg,#06131be8 10%,#06131b8f 38%,transparent 62%)}
+ #launchActions button,#launchActions button:first-child,#launchActions.returning #skipIntro{font-size:12px}
+ #entryTools #introLanguage,#entryTools #lessonSkip{font-size:12px;padding:0 13px}
+ #lessonTip{font-size:12px}
+}
+@media(max-aspect-ratio: 1/1){
+ #arrival{padding:0;justify-content:center;align-items:flex-end}
+ #arrival .poster{inset:0 0 auto;height:55%;background:linear-gradient(180deg,#02101ba6,transparent 31%,transparent 74%,#0a1b23 99.8%),var(--cover-image) 81% 55%/cover no-repeat}
+ #arrival:after{display:none}
+ #arrival:before{background:linear-gradient(0deg,#06131be0,transparent 50%)}
+ .launch{margin:0 0 max(var(--foot),6.9dvh);width:min(87vw,60dvh)}
+ .launch p{max-width:100%;font-size:clamp(14px,2.06dvh,20px)}.launch h2{font-size:clamp(23px,3.17dvh,37px)}
+ #gameTitle{margin:1.8dvh 0 1dvh}
+ #launchActions,#arrival #load{margin-top:3.2dvh;gap:18px}
+ #lesson footer{align-items:stretch;flex-direction:column;gap:2.12dvh}
+ #lesson .lessonActions{justify-content:flex-end}
+ #lesson .frameGlow{background:linear-gradient(180deg,#04121ad9,transparent 25%,transparent 40%,#040f19eb 77%,#050e17f5)}
+ #lesson .lessonActions button{height:46px}
+ #lessonTip{font-size:15px}
+ #entryTools #introLanguage,#entryTools #lessonSkip{padding:0 13px}
+ #arrival .plug{font-size:10px;gap:7px}#arrival .plug svg{width:23px}
+}
+@media(max-width:389px) and (orientation:portrait){
+ #arrival .plug{font-size:9px}#arrival .plug i{margin:0}
+ #entryTools{gap:5px}#entryTools #introLanguage,#entryTools #lessonSkip{padding:0 11px}
+ #launchActions button,#launchActions button:first-child,#launchActions.returning #skipIntro{font-size:13px}
+ .lessonHead{gap:7px;font-size:10px}
+}
+@media(prefers-reduced-motion:reduce){
+ #entryTools *,#arrival *,#lesson *{animation:none!important;transition:none!important}
+}
+
+/* Inspection deck uses the game's WebGL surface and an independent scene. */
+#entryTools #viewModels{padding:0 15px;border-radius:24px;gap:8px;font-size:14px}
+#viewModels b,#exitModels b{font-weight:600}
+#entryTools #viewModels svg{width:18px;height:18px;color:var(--ice)}
+body.inspecting #veil,body.inspecting #game>:not(#world),body.inspecting #arrival,body.inspecting #entryTools{display:none!important}
+#showroom{
+ --mx:max(20px,5.2vw,calc(env(safe-area-inset-left) + 15px));
+ --my:max(22px,5dvh,calc(env(safe-area-inset-top) + 10px));
+ --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+ --unit:#9cf8ea;
+ position:fixed;inset:0;z-index:22;touch-action:none;isolation:isolate;cursor:grab;
+ background:linear-gradient(90deg,#040d15bd,transparent 48%),linear-gradient(#04151c63,transparent 20%,transparent 80%,#010c145e);
+ text-rendering:optimizeLegibility
+}
+#showroom.dragging{cursor:grabbing}
+#showroom header,#showroom footer{position:absolute;display:flex;align-items:center;justify-content:space-between;gap:14px;left:var(--mx);right:max(var(--mx),calc(env(safe-area-inset-right) + 14px))}
+#showroom header{top:var(--my)}
+#showroom footer{bottom:max(var(--my),calc(env(safe-area-inset-bottom) + 6px))}
+#showroom .indexmark{display:flex;align-items:center;gap:.25em;font:900 italic clamp(17px,1.55vw,26px) Arial,sans-serif;letter-spacing:-.055em}
+.indexmark b{color:var(--ice);font-weight:900}
+.indexmark i{height:1em;width:.23em;margin-right:.35em;transform:skew(-17deg);background:var(--ice)}
+.indexmark span{margin-left:1.5em;font:600 .67em var(--mono);color:#cbd8db;letter-spacing:.127em;border-left:1px solid #edf7ff42;padding-left:1.62em}
+#showroom button{height:46px;min-width:46px;border:1px solid #c2e0f340;border-radius:28px;color:#f0f9ff;background:#101e2996;gap:7px;font-weight:620;font-size:15px}
+#showroom button:hover{background-color:#5367718f}
+#showroom #exitModels{padding:0 21px 0 15px}
+#exitModels svg{width:18px}
+#showroom .shelves{display:flex;padding:3px;gap:0;border:1px solid #c2e0f330;border-radius:36px;background:#05151fcf;position:absolute;left:50%;transform:translateX(-50%)}
+#showroom .shelves button{border:0;padding:0 24px;height:38px;background:none;color:#c1d5de}
+#showroom .shelves button[aria-pressed="true"]{background:#e7fafa;color:#061421}
+.specimen{position:absolute;left:var(--mx);top:49%;transform:translateY(-50%);width:31%;pointer-events:none}
+.specimen h2{color:#f5fbff;font-size:clamp(34px,5.47vw,112px);font-weight:760;line-height:1.03;letter-spacing:-.047em;margin:.18em 0 .309em}
+:lang(zh-CN) .specimen h2{font-size:clamp(27px,4.26vw,88px);line-height:1.16;margin:.33em 0 .38em;letter-spacing:-.026em}
+#unitTag{color:var(--unit);font:650 clamp(12px,1.06vw,21px) var(--mono);letter-spacing:.147em;text-transform:uppercase;display:flex;gap:1em;align-items:center}
+#unitTag:before{content:"";width:2.1em;height:3px;background:var(--unit)}
+.specimen p{margin:0;max-width:23em;color:#d7e3ea;font-size:clamp(15px,1.39vw,26px);line-height:1.56;font-weight:470;text-wrap:pretty}
+#unitSpecs{display:flex;gap:2.85vw;margin:clamp(18px,3.54dvh,54px) 0 0;padding:0}
+#unitSpecs dt,.modelHint{font:530 clamp(12px,.99vw,20px) var(--mono);letter-spacing:.065em;color:#aec4ce}
+#unitSpecs dt{text-transform:uppercase}
+#unitSpecs dd{margin:.21em 0 0;color:#f8fcff;font-size:clamp(18px,1.93vw,36px);line-height:1.3;font-weight:600}
+#showroom .pageTurn,#showroom .lensControls{display:flex;align-items:center;gap:10px}
+#showroom .index{text-align:center;min-width:100px}
+#unitNum{font:600 15px var(--mono);color:#a8c0ca}
+#unitNum b{color:white}
+#modelTicks{display:flex;align-items:center;gap:4px;justify-content:center;margin-top:6px}
+#modelTicks i{background:#94b4c858;height:3px;width:9px}
+#modelTicks i.current{background:var(--unit)}
+@media (max-height:540px),(max-width:870px){
+ #showroom{--my:max(10px,3.1dvh,calc(env(safe-area-inset-top) + 4px));--mx:max(16px,4.33vw,calc(env(safe-area-inset-left) + 8px))}
+ #showroom button{height:42px;min-width:42px;font-size:13px}
+ #showroom .shelves button{height:34px;padding:0 16px}
+ #showroom #exitModels{padding:0 13px}
+ #showroom .modelHint{display:none}
+ #showroom .indexmark span{display:none}
+ .specimen{width:33%}
+ .specimen p{font-size:clamp(12px,1.85vw,15px);line-height:1.41}
+ .specimen h2{font-size:clamp(26px,5vw,42px)}
+ #unitTag{font-size:11px;letter-spacing:.08em;gap:7px}
+ #unitSpecs{margin-top:14px;gap:3.7vw}
+ #unitSpecs dd{font-size:17px;margin-top:.11em}
+ #unitSpecs dt{font-size:11px}
+ #unitNum{font-size:13px}
+ #showroom .index{min-width:86px}
+ #modelTicks i{width:7px}
+ #showroom .pageTurn,#showroom .lensControls{gap:6px}
+}
+@media(max-width:780px){
+ #entryTools #viewModels{border-radius:50%;width:42px;padding:0}
+ #viewModels b{display:none}
+}
+@media(max-height:375px) and (orientation:landscape){
+ #unitSpecs{gap:16px;margin-top:10px}
+ #unitSpecs dd{font-size:15px}
+ .specimen p{font-size:12px;line-height:1.36}
+ #unitTag{font-size:10px}
+ .specimen{width:34%}
+}
+@media(max-aspect-ratio:10/11){
+ #showroom{background:linear-gradient(#0514209e,transparent 23%,transparent 42%,#010c14a6 78%);--mx:max(15px,4.5vw)}
+ #showroom .indexmark{font-size:15px}
+ #showroom .shelves{left:54%}
+ #showroom .shelves button{font-size:13px;padding:0 12px}
+ #showroom #exitModels{width:42px;padding:0}
+ #exitModels b{display:none}
+ .specimen{top:auto;bottom:calc(66px + max(var(--my),env(safe-area-inset-bottom)));transform:none;width:calc(100% - 2 * var(--mx))}
+ .specimen h2,:lang(zh-CN) .specimen h2{font-size:clamp(23px,6vw,44px);margin:.22em 0}
+ .specimen p{max-width:36em;font-size:clamp(13px,3.42vw,19px)}
+ #unitSpecs{display:none}
+ #showroom .lensControls{gap:1px}
+ #showroom .pageTurn{gap:3px}
+ #showroom .index{min-width:78px}
+ #showroom footer{gap:3px}
+}
 </style>
 <body>
 <main id="game">
 <canvas id="world" aria-label="3D parking lot" data-zh-label="三维停车场"></canvas>
 <div id="vignette"></div>
+<div id="iris" aria-hidden="true"></div>
 <div id="hurt"></div>
 <canvas id="hud"></canvas>
 <div id="pins"></div>
@@ -849,8 +1104,92 @@ html[lang="en"] #story{letter-spacing:.015em;max-width:calc(100vw - 500px)}
 <div id="panel" class="glass sheet" hidden></div>
 </main>
 <div id="veil" hidden><section id="dialog" class="glass" role="dialog" aria-modal="true" aria-labelledby="modalTitle"></section></div>
-<div id="load"><div><i class="brand"></i><small data-zh="ANCHOR　17">PARKING LOT DEFENSE</small><h1 data-zh="白昼锚点">ANCHOR 17</h1><div id="loading" data-zh="正在载入三维停车场">Loading the parking lot</div><div id="progress"><i></i></div></div></div>
-<script src="./lot/bfcd36240b6d9cfc7521.js"></script>
+<section id="arrival" role="dialog" aria-modal="true" aria-labelledby="gameTitle">
+ <div class="poster"></div>
+ <div class="plug">
+  <svg viewBox="0 0 38 20" aria-hidden="true"><rect x="1" y="1" width="31" height="18" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><path fill="currentColor" d="M34 7h2q2 0 2 2v2q0 2-2 2h-2zM4 4h15v12H4Z"/></svg>
+  <b>62%</b><i></i><span data-zh="充电还需 17 分钟">17 MIN TO FULL</span>
+ </div>
+ <div class="launch">
+  <div class="kicker"><i></i><span data-zh="停车场塔防">PARKING LOT DEFENSE</span></div>
+  <h1 id="gameTitle" aria-label="ANCHOR 17" data-zh-label="白昼锚点 · ANCHOR 17"><svg viewBox="0 0 877 134" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" fill-rule="evenodd" focusable="false">
+ <defs>
+  <linearGradient id="ivoryMark" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".6" stop-color="#f3f7fc"/><stop offset="1" stop-color="#bfccd2"/></linearGradient>
+  <linearGradient id="iceMark" x2="0" y2="1"><stop stop-color="#c7fff4"/><stop offset=".47" stop-color="#8dfbe8"/><stop offset="1" stop-color="#36d6c9"/></linearGradient>
+ </defs>
+ <g class="latinMark"><g transform="matrix(1 0 -.157 1 17 6)"><path fill="url(#ivoryMark)" transform="translate(0 0)" d="M0 100 37 0H73L110 100H80L74 81H33L27 100ZM40 60H67L54 20Z"/><path fill="url(#ivoryMark)" transform="translate(118 0)" d="M0 100V0H26L72 56V0H99V100H73L27 44V100Z"/><path fill="url(#ivoryMark)" transform="translate(227 0)" d="M0 77V23L23 0H95V23H35L28 30V70L35 77H95V100H23Z"/><path fill="url(#ivoryMark)" transform="translate(332 0)" d="M0 0H28V38H70V0H98V100H70V62H28V100H0Z"/><path fill="url(#ivoryMark)" transform="translate(440 0)" d="M0 78V22L22 0H81L103 22V78L81 100H22ZM28 69 36 77H67L75 69V31L67 23H36L28 31Z"/><path fill="url(#ivoryMark)" transform="translate(553 0)" d="M0 0H82L100 18V51L82 69H81L105 100H71L45 68H27V100H0ZM27 23V46H66L72 40V29L66 23Z"/></g></g>
+ <g class="hanMark" fill="url(#ivoryMark)" transform="matrix(1.39 0 -.166 1.054 18 1)">
+  <!-- 白 -->
+  <path d="M44 1H66L58 16H100V102H5V16H35ZM24 32V51H81V32ZM24 66V86H81V66Z"/>
+  <!-- 昼 -->
+  <path transform="translate(117)" d="M12 3H96V39H74L106 56H80L55 39H28L15 58H0L12 34ZM31 15V26H79V15ZM21 46H87V87H21ZM37 56V63H71V56ZM37 70V77H71V70ZM4 91H103V103H4Z"/>
+  <!-- 锚 -->
+  <path transform="translate(234)" d="M11 2H28L25 12H42V25H20L15 33H39V47H29V57H42V71H29V84L43 77V92L20 104L12 99V71H1V57H12V47H4V35H0ZM53 1H68V12H83V1H98V12H106V26H98V36H83V26H68V36H53V26H44V12H53ZM46 41H104V102H46ZM59 53V66H69V53ZM81 53V66H91V53ZM59 77V90H69V77ZM81 77V90H91V77Z"/>
+  <!-- 点 -->
+  <path transform="translate(353)" d="M42 1H61V10H99V25H61V33H94V75H10V33H42ZM28 48V61H76V48ZM10 80H27L19 103H0ZM34 80H50V103H33ZM56 80H72L76 103H59ZM79 80H96L105 103H86Z"/>
+ </g>
+ <g transform="matrix(1 0 -.157 1 17 6)" fill="url(#iceMark)">
+  <path transform="translate(691 0)" d="M0 0H43V100H15V24H-8Z"/>
+  <path transform="translate(744 0)" d="M0 0H95V20L51 100H16L61 24H0Z"/>
+  <path d="M701 111H827L822 118H696ZM836 111H847L842 118H831Z"/>
+ </g>
+</svg>
+</h1>
+  <h2 data-zh="插电。反击。">Plug in. Fight back.</h2>
+  <p data-zh="离充满电还有 17 分钟。外星人偏偏盯上了你的车位。武装邻车，守住红色的 P17。">Your car needs 17 minutes to charge. The aliens want your spot. Arm the cars around you and hold P17.</p>
+  <div id="load"><div><div id="loading" role="status" data-zh="正在载入三维停车场">Loading the parking lot</div><div id="progress"><i></i></div></div></div>
+  <div id="launchActions" hidden>
+   <button id="briefing"><svg viewBox="0 0 16 18" aria-hidden="true"><path d="M1 1L15 9L1 17Z" fill="currentColor"/></svg><b data-zh="新手教程">Tutorial</b><span>18s</span></button>
+   <button id="skipIntro"><b data-zh="跳过，直接进入">Skip to game</b><span data-icon="forward"></span></button>
+  </div>
+ </div>
+</section>
+<section id="lesson" hidden role="dialog" aria-modal="true" aria-labelledby="lessonTitle">
+ <div class="frameGlow"></div>
+ <div id="lessonPointer" aria-hidden="true"><span></span><b></b></div>
+ <div class="lessonHead"><i></i><b data-zh="新手教程">TUTORIAL</b><span id="lessonPart"></span></div>
+ <div class="lessonTrack" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+ <footer>
+  <div id="instructions" aria-live="polite" aria-atomic="true"><div id="lessonCaption"></div><h2 id="lessonTitle"></h2><p id="lessonTip"></p></div>
+  <div class="lessonActions">
+   <button id="lessonPause" aria-label="Pause tutorial"></button>
+   <button id="lessonNext"></button>
+  </div>
+ </footer>
+</section>
+<nav id="entryTools" aria-label="Intro controls" data-zh-label="开场设置" hidden>
+ <button id="viewModels" aria-label="3D field guide" data-zh-label="三维图鉴"><span data-icon="kit"></span><b data-zh="三维图鉴">3D Field Guide</b></button>
+ <button id="introAudio"></button><button id="introLanguage"></button>
+ <button id="lessonSkip" hidden><b data-zh="跳过">Skip</b><span data-icon="forward"></span></button>
+</nav>
+<section id="showroom" role="dialog" aria-modal="true" aria-labelledby="unitTitle" hidden>
+ <header>
+  <div class="indexmark"><i></i> ANCHOR <b>17</b><span data-zh="三维图鉴">FIELD GUIDE</span></div>
+  <div class="shelves" role="group" aria-label="Models" data-zh-label="模型分类">
+   <button id="viewUnits" data-zh="战斗单位">Units</button><button id="viewFleet" data-zh="停车场车辆">Vehicles</button>
+  </div>
+  <button id="exitModels"><span data-icon="close"></span><b data-zh="返回">Back</b></button>
+ </header>
+ <div class="specimen">
+  <div id="unitTag"></div><h2 id="unitTitle" aria-live="polite"></h2>
+  <p id="unitDescription"></p>
+  <dl id="unitSpecs"></dl>
+ </div>
+ <footer>
+  <div class="pageTurn">
+   <button id="unitPrev" data-icon="left" aria-label="Previous model" data-zh-label="上一个模型"></button>
+   <div class="index"><span id="unitNum"></span><i id="modelTicks"></i></div>
+   <button id="unitNext" data-icon="forward" aria-label="Next model" data-zh-label="下一个模型"></button>
+  </div>
+  <div class="modelHint"></div>
+  <div class="lensControls">
+   <button id="modelLess" aria-label="Zoom out" data-zh-label="缩小"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+   <button id="modelReset" data-icon="refresh" aria-label="Reset camera" data-zh-label="重置视角"></button>
+   <button id="modelMore" data-icon="plus" aria-label="Zoom in" data-zh-label="放大"></button>
+  </div>
+ </footer>
+</section>
+<script src="./lot/61b82a5c83099ede0351.js"></script>
 </body><!--
 白昼锚点 / ANCHOR 17
 本地交互原型  ·  Prototype for local evaluation
