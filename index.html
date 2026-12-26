@@ -2,16 +2,17 @@
 <html lang="en">
 <meta charset="utf-8">
 <meta name="anchor-online" content="device">
-<link rel="preload" href="./lot/4813e218d99bd0a439dd.jpg" as="image" media="(min-aspect-ratio:5/4)" fetchpriority="high">
-<link rel="preload" href="./lot/21b508dd8afd24c930e9.jpg" as="image" media="(max-aspect-ratio:699/1000)" fetchpriority="high">
-<link rel="preload" href="./lot/375a4671f00655c9c30e.jpg" as="image" media="(min-aspect-ratio:7/10) and (max-aspect-ratio:1249/1000)" fetchpriority="high">
+<link rel="preload" href="./lot/3cafeaefc7814e34d05a.webp" as="image" type="image/webp" fetchpriority="high">
+<link rel="preload" href="./lot/1dac83bb36adff72d4f1.webp" as="image" type="image/webp" fetchpriority="high">
+<link rel="preload" href="./lot/6f0a765ffccb65a5934a.webp" as="image" type="image/webp" fetchpriority="high">
+<link rel="preload" href="./lot/f6f4fac0a94bed953eb9.webp" as="image" type="image/webp" fetchpriority="high">
 <meta name="robots" content="noindex,nofollow">
 <link rel="icon" href="./favicon.svg">
 <link rel="apple-touch-icon" href="./touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
-<link rel="preload" href="./lot/45f1458312c854f1ef4e.js" as="script">
-<meta name="description" content="Defend the red car through 10 waves of alien invaders. Play on your phone, tablet or computer.">
+<link rel="preload" href="./lot/dea9006f2b673dae90aa.js" as="script">
+<meta name="description" content="Defend the red car through 16 waves of alien invaders. Play on your phone, tablet or computer.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#101e2e">
 <title>ANCHOR 17 · Parking Lot Defense</title>
@@ -181,44 +182,75 @@ h1,h2,h3,p{margin:0}#dialog h2{font-size:26px;line-height:1.35;letter-spacing:.0
 #stages:active{transform:translateX(-50%) scale(.97)}
 #stages:focus-visible{outline-offset:4px}
 #waveTitle:after{display:inline-block;content:'';width:6px;height:6px;margin:0 0 3px 12px;border:solid #e2edeb;border-width:0 1.5px 1.5px 0;transform:rotate(45deg)}
-#chapters{display:grid;gap:9px;margin:19px 0 14px}
-#chapters>div{display:grid;grid-template-columns:1fr 1.83fr;align-items:center;gap:8px}
-#chapters strong{font-size:13px;font-weight:550;color:#c3cece}
+.wave #steps{gap:3px}
+#steps i:nth-child(4n):not(:last-child){margin-right:3px}
+#wave,.grade,.campaignHead,#modeTabs{display:flex;align-items:center}
+#wave{gap:4px;white-space:nowrap}
+#wave .grade{margin-right:5px;gap:7px;font-size:12px;font-weight:640}
+#dialog:has(#chapters){
+ width:min(922px,94vw);display:grid;grid-template-columns:1.58fr minmax(258px,1fr);
+ grid-template-rows:auto auto minmax(0,1fr) auto;gap:12px 24px;
+ max-height:min(93dvh,calc(100dvh - 20px));overflow:auto
+}
+.campaignHead,#campaignNote{grid-column:1/-1}
+.campaignHead{justify-content:space-between;gap:8px}
+#modeTabs{gap:3px;background:#00101466;border-radius:23px;padding:3px}
+#modeTabs button{color:#c0ccce;border-radius:22px;gap:9px;padding:0 16px;height:40px;font-size:14px}
+#modeTabs [aria-pressed=true]{background:#c8ecee28;box-shadow:inset 0 0 0 1px #acfff66e;color:white}
+#campaignNote{font-size:13px;color:#c3d4d7;border-bottom:1px solid #ffffff21;line-height:1.4;padding-bottom:12px}
+#chapters{display:grid;grid-row:3/5;align-content:start;gap:6px;overflow:auto;overscroll-behavior:contain;touch-action:pan-y;scrollbar-width:thin;scrollbar-color:#547074 transparent;min-height:88px}
+#chapters>div{display:grid;grid-template-columns:1fr 2.18fr;align-items:center;gap:7px}
+#chapters strong{font-size:12px;font-weight:550;color:#c3cece}
 #chapters>div>div{display:grid;grid-template-columns:1fr 1fr;gap:6px}
-#chapters button{height:43px;font-size:13px;background:#ffffff10;border:1px solid #ffffff23;border-radius:14px;gap:6px;font-weight:600}
-#chapters button span{color:#a9bebe;font-size:11px}
+#chapters button{height:44px;font-size:13px;background:#ffffff10;border:1px solid #ffffff23;border-radius:14px;gap:5px;font-weight:600;padding:0 3px;line-height:1.15}
+#chapters button span{color:#a9bebe;font-size:11px;font-variant-numeric:tabular-nums}
+#chapters button em{color:#ffdb8d;font-size:11px;font-style:normal}
 #chapters [aria-pressed=true]{background:#66fce626;color:var(--ice);border-color:#9ffef08f}
-#brief{border-top:1px solid #ffffff21;padding-top:15px;color:#c6d4d3}
-#brief b,#brief small{font-size:12px}
-#brief small{display:block;margin-top:11px}
-#dialog #brief p{margin:6px 0 0}
-#dialog:has(#chapters){width:min(540px,94vw)}
-@media (max-width:490px){
- #chapters>div{grid-template-columns:1fr 2.08fr;gap:3px}
- #chapters button,#chapters strong{font-size:11px}
- #chapters button{gap:4px;height:38px}
- #chapters>div>div{gap:4px}
- #dialog:has(#chapters){padding:18px}
- #dialog:has(#chapters) h2{font-size:22px}
- #dialog:has(#chapters) p{font-size:13px}
+#brief{padding-top:9px;color:#c6d4d3;overflow:auto;overscroll-behavior:contain;touch-action:pan-y;scrollbar-width:thin}
+#brief h3{font-size:21px;letter-spacing:.02em;margin-bottom:6px;color:white}
+#brief b,#brief small{font-size:13px}
+#brief small{display:block;margin-top:14px;line-height:1.5}
+#brief .campaignSave{color:#a6bdbc;font-size:12px}
+#dialog #brief p{margin:13px 0 0}
+#dialog:has(#chapters) .row:last-child{margin-top:0;align-self:end}
+@media(max-width:1000px),(max-height:635px){
+ #wave .grade span{display:none}
+ #dialog:has(#chapters){grid-template-columns:1.13fr 1fr;gap:10px 18px;padding:20px}
+ #chapters>div{grid-template-columns:1fr}
+ #chapters strong{display:none}
+ #dialog:has(#chapters) h2{font-size:20px}
+ #modeTabs button{font-size:13px;padding:0 12px}
+ #brief b,#brief small{font-size:12px}
+ #dialog #brief p{font-size:13px}
+ #chapters button{font-size:12px}
+}
+@media(max-width:680px),(max-height:530px){
+ .wave #steps{gap:2px}
+ #steps i:nth-child(4n):not(:last-child){margin-right:1px}
+ #wave .grade{margin-right:2px}
+ #dialog:has(#chapters){border-radius:22px;gap:6px 14px;padding:12px 16px;max-height:calc(100dvh - 16px)}
+ #modeTabs button{font-size:12px;height:34px;padding:0 10px}
+ #dialog:has(#chapters) h2{font-size:17px}
+ #chapters button{height:39px;font-size:11px}
+ #campaignNote{font-size:11px;padding-bottom:6px}
+ #brief{padding-top:3px}
+ #brief h3{font-size:16px;margin-bottom:2px}
+ #brief b,#brief small{font-size:11px;margin-top:6px}
+ #dialog #brief p{font-size:12px;line-height:1.4;margin-top:5px}
+ #dialog:has(#chapters) .row:last-child button{height:39px;font-size:13px;padding:0 7px}
+}
+@media(max-width:610px) and (orientation:portrait){
+ #dialog:has(#chapters){grid-template-columns:1fr;grid-template-rows:auto auto minmax(82px,1fr) auto auto}
+ .campaignHead{flex-direction:column;align-items:stretch;text-align:center}
+ #modeTabs button{flex:1}
+ #chapters{grid-row:3;max-height:36dvh}
+ #brief{max-height:25dvh}
 }
 #pilotControls #pilotInfo{display:block;border-radius:14px;width:auto;height:39px;padding:3px 7px}
 #pilotInfo #seat{font-variant-numeric:tabular-nums}
 #game.photo>:not(#world){display:none!important}
 @media(max-width:670px){#pilotControls #pilotInfo{height:34px;font-size:12px}}
 @media(max-height:530px) and (orientation:landscape){
- #dialog:has(#chapters){width:min(716px,95vw);display:grid;gap:7px 18px;grid-template-columns:1.24fr 1fr;padding:18px 22px;border-radius:24px}
- #dialog:has(#chapters) .eyebrow{display:none}
- #dialog:has(#chapters) h2{font-size:19px}
- #dialog:has(#chapters)>p{font-size:11px;line-height:1.33;margin:0;align-self:center}
- #dialog #chapters{grid-column:1;grid-row:2 / span 2;margin:3px 0;gap:6px}
- #dialog #chapters button{height:35px;font-size:11px;gap:4px}
- #dialog #chapters strong{font-size:11px}
- #dialog #brief{grid-column:2;padding-top:8px}
- #dialog #brief p{font-size:12px;line-height:1.48}
- #dialog #brief small{font-size:10px;margin-top:7px}
- #dialog:has(#chapters) .row:last-child{margin-top:0;align-self:end}
- #dialog:has(#chapters) .row:last-child button{height:36px;font-size:12px}
  #pilotControls #pilotInfo{height:34px}
 }
 @media(max-width:716px) and (orientation:landscape){
@@ -659,7 +691,7 @@ html[lang="en"] #story{letter-spacing:.015em;max-width:calc(100vw - 500px)}
  #dialog.settings #automatic{height:38px}
 }
 
-/* Lv.6 readout stays at the former purchase position, with no action on it. */
+/* Lv.5 readout stays at the former purchase position, with no action on it. */
 .option.finalGrade{border-color:#ffd27c9c;background:linear-gradient(120deg,#eeb14126,#ffcb5911)}
 .option.finalGrade b{color:#ffe2a4}
 .sheet .option.maxed{align-items:center;background:#122126;border-color:#72857f5c}
@@ -679,6 +711,45 @@ html[lang="en"] #story{letter-spacing:.015em;max-width:calc(100vw - 500px)}
  .sheet .option.maxed small{white-space:normal;font-size:10px}
  .sheet .option.maxed svg{display:none}
 }
+
+/* Four rows leave room for all sixteen forecasts on a landscape tablet. */
+#conditions{min-width:0}
+#dialog.settings{width:min(955px,95vw);grid-template-columns:1.48fr 1fr}
+#dialog.settings #weatherGrid{grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+#dialog.settings #weatherGrid button{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:6px;min-height:80px;padding:6px 1px;white-space:normal}
+#dialog.settings #weatherGrid button span{font-size:13px;line-height:1.13}
+#dialog.settings #weatherGrid button small{font-size:11px}
+#weatherGrid button:is([data-sky="10"],[data-sky="11"],[data-sky="12"]) svg{color:#c2ebff}
+#weatherGrid button:is([data-sky="13"],[data-sky="14"]) svg{color:#ffbc72}
+@media(max-width:930px),(max-height:650px){
+ #dialog.settings{grid-template-columns:1.25fr 1fr}
+ #dialog.settings #weatherGrid button{min-height:70px;gap:5px}
+ #dialog.settings #weatherGrid button span{font-size:12px}
+}
+@media(max-height:530px) and (orientation:landscape){
+ #dialog.settings{grid-template-columns:1.32fr 1fr}
+ #dialog.settings #weatherGrid{gap:4px}
+ #dialog.settings #weatherGrid button{min-height:clamp(44px,14dvh,63px);gap:3px;padding:2px 1px;border-radius:10px}
+ #dialog.settings #weatherGrid button small{margin-top:1px;font-size:10px}
+ #dialog.settings #weatherGrid button svg{width:17px;height:17px}
+ #dialog.settings #weatherGrid button span{font-size:11px}
+}
+@media(max-height:360px) and (orientation:landscape),(max-width:719px) and (orientation:landscape){
+ #dialog.settings #weatherGrid button small{display:none}
+ #dialog.settings #weatherGrid button span{font-size:10px}
+ #dialog.settings #weatherGrid button{min-height:42px;height:100%;padding:4px 1px}
+}
+@media(max-width:680px) and (orientation:portrait){
+ #dialog.settings{width:min(95vw,465px);display:block}
+ #dialog.settings #weatherGrid button{min-height:53px;padding:3px 1px;gap:3px}
+ #dialog.settings #weatherGrid button span{font-size:11px}
+ #dialog.settings #weatherGrid button svg{width:18px;height:18px}
+ #dialog.settings #weatherGrid button small{font-size:10px;margin-top:1px}
+}
+@media(max-width:400px) and (orientation:portrait){
+ #dialog.settings #weatherGrid button small{display:none}
+}
+
 
 /* Match the score chip and battle report, including the compact landscape HUD. */
 #game #tally{pointer-events:auto;cursor:pointer}
@@ -814,8 +885,11 @@ html[lang="en"] #story{letter-spacing:.015em;max-width:calc(100vw - 500px)}
 @media(max-width:768px) and (orientation:portrait){
  #rankScope{letter-spacing:0}
 }
+.rankRow .rankDifficulty{display:inline-block;line-height:1.3;font-size:10px;margin-left:.55em;padding:1px 5px;color:#cbd7d9;background:#ffffff14;border-radius:4px;vertical-align:middle}
+.rankRow .rankDifficulty.easy{color:var(--ice)}.rankRow .rankDifficulty.expert{color:#ffad8d}
+@media(max-width:660px){.rankRow .rankDifficulty{display:block;width:fit-content;margin:1px 0 0;padding:0;background:none}}
 
-/* Daybreak / painted, title-free plates. All lettering is live vector or DOM. */
+/* Orbit / separate die-cut game art and live bilingual type. */
 #arrival,#lesson,#entryTools{
  --gutter:max(calc(env(safe-area-inset-left) + 12px),clamp(16px,2.5vw,66px));
  --right:max(calc(env(safe-area-inset-right) + 12px),clamp(16px,2.5vw,66px));
@@ -826,32 +900,84 @@ html[lang="en"] #story{letter-spacing:.015em;max-width:calc(100vw - 500px)}
 }
 #arrival,#lesson{position:fixed;inset:0;z-index:15;overflow:hidden}
 #arrival{
- background:#0c1a29;
- --cover-image:url('./lot/4813e218d99bd0a439dd.jpg');
- --tall-image:url('./lot/21b508dd8afd24c930e9.jpg');
- --square-image:url('./lot/375a4671f00655c9c30e.jpg')
+ --lot:url('./lot/3cafeaefc7814e34d05a.webp');
+ --boss:url('./lot/1dac83bb36adff72d4f1.webp');
+ --visitors:url('./lot/f6f4fac0a94bed953eb9.webp');
+ --car:url('./lot/6f0a765ffccb65a5934a.webp');
+ background:linear-gradient(#f44427 0%,#ffb66a 56%,#0a1928 71%);cursor:grab;
+ --near:min(100vw,190dvh);
+ --lead:min(85vw,95dvh);
+ --title:min(80vw,86dvh);
+ --side:min(33vw,59dvh)
 }
-.poster{position:absolute;inset:0;z-index:-1;background:center top/cover var(--cover-image) no-repeat}
-.poster:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#031324ce,transparent 35%)}
+#arrival.dragging{cursor:grabbing}
+.poster{position:absolute;inset:0;z-index:-1;pointer-events:none}
+.plane{
+ position:absolute;left:50%;top:50%;pointer-events:none;
+ transform:translate3d(calc(-50% + var(--pan,0px)),calc(-50% + var(--lift,0px)),0);
+ background-position:center;background-size:contain;background-repeat:no-repeat
+}
+.boulevard{width:104%;height:104%;background-image:var(--lot);background-size:cover;background-position:50% 62%}
+.sentry{
+ top:34%;width:var(--lead);aspect-ratio:3/2;background-image:var(--boss);
+ left:calc(50% - var(--lead)*.048);
+ mask-image:linear-gradient(#000 80%,transparent 100%);-webkit-mask-image:linear-gradient(#000 80%,transparent 100%)
+}
+.visitor{aspect-ratio:1;background-image:var(--visitors);background-size:300% 100%}
+.carrier{width:calc(var(--near)*.19);top:26%;left:calc(50% - var(--side));background-position:left center;filter:drop-shadow(0 .8dvh .72dvh #59231a57)}
+.guard{width:calc(var(--near)*.165);top:32%;left:calc(50% + var(--side));background-position:right center;filter:drop-shadow(0 .57dvh .56dvh #44252d70)}
+.dart{width:calc(var(--near)*.118);top:12%;left:calc(50% + var(--side)*.67);background-position:center}
+.p17{top:77.6%;width:min(71vw,68dvh);aspect-ratio:2/1;background-image:var(--car)}
+.p17:after{content:"";position:absolute;inset:75% -11% -3%;background:radial-gradient(ellipse closest-side,#030814e8 15%,transparent 91%);z-index:-1;transform:rotate(-2deg)}
+.poster:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 84%,#071320a6 100%)}
 .launch{
- --action:clamp(48px,6.8dvh,96px);--space:clamp(7px,1.15dvh,22px);
- position:absolute;inset:63% 0 0;
+ --action:clamp(48px,6.4dvh,87px);--space:clamp(7px,1.14dvh,20px);
+ position:absolute;top:48.9%;left:50%;transform:translate(-50%,-50%);
  display:flex;flex-direction:column;align-items:center;justify-content:center;
- padding-bottom:max(env(safe-area-inset-bottom,0px),2dvh);
- text-align:center
+ text-align:center;pointer-events:none
 }
-#gameTitle{padding:0;margin:0;line-height:0;width:min(92vw,89dvh);max-height:17dvh;filter:drop-shadow(0 .32dvh .34dvh #061222ad)}
+.launch button{pointer-events:auto}
+#gameTitle{
+ padding:0;margin:0;line-height:0;width:var(--title);aspect-ratio:1010/185;
+ filter:drop-shadow(0 .5dvh .44dvh #040e1fad) drop-shadow(0 0 2dvh #0a142996);
+ transform:translate3d(var(--pan,0px),var(--lift,0px),0)
+}
 #gameTitle svg{width:100%;height:100%;display:block;overflow:visible}
 #gameTitle .hanMark,:lang(zh) #gameTitle .latinMark{display:none}
 :lang(zh) #gameTitle .hanMark{display:initial}
-:lang(zh) #gameTitle{width:min(90vw,84dvh)}
-.kicker{color:#ffdda0;display:flex;align-items:center;gap:1.15em;font:800 clamp(10px,1.38dvh,24px)/1.3 system-ui,sans-serif;letter-spacing:.44em;margin:.1dvh 0 .3dvh;text-shadow:0 1px 4px #091620}
-.kicker span{padding-left:.44em}
-.kicker:before,.kicker:after{content:"";height:5px;width:min(8vw,11dvh);background:linear-gradient(90deg,#ffae4100 0,#ffad41 84%,transparent 84%,transparent 88%,#ffaf49 88%,#ffaf49 92%,transparent 92%,transparent 95%,#ffaf49 95%);transform:skew(-28deg)}
+:lang(zh) #gameTitle{width:calc(var(--title)*.94)}
+.kicker{display:flex;gap:.75em;align-items:center;color:#ffe4a9;letter-spacing:.34em;font:850 clamp(10px,1.44dvh,22px)/1.6 system-ui,sans-serif;white-space:nowrap;text-shadow:0 1px 4px #060e1d;transform:translateY(-.2dvh);position:relative}
+.kicker:before,.kicker:after{content:"";height:4px;width:min(7vw,9dvh);background:linear-gradient(90deg,transparent 0,#ffc450 82%,transparent 82%,transparent 88%,#ffdb8e 88%,#ffdb8e 92%,transparent 92%,transparent 96%,#ffc450 96%);transform:skew(-28deg)}
 .kicker:after{transform:skew(-28deg) scaleX(-1)}
-:lang(zh) .kicker{font-size:clamp(11px,1.64dvh,25px);letter-spacing:.64em}
-.launch p{font-size:clamp(13px,1.97dvh,35px);margin:var(--space) 0 0;line-height:1.42;letter-spacing:.022em;color:#fff4e5;text-shadow:0 1px 6px #061523;max-width:94vw;text-wrap:balance}
-#launchActions,#arrival #load{margin-top:calc(var(--space)*1.65);height:var(--action);flex-shrink:0}
+.kicker span{padding-left:.38em}
+.kicker span:before{content:"";position:absolute;z-index:-1;inset:-20% -15%;background:linear-gradient(90deg,transparent,#0c1829ed 20% 80%,transparent)}
+:lang(zh) .kicker{font-size:clamp(10px,1.6dvh,25px);letter-spacing:.75em}
+#chooseThreat{
+ display:flex;gap:2px;margin-top:var(--space);
+ background:linear-gradient(132deg,#15283bea,#091524f5);border:1px solid #fff2cd8c;
+ border-radius:11px;padding:3px;box-shadow:0 4px 10px #03112366;
+ backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)
+}
+#chooseThreat button{
+ padding:0 .86em;gap:.65em;height:clamp(36px,4.8dvh,68px);
+ color:#fffbf0;letter-spacing:.008em;font-size:clamp(13px,1.8dvh,30px);font-weight:680;
+ border-radius:7px;min-width:clamp(83px,12.6dvh,205px)
+}
+#chooseThreat [aria-pressed="true"]{color:#1b232c;background:#fff2d3;box-shadow:0 1.5px 3px #0005}
+[data-mode] i,.grade i{display:inline-block;flex:none;width:4px;height:.86em;border-radius:1px;background:currentColor;transform:skewX(-14deg);color:#8ef0d0}
+[data-mode="standard"] i,.grade.standard i{color:#ffc159;box-shadow:6px 0 currentColor;margin-right:6px}
+[data-mode="expert"] i,.grade.expert i{color:#ff7950;box-shadow:6px 0 currentColor,12px 0 currentColor;margin-right:12px}
+#chooseThreat [aria-pressed="true"] i{color:#273446}
+#chooseThreat [aria-pressed="true"][data-mode="expert"] i{color:#cf3c24}
+#arrival .premise{
+ color:#fff3d6;font-size:clamp(13px,1.91dvh,27px);font-weight:630;
+ position:absolute;bottom:max(3.3dvh,env(safe-area-inset-bottom));left:4%;right:4%;margin:0;
+ line-height:1.42;letter-spacing:.018em;text-shadow:0 1px 5px #010919;text-align:center;text-wrap:balance
+}
+#tiltNote{position:absolute;top:calc(var(--rim) + 59px);right:var(--right);background:#0a1929ee;padding:.58em 1.1em;border-radius:10px;font-size:14px}
+#entryTools #tilt[aria-pressed=true]{color:#ffdb8a;border-color:#ffde9cb5}
+#launchActions,#arrival #load{margin-top:var(--space);height:var(--action);flex-shrink:0}
+#arrival #load{min-height:calc(var(--action)*1.85);min-width:40vw}
 #launchActions{display:flex;align-items:stretch;gap:max(12px,calc(var(--action)*.28))}
 #launchActions button{
  color:var(--paper);font-size:clamp(14px,2.07dvh,33px);letter-spacing:.018em;
@@ -884,66 +1010,89 @@ html[lang="en"] #story{letter-spacing:.015em;max-width:calc(100vw - 500px)}
 #entryTools #introAudio{width:clamp(44px,5.6dvh,66px)}
 #entryTools button svg{width:1.4em;height:1.4em}
 #entryTools #viewModels svg{color:#ffca75}
+#arrival #load{background:radial-gradient(ellipse closest-side,#07192bf5 19%,#07192b96 71%,transparent 100%);text-shadow:0 1px 4px #061522}
+#arrival #progress{margin-inline:auto}
 @media(min-aspect-ratio:2/1){
- .poster{background-size:100% 100%}
+ .boulevard{background-position:50% 51%}
+ #arrival{--side:min(34vw,76dvh)}
 }
-@media(min-aspect-ratio:5/2){
- .poster{inset:0 auto 0 50%;width:250dvh;transform:translateX(-50%);mask-image:linear-gradient(90deg,transparent,#000 7% 93%,transparent)}
+@media(min-aspect-ratio:5/4) and (max-aspect-ratio:3/2){
+ #arrival{--lead:94dvh;--side:35.8vw}
+ .carrier{top:25%;width:22.5vw}
+ .guard{top:28%;width:20.5vw}
+ .dart{top:9%;left:70%}
 }
-@media(min-aspect-ratio:7/10) and (max-aspect-ratio:1249/1000){
- .poster{background-image:var(--square-image);background-position:center 42%}
- .launch{inset:60% 0 0}
+@media(max-aspect-ratio:5/4){
+ #arrival{--lead:min(87vw,91dvh);--side:37vw;--title:min(80vw,85dvh)}
+ .sentry{top:35%}
+ .carrier{top:23%;width:23.7vw}
+ .guard{top:26%;width:21vw}
+ .dart{top:12%;width:14.7vw}
+ .boulevard{background-size:cover}
 }
-@media(max-aspect-ratio:999/1000){
- .launch{--space:clamp(6px,.88dvh,17px)}
- .launch p{max-width:89vw;font-size:clamp(13px,min(3.44vw,1.84dvh),25px)}
- #launchActions button{width:min(41vw,24dvh);font-size:clamp(13px,3.58vw,1.95dvh);gap:.54em}
- .kicker{font-size:clamp(10px,1.2dvh,21px)}
+@media(max-aspect-ratio:1/1){
+ .sentry{width:98vw;top:33%}
+ .carrier{top:18%;width:27vw;left:16%}
+ .guard{top:22%;width:24vw;left:85%}
+ .dart{top:12%;width:19vw;left:69%}
+ #arrival{--title:94vw}
+ .p17{width:min(87vw,68dvh);top:76.75%}
+ .launch{top:49.5%}
+ .premise{padding:0 3vw}
+ #launchActions button{width:min(41vw,24dvh);font-size:clamp(13px,3.58vw,1.92dvh);gap:.54em}
+ #chooseThreat button{min-width:23vw;font-size:clamp(13px,3.17vw,1.85dvh)}
 }
-@media(max-aspect-ratio:699/1000){
- .poster{inset:0 0 12% 0;background-image:var(--tall-image);background-size:cover;background-position:center 70%}
- .poster:after{background:linear-gradient(0deg,#0c1a29,transparent 26%)}
- .launch{inset:63% 0 calc(54px + max(1.6dvh,env(safe-area-inset-bottom))) 0;--action:clamp(44px,6dvh,66px);padding:0}
- #arrival:not([hidden])~#entryTools{top:auto;bottom:max(1.6dvh,env(safe-area-inset-bottom));left:8vw;right:8vw;gap:8px}
- #arrival:not([hidden])~#entryTools #viewModels{width:auto;gap:6px;padding:0 9px}
+@media(max-aspect-ratio:7/10){
+ #arrival{--title:92vw}
+ .sentry{width:111vw;left:46%;top:29%}
+ .carrier{width:36vw;top:14%;left:18.6%}
+ .guard{width:29vw;top:18%;left:83%}
+ .dart{width:22vw;top:7.5%;left:68%}
+ .launch{--space:clamp(5px,.9dvh,12px);--action:clamp(46px,6.1dvh,65px);top:47.4%}
+ #chooseThreat button{min-width:24vw;height:max(37px,4.6dvh);padding:0 2.3vw}
+ .p17{top:71%;width:102vw}
+ .kicker{font-size:10px}
+ #arrival .premise{bottom:calc(9dvh + 22px + env(safe-area-inset-bottom));font-size:clamp(12px,3.54vw,20px)}
+ #arrival:not([hidden])~#entryTools{top:auto;bottom:max(1.65dvh,env(safe-area-inset-bottom));left:6vw;right:6vw;gap:7px}
+ #arrival:not([hidden])~#entryTools #viewModels{width:auto;gap:5px;padding:0 8px}
  #arrival:not([hidden])~#entryTools #viewModels b{display:block}
- #entryTools #introLanguage{padding:0 12px}
+ #entryTools #introLanguage{padding:0 10px}
 }
-@media(min-aspect-ratio:125/100) and (max-aspect-ratio:169/100){
- #arrival:not([hidden])~#entryTools #viewModels{width:44px;padding:0}
- #arrival:not([hidden])~#entryTools #viewModels b{display:none}
-}
-@media(max-height:664px) and (orientation:landscape){
- .launch{inset:63% 0 0;--action:clamp(44px,8.3dvh,51px);--space:1dvh}
+@media(max-height:690px) and (orientation:landscape){
+ .launch{top:50.5%;--action:clamp(42px,8.6dvh,52px);--space:1.65dvh}
+ #chooseThreat{padding:2px;border-radius:9px}
+ #chooseThreat button{height:clamp(32px,6.8dvh,38px);min-width:clamp(76px,17dvh,113px);padding:0 .64em}
+ #arrival{--title:min(76vw,85dvh)}
+ #launchActions button{width:clamp(142px,32dvh,182px)}
  .kicker{display:none}
- #gameTitle,:lang(zh) #gameTitle{width:min(72vw,85dvh)}
- #launchActions,#arrival #load{margin-top:2dvh}
- #launchActions button{width:clamp(147px,29dvh,184px)}
-}
-@media(max-height:515px) and (orientation:landscape){
- .launch p{display:none}
- .launch{padding-bottom:max(1.5dvh,env(safe-area-inset-bottom))}
+ .p17{top:80%;width:67dvh}
  #entryTools{gap:5px}
  #entryTools #introLanguage,#entryTools #lessonSkip{padding:0 12px}
 }
-@media(max-height:375px) and (orientation:landscape){
- #gameTitle,:lang(zh) #gameTitle{width:78dvh}
- #launchActions,#arrival #load{margin-top:1dvh}
+@media(max-height:519px) and (orientation:landscape){
+ .launch{top:48.7%}
+ #arrival .premise{display:none}
+ .p17{top:81.65%;width:74dvh}
+ .guard{top:35%}
+ .carrier{top:31%}
+ .dart{left:67%;top:12%}
+ #arrival{--title:82dvh}
 }
-@media(max-height:712px) and (orientation:portrait){
- .launch{--action:44px}
- .kicker{display:none}
+@media(max-height:560px) and (max-aspect-ratio:3/2){
+ #entryTools #viewModels{width:44px;padding:0}
+ #entryTools #viewModels b{display:none}
 }
-@media(max-height:655px) and (max-aspect-ratio:699/1000){
- .launch p{display:none}
- .launch{--space:3px}
- .poster{inset:0 0 15%}
+@media(max-height:680px) and (orientation:portrait){
+ #arrival .premise,.kicker{display:none}
+ .p17{top:73%}
 }
-@media(max-aspect-ratio:699/1000) and (min-aspect-ratio:3/5){
- .poster{background-position:center 58%}
+@media(max-width:354px){
+ #arrival:not([hidden])~#entryTools #viewModels b{display:none}
+ #arrival:not([hidden])~#entryTools #viewModels{width:44px}
 }
-@media (prefers-reduced-motion:reduce){
+@media(prefers-reduced-motion:reduce){
  #arrival *{animation:none!important;transition:none!important}
+ #arrival{cursor:default}
 }
 
 /* Training uses the actual workshop, cockpit and canvas. The overlay catches
@@ -1207,7 +1356,7 @@ body.inspecting #veil,body.inspecting #game>:not(#world),body.inspecting #arriva
    <div class="hull"><span data-zh="P17 本车 ">P17 <b id="hp">100</b></span><i><em id="bar"></em></i></div>
    <span class="parts" title="Parts for upgrades" data-zh-title="可用于改装的零件"><span data-icon="kit"></span><b id="coins">125</b></span>
  </div>
- <button id="tally" class="glass" title="Leaderboard · K" data-zh-title="排行榜 · K" aria-label="Score and leaderboard" data-zh-label="积分与排行榜"><span data-icon="star"></span><strong id="score">0</strong><small data-zh="积分">PTS</small><em id="combo" hidden></em><span class="rankTab"><span data-icon="trophy"></span><span data-zh="前十名">Top 10</span></span></button>
+ <button id="tally" class="glass" title="Leaderboard · K" data-zh-title="游戏排行 · K" aria-label="Score and leaderboard" data-zh-label="积分与游戏排行"><span data-icon="star"></span><strong id="score">0</strong><small data-zh="积分">PTS</small><em id="combo" hidden></em><span class="rankTab"><span data-icon="trophy"></span><span data-zh="游戏排行">Leaderboard</span></span></button>
  <button class="wave glass" id="stages" title="Waves and progress · L" data-zh-title="关卡与进度 · L" aria-label="Waves and progress" data-zh-label="关卡与进度">
   <div><span id="wave"></span><strong id="waveTitle"></strong></div><div id="steps"></div>
  </button>
@@ -1248,7 +1397,14 @@ body.inspecting #veil,body.inspecting #game>:not(#world),body.inspecting #arriva
 </main>
 <div id="veil" hidden><section id="dialog" class="glass" role="dialog" aria-modal="true" aria-labelledby="modalTitle"></section></div>
 <section id="arrival" role="dialog" aria-modal="true" aria-labelledby="gameTitle">
- <div class="poster" aria-hidden="true"></div>
+ <div class="poster" aria-hidden="true">
+  <div class="plane boulevard"></div>
+  <div class="plane visitor dart"></div>
+  <div class="plane sentry"></div>
+  <div class="plane visitor carrier"></div>
+  <div class="plane visitor guard"></div>
+  <div class="plane p17"></div>
+ </div>
  <div class="launch">
   <h1 id="gameTitle" aria-label="ANCHOR 17" data-zh-label="白昼锚点 · ANCHOR 17"><svg viewBox="0 0 1010 185" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" fill-rule="evenodd">
  <defs>
@@ -1305,13 +1461,19 @@ body.inspecting #veil,body.inspecting #game>:not(#world),body.inspecting #arriva
 </svg>
 </h1>
   <div class="kicker"><span data-zh="停车场塔防">PARKING LOT DEFENSE</span></div>
-  <p data-zh="充电还剩 17 分钟，守住车位，击退十波外星入侵。">17 minutes to charge. Ten waves to defend your spot.</p>
+  <div id="chooseThreat" hidden role="group" aria-label="Difficulty" data-zh-label="难度">
+   <button data-mode="easy" aria-pressed="false"><i></i><span data-zh="休闲">Easy</span></button>
+   <button data-mode="standard" aria-pressed="true"><i></i><span data-zh="标准">Standard</span></button>
+   <button data-mode="expert" aria-pressed="false"><i></i><span data-zh="专家">Expert</span></button>
+  </div>
   <div id="load"><div><div id="loading" role="status" data-zh="正在载入三维停车场">Loading the parking lot</div><div id="progress"><i></i></div></div></div>
   <div id="launchActions" hidden>
    <button id="briefing"><svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" aria-hidden="true"><path d="M2 5q5-2 10 1 5-3 10-1v14q-5-2-10 1-5-3-10-1ZM12 6v14"/></svg><b data-zh="操作教学">Learn to play</b></button>
    <button id="skipIntro"><b data-zh="跳过，直接进入">Skip to game</b><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="3" fill="none" aria-hidden="true"><path d="m4 5 7 7-7 7m9-14 7 7-7 7"/></svg></button>
   </div>
  </div>
+ <span id="tiltNote" role="status" hidden></span>
+ <p class="premise" data-zh="充电还剩 17 分钟。守住红车，击退 16 波入侵。">17 minutes to charge. 16 waves to defend your spot.</p>
 </section>
 <section id="lesson" hidden role="region" aria-labelledby="lessonTitle">
  <div id="lessonPointer" aria-hidden="true"><i></i><span></span><b></b></div>
@@ -1337,6 +1499,7 @@ body.inspecting #veil,body.inspecting #game>:not(#world),body.inspecting #arriva
 </section>
 <nav id="entryTools" aria-label="Intro controls" data-zh-label="开场设置" hidden>
  <button id="viewModels" aria-label="3D field guide" data-zh-label="三维图鉴"><span data-icon="kit"></span><b data-zh="三维图鉴">3D Field Guide</b></button>
+ <button id="tilt" hidden aria-label="Tilt to look around" data-zh-label="倾斜设备移动封面" title="Tilt to look around" data-zh-title="倾斜设备移动封面" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7.5" y="3" width="9" height="18" rx="2" transform="rotate(21 12 12)"/><path d="m4 5-2 3 3 1m15 10 2-3-3-1M11 17h.4"/></svg></button>
  <button id="introAudio"></button><button id="introLanguage"></button>
  <button id="lessonSkip" hidden><b data-zh="跳过">Skip</b><span data-icon="forward"></span></button>
 </nav>
@@ -1367,7 +1530,106 @@ body.inspecting #veil,body.inspecting #game>:not(#world),body.inspecting #arriva
   </div>
  </footer>
 </section>
-<script src="./lot/7b0568035969b8739294.js"></script>
+<script>// Painted planes and vector type are in the initial document, before the 3D download.
+// Everything moves as a rigid layer. Controls keep their original hit rectangles.
+(()=>{
+ const $=id=>document.getElementById(id),cover=$('arrival'),tilt=$('tilt');
+ const reduce=matchMedia('(prefers-reduced-motion: reduce)');
+ const layers=[['.boulevard',-.34],['.dart',-.68],['.sentry',.44],['.guard',.93],
+  ['.carrier',1.16],['.p17',1.43],['#gameTitle',.72]].map(([name,depth])=>[cover.querySelector(name),depth]);
+ const sensor=window.DeviceOrientationEvent,ask=typeof sensor?.requestPermission==='function';
+ const supported=!!sensor&&isSecureContext&&(ask||navigator.maxTouchPoints>0);
+ const radians=Math.PI/180,cap=x=>Math.max(-1,Math.min(1,x));
+ let enabled=supported&&!ask,live=false,tracking=false,base=null,drag=null,seq=0,px=0,py=0,x=0,y=0,ticket=0,last=0;
+ try{if(localStorage.getItem('anchor17.tilt')==='off')enabled=false}catch{}
+ function draw(){
+  const extent=Math.min(22,innerWidth*.019,innerHeight*.032);
+  for(const [plane,d] of layers){
+   const dx=(d*px*extent).toFixed(2),dy=(d*py*extent*.58).toFixed(2);
+   plane.style.setProperty('--pan',dx+'px');plane.style.setProperty('--lift',dy+'px')
+  }
+ }
+ function tick(t){
+  ticket=0;if(!live)return;
+  const k=1-Math.exp(-Math.min(50,t-last||17)*.013);
+  last=t;px+=(x-px)*k;py+=(y-py)*k;
+  if(Math.abs(px-x)+Math.abs(py-y)<.001){px=x;py=y}else ticket=requestAnimationFrame(tick);
+  draw()
+ }
+ function aim(u,v){
+  if(!live)return;
+  x=cap(u);y=cap(v);
+  if(!ticket){last=performance.now();ticket=requestAnimationFrame(tick)}
+ }
+ function turn(e){
+  if(!live||drag||!Number.isFinite(e.gamma)||!Number.isFinite(e.beta))return;
+  // Screen-space gravity, relative to the way this player picked up the device.
+  // Rotate into the current screen axes, including upside-down landscape.
+  const a=(screen.orientation?.angle??window.orientation??0)*radians;
+  const b=e.beta*radians,g=e.gamma*radians;
+  const gx=Math.sin(g)*Math.cos(b),gy=Math.sin(b),gz=Math.cos(g)*Math.cos(b);
+  const h=gx*Math.cos(a)+gy*Math.sin(a),v=gy*Math.cos(a)-gx*Math.sin(a);
+  if(!base||base.a!==a)base={a,h,v,gz};
+  const pitch=Math.atan2(v*base.gz-gz*base.v,v*base.v+gz*base.gz);
+  const roll=Math.atan2(h*Math.hypot(base.v,base.gz)-base.h*Math.hypot(v,gz),
+                         h*base.h+Math.hypot(base.v,base.gz)*Math.hypot(v,gz));
+  aim(-roll*3.5,-pitch*3.1)
+ }
+ function centre(){
+  base=drag=null;cover.classList.remove('dragging');aim(0,0)
+ }
+ function toggle(){
+  const active=!cover.hidden&&!document.hidden&&!document.body.classList.contains('inspecting');
+  live=active&&!reduce.matches;tilt.hidden=!live||!supported;
+  tilt.setAttribute('aria-pressed',String(enabled&&live));
+  const want=live&&enabled;
+  if(want!==tracking){
+   if(want)window.addEventListener('deviceorientation',turn,{passive:true});
+   else window.removeEventListener('deviceorientation',turn);
+   tracking=want;base=null
+  }
+  if(!live){seq++;cancelAnimationFrame(ticket);ticket=x=y=px=py=0;centre();draw()}
+ }
+ tilt.onclick=async()=>{
+  const own=++seq;
+  if(!enabled&&ask){
+   let ok=false;
+   try{ok=(await sensor.requestPermission())==='granted'}catch{}
+   if(own!==seq||!live)return;
+   if(!ok){
+    const note=$('tiltNote');note.hidden=false;
+    note.textContent=document.documentElement.lang==='en'?'Tilt unavailable. Drag the artwork.':'体感未开启，可直接拖动封面。';
+    clearTimeout(note.hide);note.hide=setTimeout(()=>note.hidden=true,3000);return
+   }
+  }
+  enabled=!enabled;$('tiltNote').hidden=true;
+  try{localStorage.setItem('anchor17.tilt',enabled?'on':'off')}catch{}
+  centre();toggle()
+ };
+ cover.addEventListener('pointerdown',e=>{
+  if(!live||!e.isPrimary||e.button||e.target.closest('button'))return;
+  drag={id:e.pointerId,x:e.clientX,y:e.clientY,px,py};
+  cover.setPointerCapture(e.pointerId);cover.classList.add('dragging')
+ });
+ cover.addEventListener('pointermove',e=>{
+  if(drag?.id===e.pointerId)aim(drag.px+(e.clientX-drag.x)/(innerWidth*.24),
+                                drag.py+(e.clientY-drag.y)/(innerHeight*.24))
+ });
+ for(const name of ['pointerup','pointercancel','lostpointercapture']){
+  cover.addEventListener(name,e=>{if(e.pointerId===drag?.id)centre()})
+ }
+ window.addEventListener('resize',centre);window.addEventListener('blur',centre);
+ window.addEventListener('orientationchange',centre);
+ screen.orientation?.addEventListener?.('change',centre);
+ reduce.addEventListener?.('change',toggle);
+ document.addEventListener('visibilitychange',toggle);
+ const observer=new MutationObserver(toggle);
+ observer.observe(cover,{attributes:true,attributeFilter:['hidden']});
+ observer.observe(document.body,{attributes:true,attributeFilter:['class']});
+ toggle()
+})();
+</script>
+<script src="./lot/878c482d67a3e8388124.js"></script>
 </body><!--
 白昼锚点 / ANCHOR 17
 本地交互原型  ·  Prototype for local evaluation
