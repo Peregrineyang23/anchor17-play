@@ -11,7 +11,7 @@
 <link rel="apple-touch-icon" href="./touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
-<link rel="preload" href="./lot/dea9006f2b673dae90aa.js" as="script">
+<link rel="preload" href="./lot/8068c51dfa74924597dd.js" as="script">
 <meta name="description" content="Defend the red car through 16 waves of alien invaders. Play on your phone, tablet or computer.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#101e2e">
@@ -750,6 +750,40 @@ html[lang="en"] #story{letter-spacing:.015em;max-width:calc(100vw - 500px)}
  #dialog.settings #weatherGrid button small{display:none}
 }
 
+/* Keep the last view of the burning base clear of the retry card. */
+#game.loss>:not(#world){visibility:hidden}
+#veil.loss{backdrop-filter:none;-webkit-backdrop-filter:none;align-items:end;padding:var(--top,16px) var(--end,16px) max(16px,env(safe-area-inset-bottom)) var(--start,16px);background:linear-gradient(0deg,#160b08b3,transparent 68%)}
+#veil.loss #dialog{border-color:#ff986462;background:linear-gradient(138deg,#392d28ed,#161c22f7);animation:loss-in .66s ease-out both}
+#veil.loss .eyebrow{color:#ffac77}
+#veil.loss #dialog .row{flex-wrap:wrap}
+@keyframes loss-in{0%,35%{opacity:0;transform:translateY(10px)}100%{opacity:1;transform:translateY(0)}}
+@media(min-aspect-ratio:119/100){
+ #veil.loss{align-items:center;justify-items:end;background:linear-gradient(270deg,#180c09ad,transparent 70%)}
+ #veil.loss #dialog{width:min(47vw,480px);margin-right:2vw}
+}
+@media(max-height:520px){
+ #veil.loss #dialog{padding:15px 16px}
+ #veil.loss #dialog .row{margin-top:12px;gap:6px}
+ #veil.loss #dialog .row button:not(.ranksLink){padding:0 11px;font-size:12px}
+ #veil.loss #dialog p{line-height:1.4;margin-top:7px}
+}
+@media(prefers-reduced-motion:reduce){#veil.loss #dialog{animation:none}}
+
+/* A single clock near the map control. Bay badges repeat its fill at a glance. */
+#drive{position:absolute;left:0;bottom:calc(100% + 8px);height:33px;display:flex;align-items:center;gap:7px;color:var(--ice);pointer-events:none;border-radius:18px;overflow:hidden;padding:0 13px 3px;font-size:12px;white-space:pre;font-variant-numeric:tabular-nums}
+#drive svg{width:17px;height:17px}
+#drive.burst{color:var(--gold)}
+#drive i,#stance.meter:after,#morph.meter:after{content:'';position:absolute;height:2px;bottom:3px;left:13%;width:74%;transform:scaleX(var(--fill,1));transform-origin:left;background:currentColor;border-radius:4px}
+#morph.meter{position:relative}
+#morph.meter:after{color:var(--ice);height:3px;bottom:4px}
+#stance.meter:disabled,#morph.meter:disabled{opacity:.82;cursor:default}
+#pins .energy{display:none}
+#pins [data-meter] .energy{display:block;position:absolute;height:3px;bottom:1px;width:64%;left:18%;background:currentColor;border-radius:2px;transform:scaleX(var(--fill,1));transform-origin:left;pointer-events:none}
+#pins [data-meter] svg{transform:translateY(-1px)}
+#pins [data-mode=recharging]{background:#0e3036e0;color:var(--ice);border-color:#86dedb}
+@media(max-height:500px){#drive{height:27px;bottom:calc(100% + 5px);font-size:11px;padding:0 10px 2px}}
+
+
 
 /* Match the score chip and battle report, including the compact landscape HUD. */
 #game #tally{pointer-events:auto;cursor:pointer}
@@ -1379,6 +1413,7 @@ body.inspecting #veil,body.inspecting #game>:not(#world),body.inspecting #arriva
 </aside>
 <div class="bottom">
  <div id="modes" class="glass"><button class="chosen" id="tactical" data-zh="俯视" title="Command view · F" data-zh-title="俯视指挥 · F"><span data-icon="layers"></span>Map</button><button id="take" title="Take over selected car · F" data-zh-title="接管选中的车 · F"><span data-icon="wheel"></span>Enter</button></div>
+ <div id="drive" class="glass" hidden><span data-icon="Sentry"></span><b id="driveText"></b><i></i></div>
  <div id="tip"></div>
  <div id="goArea">
   <button id="go">Defend <span data-icon="forward"></span></button>
@@ -1629,7 +1664,7 @@ body.inspecting #veil,body.inspecting #game>:not(#world),body.inspecting #arriva
  toggle()
 })();
 </script>
-<script src="./lot/878c482d67a3e8388124.js"></script>
+<script src="./lot/1c85f532ce6b03a387db.js"></script>
 </body><!--
 白昼锚点 / ANCHOR 17
 本地交互原型  ·  Prototype for local evaluation
