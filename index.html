@@ -2,16 +2,18 @@
 <html lang="en">
 <meta charset="utf-8">
 <meta name="anchor-online" content="device">
-<link rel="preload" href="./lot/65d18a5a6a6445d97d50.jpg" as="image" fetchpriority="high">
+<link rel="preload" href="./lot/4813e218d99bd0a439dd.jpg" as="image" media="(min-aspect-ratio:5/4)" fetchpriority="high">
+<link rel="preload" href="./lot/21b508dd8afd24c930e9.jpg" as="image" media="(max-aspect-ratio:699/1000)" fetchpriority="high">
+<link rel="preload" href="./lot/375a4671f00655c9c30e.jpg" as="image" media="(min-aspect-ratio:7/10) and (max-aspect-ratio:1249/1000)" fetchpriority="high">
 <meta name="robots" content="noindex,nofollow">
 <link rel="icon" href="./favicon.svg">
 <link rel="apple-touch-icon" href="./touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
-<link rel="preload" href="./lot/44f0f44980d80404b160.js" as="script">
+<link rel="preload" href="./lot/45f1458312c854f1ef4e.js" as="script">
 <meta name="description" content="Defend the red car through 10 waves of alien invaders. Play on your phone, tablet or computer.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#162928">
+<meta name="theme-color" content="#101e2e">
 <title>ANCHOR 17 · Parking Lot Defense</title>
 <style>*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 :root{color-scheme:dark;--ice:#9cf8ea;--gold:#ffdb98;--warm:#ffad77;--glass:linear-gradient(139deg,#223134bd,#0e181fcc 92%);--edge:clamp(16px,2.4vw,42px)}
@@ -657,6 +659,27 @@ html[lang="en"] #story{letter-spacing:.015em;max-width:calc(100vw - 500px)}
  #dialog.settings #automatic{height:38px}
 }
 
+/* Lv.6 readout stays at the former purchase position, with no action on it. */
+.option.finalGrade{border-color:#ffd27c9c;background:linear-gradient(120deg,#eeb14126,#ffcb5911)}
+.option.finalGrade b{color:#ffe2a4}
+.sheet .option.maxed{align-items:center;background:#122126;border-color:#72857f5c}
+.option.maxed b{display:flex;align-items:center;gap:6px;color:var(--ice);white-space:nowrap}
+.option.maxed small{white-space:nowrap;text-align:center;letter-spacing:-.025em}
+#pins [data-mode=mech]{color:#ffdb95;border-color:#ffda9a;background:#1c2123de}
+#game.revealing #pins button:not(.sel){opacity:.33}
+#game.revealing #pins button.sel{visibility:hidden}
+@media(max-width:760px),(max-height:510px){
+ .sheet .maxed{padding-inline:2px}
+ .option.maxed b{font-size:12px}
+ .option.maxed small{font-size:10px}
+ .option.maxed svg{height:15px;width:15px}
+}
+@media(max-width:510px){
+ .sheet .option.maxed b{font-size:11px}
+ .sheet .option.maxed small{white-space:normal;font-size:10px}
+ .sheet .option.maxed svg{display:none}
+}
+
 /* Match the score chip and battle report, including the compact landscape HUD. */
 #game #tally{pointer-events:auto;cursor:pointer}
 #game #tally:disabled{opacity:1;pointer-events:none}
@@ -792,175 +815,295 @@ html[lang="en"] #story{letter-spacing:.015em;max-width:calc(100vw - 500px)}
  #rankScope{letter-spacing:0}
 }
 
-/* Title screen / game-rendered plate. The charge readout and the next action
-   stay inside the cutouts on phones, even in very short landscape viewports. */
+/* Daybreak / painted, title-free plates. All lettering is live vector or DOM. */
 #arrival,#lesson,#entryTools{
- --gutter:max(env(safe-area-inset-left,0px) + 14px,clamp(22px,5.65vw,138px));
- --rim:max(env(safe-area-inset-top,0px) + 10px,clamp(14px,5.44dvh,66px));
- --foot:max(env(safe-area-inset-bottom,0px) + 10px,clamp(17px,5.75dvh,76px));
- --mono:ui-monospace,"SFMono-Regular",Consolas,"Liberation Mono",monospace;
- color:#f9fcff;isolation:isolate;touch-action:none
+ --gutter:max(calc(env(safe-area-inset-left) + 12px),clamp(16px,2.5vw,66px));
+ --right:max(calc(env(safe-area-inset-right) + 12px),clamp(16px,2.5vw,66px));
+ --rim:max(calc(env(safe-area-inset-top) + 9px),clamp(12px,3.6dvh,63px));
+ --mono:ui-monospace,"SFMono-Regular",Consolas,monospace;
+ --paper:#fff7e6;--ink:#091824;--flame:#ffb23c;
+ color:var(--paper);touch-action:none;isolation:isolate
 }
 #arrival,#lesson{position:fixed;inset:0;z-index:15;overflow:hidden}
-#arrival{background:#0a1b23;display:flex;align-items:center;padding-left:var(--gutter)}
-#arrival .poster,#arrival:before,#arrival:after{position:absolute;inset:0;content:"";pointer-events:none}
-#arrival .poster{
- --cover-image:url('./lot/65d18a5a6a6445d97d50.jpg');
- background:linear-gradient(90deg,#05131cea 0%,#06171fd9 23%,#09162180 38%,#02162006 57%,transparent 100%),
- radial-gradient(ellipse at 69% 51%,transparent 36%,#010b174f 82%),
- var(--cover-image) 61% 46%/cover no-repeat;
- z-index:-3
+#arrival{
+ background:#0c1a29;
+ --cover-image:url('./lot/4813e218d99bd0a439dd.jpg');
+ --tall-image:url('./lot/21b508dd8afd24c930e9.jpg');
+ --square-image:url('./lot/375a4671f00655c9c30e.jpg')
 }
-#arrival:before{background:linear-gradient(180deg,#04121ba1,transparent 21%,transparent 74%,#010b15a6);z-index:-2}
-#arrival:after{background:linear-gradient(107deg,#09172440 33%,transparent 33.1%,transparent 34.2%,#0d202937 34.3%,transparent 44%);z-index:-1}
-#arrival .plug,#entryTools,.lessonHead{position:fixed;top:var(--rim);display:flex;align-items:center}
-#arrival .plug{gap:10px;left:var(--gutter);color:#f3f9fdcf;letter-spacing:.1em;font:600 clamp(10px,1vw,14px) var(--mono);height:44px}
-#arrival .plug svg{width:31px;color:var(--ice)}
-#arrival .plug b{font-weight:650;font-size:1.18em;color:var(--ice);letter-spacing:.035em}
-#arrival .plug i{height:13px;width:1px;background:#e6f5fa54;margin:0 4px}
-.launch{width:min(40.5vw,860px);margin-top:6.2dvh;text-shadow:0 2px 20px #0006}
-.launch .kicker,.lessonHead{display:flex;gap:13px;align-items:center;font:700 clamp(11px,.985vw,18px) var(--mono);letter-spacing:.212em;color:#bbfff1}
-.launch .kicker i,.lessonHead i{display:inline-block;width:2.3em;height:3px;background:var(--ice);transform:skew(-32deg)}
-#gameTitle{line-height:1;margin:clamp(12px,2.75dvh,42px) 0 clamp(8px,1.24dvh,20px) -.241vw}
-#gameTitle svg{width:100%;display:block;filter:drop-shadow(0 4px 8px #020a1285)}
-#gameTitle .hanMark,html:lang(zh) #gameTitle .latinMark{display:none}
-html:lang(zh) #gameTitle .hanMark{display:inline}
-.launch h2{font-weight:770;font-size:clamp(22px,min(2.62vw,5.12dvh),53px);letter-spacing:-.026em;line-height:1.19;color:#fff}
-.launch p{max-width:min(31vw,33em);font-size:clamp(14px,min(1.32vw,2.58dvh),25px);font-weight:450;line-height:1.54;color:#e1ecf1;margin-top:clamp(10px,1.65dvh,24px);text-wrap:pretty}
-html:lang(zh) .launch p{letter-spacing:.029em;line-height:1.71}
-#arrival #load,#launchActions{position:static;background:none;backdrop-filter:none;text-align:left;min-height:57px;margin-top:clamp(21px,4.72dvh,72px)}
-#arrival #load{display:block}
-#arrival #loading{margin:0;font:500 clamp(12px,1.03vw,17px) var(--mono);max-width:36em;line-height:1.5}
-#arrival #progress{margin:14px 0;width:min(284px,74%)}
-#launchActions,.lessonActions{display:flex;align-items:center;gap:clamp(16px,2.31vw,41px)}
-#launchActions button,#lesson .lessonActions button,#entryTools button{font-size:clamp(14px,1.24vw,21px);font-weight:640;letter-spacing:0;height:clamp(50px,7.18dvh,76px);gap:10px;line-height:1.12}
-#launchActions button{font-size:clamp(15px,1.295vw,23px)}
-#launchActions button:first-child,#launchActions.returning #skipIntro,#lessonNext{
- color:#082426;background:linear-gradient(116deg,#bcfff2 5%,#84f5db 100%);height:clamp(53px,7.46dvh,76px);
- clip-path:polygon(13px 0,100% 0,100% calc(100% - 13px),calc(100% - 13px) 100%,0 100%,0 13px);
- padding:0 clamp(20px,1.971vw,43px)
+.poster{position:absolute;inset:0;z-index:-1;background:center top/cover var(--cover-image) no-repeat}
+.poster:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#031324ce,transparent 35%)}
+.launch{
+ --action:clamp(48px,6.8dvh,96px);--space:clamp(7px,1.15dvh,22px);
+ position:absolute;inset:63% 0 0;
+ display:flex;flex-direction:column;align-items:center;justify-content:center;
+ padding-bottom:max(env(safe-area-inset-bottom,0px),2dvh);
+ text-align:center
 }
-#launchActions.returning #skipIntro{order:-1}
-#launchActions.returning #briefing{background:none;color:#fff;padding:0;clip-path:none}
-#launchActions button:hover,#lessonNext:hover{filter:brightness(1.11)}
-#launchActions #briefing span{opacity:.78;font:.852em var(--mono);letter-spacing:0}
-#launchActions b{font-weight:700}
-#launchActions svg{display:block;width:1.125em;height:1.125em}
-#launchActions #briefing svg{width:.81em}
-#launchActions #skipIntro:hover span{transform:translateX(4px)}
-#launchActions #skipIntro span{transition:transform .25s}
-#entryTools{z-index:17;right:max(env(safe-area-inset-right,0px) + 11px,4.15vw);gap:9px}
-#entryTools button,#lessonPause{
- min-width:44px;height:44px;border:1px solid #e2f5f44a;border-radius:50%;padding:0;
- color:#fbffff;background:#0618209c;backdrop-filter:blur(9px)
+#gameTitle{padding:0;margin:0;line-height:0;width:min(92vw,89dvh);max-height:17dvh;filter:drop-shadow(0 .32dvh .34dvh #061222ad)}
+#gameTitle svg{width:100%;height:100%;display:block;overflow:visible}
+#gameTitle .hanMark,:lang(zh) #gameTitle .latinMark{display:none}
+:lang(zh) #gameTitle .hanMark{display:initial}
+:lang(zh) #gameTitle{width:min(90vw,84dvh)}
+.kicker{color:#ffdda0;display:flex;align-items:center;gap:1.15em;font:800 clamp(10px,1.38dvh,24px)/1.3 system-ui,sans-serif;letter-spacing:.44em;margin:.1dvh 0 .3dvh;text-shadow:0 1px 4px #091620}
+.kicker span{padding-left:.44em}
+.kicker:before,.kicker:after{content:"";height:5px;width:min(8vw,11dvh);background:linear-gradient(90deg,#ffae4100 0,#ffad41 84%,transparent 84%,transparent 88%,#ffaf49 88%,#ffaf49 92%,transparent 92%,transparent 95%,#ffaf49 95%);transform:skew(-28deg)}
+.kicker:after{transform:skew(-28deg) scaleX(-1)}
+:lang(zh) .kicker{font-size:clamp(11px,1.64dvh,25px);letter-spacing:.64em}
+.launch p{font-size:clamp(13px,1.97dvh,35px);margin:var(--space) 0 0;line-height:1.42;letter-spacing:.022em;color:#fff4e5;text-shadow:0 1px 6px #061523;max-width:94vw;text-wrap:balance}
+#launchActions,#arrival #load{margin-top:calc(var(--space)*1.65);height:var(--action);flex-shrink:0}
+#launchActions{display:flex;align-items:stretch;gap:max(12px,calc(var(--action)*.28))}
+#launchActions button{
+ color:var(--paper);font-size:clamp(14px,2.07dvh,33px);letter-spacing:.018em;
+ background:#14283bed;transform:skewX(-12deg);border:1.5px solid #f8e6cc97;
+ box-shadow:0 4px 0 #061323,0 9px 23px #02091157;
+ border-radius:.4em;width:clamp(163px,25dvh,415px);gap:.72em
 }
-#entryTools #introLanguage,#entryTools #lessonSkip{border-radius:26px;padding:0 18px;gap:6px;font-size:14px}
-#entryTools #lessonSkip{border-color:transparent;background:#05121ac7}
-#entryTools button svg,.lessonActions button svg{display:block;width:21px;height:21px}
-#entryTools button:hover,#lessonPause:hover{background:#253c41ed}
-#launchActions button:focus-visible,#lessonNext:focus-visible{outline:3px solid white;outline-offset:-6px}
-#lesson{pointer-events:auto;--gutter:max(env(safe-area-inset-left) + 15px,4.2vw)}
-#game.touring>:not(#world):not(#vignette){display:none!important}
-#game.touring.inside #hud{display:block!important}
-#lesson .frameGlow{position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,#04121ae6 0%,transparent 21%,transparent 54%,#040d16c4 80%,#050e17f5 100%)}
-.lessonHead{height:44px;left:var(--gutter);font-size:clamp(11px,1.21vw,18px);text-shadow:0 1px 4px #000;letter-spacing:.134em}
-#lessonPart{color:#fff;font-weight:500;letter-spacing:.02em}
-#lesson footer{position:absolute;bottom:calc(var(--foot) + 14px);left:var(--gutter);right:max(env(safe-area-inset-right) + 14px,4.15vw);display:flex;gap:2.2vw;align-items:flex-end;justify-content:space-between}
-#instructions{max-width:49em;text-shadow:0 2px 9px #021019}
-#lessonCaption{font-size:clamp(13px,1.12vw,22px);color:#9ef7df;font-weight:570;letter-spacing:.011em;line-height:1.4;min-height:1.4em}
-#lessonTitle{font-size:clamp(25px,min(3.41vw,5.6dvh),58px);letter-spacing:-.03em;line-height:1.22;margin:.26em 0 .21em}
-#lessonTip{font-size:clamp(15px,min(1.42vw,2.6dvh),27px);font-weight:500;color:#f1f5f9;line-height:1.46;text-wrap:pretty}
-.lessonActions{gap:13px;flex-shrink:0}
-#lesson .lessonActions button{height:clamp(46px,6.6dvh,62px)}
-#lesson #lessonPause{aspect-ratio:1;border-color:#daf5f58f}
-#lessonNext{min-width:8.43em}
-.lessonTrack{position:absolute;bottom:var(--foot);left:var(--gutter);right:max(env(safe-area-inset-right) + 15px,4.15vw);display:flex;gap:6px}
-.lessonTrack i{flex:1;height:3px;background:#d6f7ff4a;position:relative}
-.lessonTrack i:after{content:"";inset:0;position:absolute;background:var(--ice);transform-origin:left;transform:scaleX(var(--watched,0))}
-#lessonPointer{position:absolute;display:flex;flex-direction:column;align-items:center;transform:translate(-50%,-100%);filter:drop-shadow(0 2px 6px #091826b0)}
-#lessonPointer b{order:-1;background:#071b24e0;border:1px solid #a4fff5c2;border-radius:24px;padding:7px 15px;color:var(--ice);font-size:clamp(13px,1.15vw,20px);white-space:nowrap}
-#lessonPointer span{width:1px;height:clamp(22px,6dvh,84px);background:currentColor;color:var(--ice);position:relative}
-#lessonPointer span:after{content:"";position:absolute;left:-5.5px;bottom:-3px;width:11px;height:11px;border:2px solid #fff;border-radius:50%;background:#86fced;box-shadow:0 0 0 6px #6fffe34f,0 0 28px 8px #4ff9d371}
-#lessonPointer.enemy b{color:#ffd0a9;border-color:#ff9757}
-#lessonPointer.enemy span{color:#ff9858}
-#lessonPointer.enemy span:after{background:#ff7430;box-shadow:0 0 0 6px #ff8b4570,0 0 30px 8px #ff7b475d}
-#lessonPointer.aim{transform:translate(-50%,-50%);border:1px solid #9bfad9;border-radius:50%;width:54px;height:54px}
-#lessonPointer.aim span{position:absolute;top:50%;height:1px}
-#lessonPointer.aim span:after{width:5px;height:5px;left:-2px;top:-2px;border:none;box-shadow:none}
-#lessonPointer.aim b{position:absolute;top:115%;font-size:12px;padding:5px 11px}
-@media(min-aspect-ratio: 2/1){
- #arrival .poster{inset:0 0 0 9%;background-position:50% 48%}
- #arrival:before{background:linear-gradient(90deg,#06131b 10%,transparent 54%),linear-gradient(180deg,#0818276b,transparent 20%,transparent 75%,#08142175)}
- .launch{width:min(41.8vw,84dvh)}
+#launchActions button>*{transform:skewX(12deg)}
+#launchActions button b{font-weight:760}
+#launchActions svg{width:1.24em;height:1.24em}
+#launchActions:not(.returning) #briefing,#launchActions.returning #skipIntro{
+ order:-1;color:#1c1821;background:linear-gradient(175deg,#ffe68d 0,#ffb43a 68%,#ffa62a 100%);border-color:#ffe398;
+ box-shadow:0 4px 0 #c94222,0 8px 21px #070c17a8
 }
-@media(max-aspect-ratio: 4/3){
- #arrival .poster{background-position:77% center}
- #arrival:before{background:linear-gradient(92deg,#071620f5,transparent 72%),linear-gradient(180deg,#061521aa,transparent 20%,transparent 75%,#04121bbd)}
- .launch{width:45vw}.launch p{max-width:40vw}
+#launchActions button:focus-visible,#entryTools button:focus-visible,#lesson button:focus-visible{outline:3px solid #fff;outline-offset:4px}
+@media(hover:hover){
+ #launchActions button:hover{filter:brightness(1.12);transform:translateY(-3px) skewX(-12deg)}
+ #entryTools button:hover{background:#142638}
 }
-@media(max-height:550px) and (orientation:landscape){
- #arrival,#lesson,#entryTools{--rim:max(env(safe-area-inset-top) + 4px,9px);--foot:max(16px,env(safe-area-inset-bottom) + 8px)}
- #arrival .plug{gap:7px;font-size:10px}#arrival .plug svg{width:25px}
- #entryTools button{height:42px;min-width:42px}
- .launch{margin-top:8.7dvh;width:42vw}
- .launch .kicker{font-size:10px;gap:8px}
- #gameTitle{margin:11px 0 7px}
- .launch h2{font-size:clamp(17px,5.5dvh,27px)}
- .launch p{max-width:39vw;font-size:clamp(12px,3.5dvh,16px);line-height:1.38;margin-top:7px}
- #arrival #load,#launchActions{margin-top:4.2dvh;gap:14px;min-height:44px}
- #launchActions button,#launchActions button:first-child,#launchActions.returning #skipIntro,#lesson .lessonActions button{height:44px;font-size:14px}
- #launchActions button:first-child,#launchActions.returning #skipIntro{padding:0 15px;gap:7px}
- .lessonHead{font-size:10px;gap:8px}
- .lessonTrack i{height:2px}
- #lessonTip{font-size:13px;line-height:1.29}
- #lessonTitle{font-size:clamp(18px,5.73dvh,24px);margin:.13em 0}
- #lessonCaption{font-size:12px}
- #lessonNext{min-width:74px;padding:0 13px}
- .lessonActions{gap:9px}
- #lesson .frameGlow{background:linear-gradient(180deg,#04121ad9,transparent 25%,transparent 46%,#040f19e3 82%,#050e17f5)}
- #lessonPointer b{padding:5px 11px;font-size:12px}
- #lessonPointer span{height:22px}
+#launchActions button:active{transform:translateY(2px) skewX(-12deg)}
+#arrival #load{position:relative;inset:auto;color:var(--paper);background:none;backdrop-filter:none;place-content:center}
+#arrival #loading{font-size:clamp(13px,1.8dvh,26px);margin:0;color:#fff1d5;letter-spacing:.04em}
+#arrival #progress{width:min(68vw,49dvh);height:4px;background:#fff4;margin:1.35dvh auto 0;border-radius:0;overflow:hidden;transform:skew(-22deg)}
+#arrival #progress i{display:block;background:linear-gradient(90deg,#ff6434,#ffd575);height:100%;animation:readPack 3s ease-out forwards}
+@keyframes readPack{from{width:3%}to{width:91%}}
+#entryTools{position:fixed;inset:var(--rim) var(--right) auto var(--gutter);z-index:19;display:flex;gap:9px;justify-content:flex-end;pointer-events:none}
+#entryTools button,#lesson button{pointer-events:auto;background:#0a1a2ad9;box-shadow:0 2px 4px #08102139;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid #ffefd261;border-radius:12px;font-size:clamp(13px,1.82dvh,25px);font-weight:650;color:var(--paper);height:clamp(44px,5.6dvh,66px);min-width:44px}
+#entryTools #viewModels{margin-right:auto}
+#entryTools #introLanguage,#entryTools #lessonSkip{padding:0 17px;gap:6px}
+#entryTools #introAudio{width:clamp(44px,5.6dvh,66px)}
+#entryTools button svg{width:1.4em;height:1.4em}
+#entryTools #viewModels svg{color:#ffca75}
+@media(min-aspect-ratio:2/1){
+ .poster{background-size:100% 100%}
 }
-@media(max-height:365px) and (orientation:landscape){
- .launch .kicker{display:none}
- #arrival .plug{font-size:9px}#launchActions{gap:12px}
- .launch{width:42vw}.launch p{max-width:41vw}
- #arrival:before{background:linear-gradient(90deg,#06131be8 10%,#06131b8f 38%,transparent 62%)}
- #launchActions button,#launchActions button:first-child,#launchActions.returning #skipIntro{font-size:12px}
- #entryTools #introLanguage,#entryTools #lessonSkip{font-size:12px;padding:0 13px}
- #lessonTip{font-size:12px}
+@media(min-aspect-ratio:5/2){
+ .poster{inset:0 auto 0 50%;width:250dvh;transform:translateX(-50%);mask-image:linear-gradient(90deg,transparent,#000 7% 93%,transparent)}
 }
-@media(max-aspect-ratio: 1/1){
- #arrival{padding:0;justify-content:center;align-items:flex-end}
- #arrival .poster{inset:0 0 auto;height:55%;background:linear-gradient(180deg,#02101ba6,transparent 31%,transparent 74%,#0a1b23 99.8%),var(--cover-image) 81% 55%/cover no-repeat}
- #arrival:after{display:none}
- #arrival:before{background:linear-gradient(0deg,#06131be0,transparent 50%)}
- .launch{margin:0 0 max(var(--foot),6.9dvh);width:min(87vw,60dvh)}
- .launch p{max-width:100%;font-size:clamp(14px,2.06dvh,20px)}.launch h2{font-size:clamp(23px,3.17dvh,37px)}
- #gameTitle{margin:1.8dvh 0 1dvh}
- #launchActions,#arrival #load{margin-top:3.2dvh;gap:18px}
- #lesson footer{align-items:stretch;flex-direction:column;gap:2.12dvh}
- #lesson .lessonActions{justify-content:flex-end}
- #lesson .frameGlow{background:linear-gradient(180deg,#04121ad9,transparent 25%,transparent 40%,#040f19eb 77%,#050e17f5)}
- #lesson .lessonActions button{height:46px}
- #lessonTip{font-size:15px}
- #entryTools #introLanguage,#entryTools #lessonSkip{padding:0 13px}
- #arrival .plug{font-size:10px;gap:7px}#arrival .plug svg{width:23px}
+@media(min-aspect-ratio:7/10) and (max-aspect-ratio:1249/1000){
+ .poster{background-image:var(--square-image);background-position:center 42%}
+ .launch{inset:60% 0 0}
 }
-@media(max-width:389px) and (orientation:portrait){
- #arrival .plug{font-size:9px}#arrival .plug i{margin:0}
- #entryTools{gap:5px}#entryTools #introLanguage,#entryTools #lessonSkip{padding:0 11px}
- #launchActions button,#launchActions button:first-child,#launchActions.returning #skipIntro{font-size:13px}
- .lessonHead{gap:7px;font-size:10px}
+@media(max-aspect-ratio:999/1000){
+ .launch{--space:clamp(6px,.88dvh,17px)}
+ .launch p{max-width:89vw;font-size:clamp(13px,min(3.44vw,1.84dvh),25px)}
+ #launchActions button{width:min(41vw,24dvh);font-size:clamp(13px,3.58vw,1.95dvh);gap:.54em}
+ .kicker{font-size:clamp(10px,1.2dvh,21px)}
 }
-@media(prefers-reduced-motion:reduce){
- #entryTools *,#arrival *,#lesson *{animation:none!important;transition:none!important}
+@media(max-aspect-ratio:699/1000){
+ .poster{inset:0 0 12% 0;background-image:var(--tall-image);background-size:cover;background-position:center 70%}
+ .poster:after{background:linear-gradient(0deg,#0c1a29,transparent 26%)}
+ .launch{inset:63% 0 calc(54px + max(1.6dvh,env(safe-area-inset-bottom))) 0;--action:clamp(44px,6dvh,66px);padding:0}
+ #arrival:not([hidden])~#entryTools{top:auto;bottom:max(1.6dvh,env(safe-area-inset-bottom));left:8vw;right:8vw;gap:8px}
+ #arrival:not([hidden])~#entryTools #viewModels{width:auto;gap:6px;padding:0 9px}
+ #arrival:not([hidden])~#entryTools #viewModels b{display:block}
+ #entryTools #introLanguage{padding:0 12px}
+}
+@media(min-aspect-ratio:125/100) and (max-aspect-ratio:169/100){
+ #arrival:not([hidden])~#entryTools #viewModels{width:44px;padding:0}
+ #arrival:not([hidden])~#entryTools #viewModels b{display:none}
+}
+@media(max-height:664px) and (orientation:landscape){
+ .launch{inset:63% 0 0;--action:clamp(44px,8.3dvh,51px);--space:1dvh}
+ .kicker{display:none}
+ #gameTitle,:lang(zh) #gameTitle{width:min(72vw,85dvh)}
+ #launchActions,#arrival #load{margin-top:2dvh}
+ #launchActions button{width:clamp(147px,29dvh,184px)}
+}
+@media(max-height:515px) and (orientation:landscape){
+ .launch p{display:none}
+ .launch{padding-bottom:max(1.5dvh,env(safe-area-inset-bottom))}
+ #entryTools{gap:5px}
+ #entryTools #introLanguage,#entryTools #lessonSkip{padding:0 12px}
+}
+@media(max-height:375px) and (orientation:landscape){
+ #gameTitle,:lang(zh) #gameTitle{width:78dvh}
+ #launchActions,#arrival #load{margin-top:1dvh}
+}
+@media(max-height:712px) and (orientation:portrait){
+ .launch{--action:44px}
+ .kicker{display:none}
+}
+@media(max-height:655px) and (max-aspect-ratio:699/1000){
+ .launch p{display:none}
+ .launch{--space:3px}
+ .poster{inset:0 0 15%}
+}
+@media(max-aspect-ratio:699/1000) and (min-aspect-ratio:3/5){
+ .poster{background-position:center 58%}
+}
+@media (prefers-reduced-motion:reduce){
+ #arrival *{animation:none!important;transition:none!important}
 }
 
+/* Training uses the actual workshop, cockpit and canvas. The overlay catches
+   only the secondary controls; each highlighted game button remains live. */
+#game.touring .top,#game.touring #side,#game.touring #radio,#game.touring #pins,
+#game.touring #story,#game.touring #notice,#game.touring #pilotControls,
+#game.touring #lens,#game.touring #tip,#game.touring #take,#game.touring #stance,
+#game.touring:not([data-practice="7"]) #modes,#game.touring:not([data-practice="3"]) #goArea,
+#game.touring:not([data-practice="6"]) #trigger{display:none!important}
+#game.touring #panel button:not(.coachTarget){opacity:.5}
+#game.touring #panel .options button:not(.coachTarget){opacity:.59}
+#game.touring #goArea{margin-left:auto}
+#game.touring #trigger{bottom:max(var(--safe),6dvh)}
+#game.touring .coachTarget{
+ outline:2px solid #fff0a2;outline-offset:3px;box-shadow:0 0 0 6px #ff92184f,0 0 28px #f994248c;
+ background:linear-gradient(145deg,#fff3ac,#ffbe47);color:#172125;
+ animation:coachPulse 1.46s infinite ease-in-out
+}
+#game.touring .coachTarget small,#game.touring .coachTarget .price,#game.touring .coachTarget b,
+#game.touring .coachTarget span{color:#19222a!important}
+#game.touring #panel{border-color:#9cc3c97d}
+#game.touring #modes{border-color:transparent}
+@keyframes coachPulse{50%{box-shadow:0 0 0 8px #ffbd415e,0 0 46px #ffa621c4;outline-color:white}}
+#lesson{
+ pointer-events:none;
+ color:#f9fcff;--lit:#ffce77;
+ background:linear-gradient(148deg,#08151b8a,transparent 36%)
+}
+.lessonCard{
+ pointer-events:none;position:absolute;left:var(--gutter);top:var(--rim);
+ width:clamp(305px,29vw,490px);padding:clamp(15px,1.35vw,26px);
+ background:linear-gradient(147deg,#112730f5 0%,#0d1c25e6 85%);
+ border-radius:23px;border:1px solid #d1f3f73d;
+ box-shadow:0 7px 30px #0713242b;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)
+}
+.lessonCard header,.lessonTrack,#instructions,.lessonActions,.lessonGlyph{display:flex;align-items:center}
+.lessonCard header{gap:12px;font-size:clamp(11px,.85vw,15px);font-weight:780;letter-spacing:.16em;color:var(--ice)}
+#lessonPart{color:#fff;letter-spacing:.025em;font-size:1.09em;white-space:nowrap}
+.lessonTrack{gap:4px;flex:1}
+.lessonTrack i{height:4px;border-radius:8px;background:#94acb459;flex:1}
+.lessonTrack .done{background:var(--ice)}
+.lessonTrack .now{background:var(--lit)}
+#instructions{gap:14px;margin-top:16px;align-items:flex-start}
+.lessonGlyph{width:clamp(35px,3.4vw,53px);aspect-ratio:1;border-radius:14px;background:#ffd48519;justify-content:center;flex:none;color:var(--lit)}
+.lessonGlyph svg{width:59%;height:59%}
+#lessonTitle{font-size:clamp(19px,1.54vw,28px);line-height:1.21;letter-spacing:-.016em;margin:0;text-wrap:balance}
+#lessonTip{margin:.43em 0 0;line-height:1.47;color:#d8e1e7;font-size:clamp(14px,1.09vw,19px);text-wrap:pretty}
+.lessonActions{gap:10px;margin-top:14px}
+#lesson .lessonActions button{border-color:#c1dfe733;background:#defaff0a;color:#edf7ff;min-height:44px}
+#lesson #lessonNext{padding:0 14px;border-radius:14px;font-size:clamp(13px,1.05vw,19px);gap:9px}
+#lesson #lessonRepeat{border-radius:14px;font-size:13px;width:clamp(44px,5.6dvh,66px)}
+#lesson .lessonActions svg{width:1.36em;height:1.36em}
+#lesson #lessonNext:hover,#lesson #lessonRepeat:hover{background:#d6fbff21}
+#lesson[data-practice="9"] #lessonNext{background:var(--lit);color:#172736;font-weight:750}
+#lessonPointer{
+ --ring:clamp(56px,10dvh,118px);--ping:#82fff0;
+ position:absolute;transform:translate(-50%,-50%);
+ width:var(--ring);height:var(--ring);color:var(--ping);filter:drop-shadow(0 1px 3px #0718249e)
+}
+#lessonPointer i,#lessonPointer span{position:absolute;inset:0;border-radius:50%}
+#lessonPointer span{outline:2px solid currentColor;outline-offset:-2px;background:radial-gradient(transparent 48%,#aefff83a);box-shadow:0 0 0 6px #071a263d}
+#lessonPointer span:before,#lessonPointer span:after{content:"";position:absolute;inset:-9%;border-radius:50%;border:1.5px solid currentColor;animation:pingMark 1.9s both ease-out infinite}
+#lessonPointer span:after{animation-delay:-.93s}
+#lessonPointer b{
+ position:absolute;left:50%;bottom:calc(100% + 15px);transform:translateX(-50%);background:#091d29ec;
+ color:var(--ping);font-size:clamp(13px,1.12vw,19px);font-weight:720;padding:.37em .95em;white-space:nowrap;
+ border-radius:30px;border:1px solid currentColor
+}
+#lessonPointer b:after{content:"";position:absolute;top:100%;left:50%;width:2px;height:14px;background:currentColor}
+#lessonPointer.enemy{--ping:#ffca71}
+#lessonPointer.orbit{--ring:clamp(68px,12dvh,133px)}
+#lessonPointer.orbit span{width:70%;height:70%;inset:15%;animation:sweepHint 2.1s ease-in-out infinite;box-shadow:0 0 0 6px #02141a33}
+#lessonPointer.orbit i{inset:49% -82%;height:2px;background:currentColor;border-radius:0}
+#lessonPointer.orbit i:before,#lessonPointer.orbit i:after{
+ content:"";position:absolute;width:12px;height:12px;border-top:2px solid currentColor;border-left:2px solid currentColor;top:-6px;left:0;transform:rotate(-45deg)
+}
+#lessonPointer.orbit i:after{right:0;left:auto;transform:rotate(135deg)}
+#lessonPointer.holding i{inset:-8%;background:conic-gradient(#ffcf73 calc(var(--hold,0)*1turn),transparent 0);mask-image:radial-gradient(transparent 59%,black 61%);z-index:2}
+@keyframes pingMark{from{transform:scale(.92);opacity:.97}to{transform:scale(1.4);opacity:0}}
+@keyframes sweepHint{0%,100%{transform:translateX(-90%)}50%{transform:translateX(90%)}}
+@media(orientation:landscape) and (max-height:600px), (orientation:landscape) and (max-width:895px){
+ #lesson,#lesson~#entryTools{--rim:max(calc(env(safe-area-inset-top) + 4px),10px)}
+ #lesson .lessonCard{width:min(39vw,338px);padding:11px 14px;border-radius:18px}
+ #instructions{margin-top:7px;gap:9px}
+ .lessonCard header{font-size:10px;gap:9px}
+ .lessonGlyph{width:28px;border-radius:9px}
+ #lessonTitle{font-size:16px}
+ #lessonTip{font-size:12px;line-height:1.31;margin-top:4px}
+ .lessonActions{gap:6px;margin-top:9px}
+ #lessonPointer{--ring:46px}
+ #lessonPointer.orbit{--ring:55px}
+ #lessonPointer b{font-size:11px;bottom:calc(100% + 8px)}
+ #lessonPointer b:after{height:7px}
+ #lesson .lessonActions button{font-size:12px!important;height:44px}
+ #lessonRepeat{width:44px!important}
+}
+@media(orientation:landscape) and (max-width:740px),(orientation:landscape) and (max-height:365px){
+ .lessonGlyph{display:none}
+ #lesson .lessonCard{width:38vw;padding:9px 12px}
+ #lessonTitle{font-size:15px}
+ .lessonActions{margin-top:6px}
+ #lessonNext{padding:0 10px!important}
+ #lessonPointer,#lessonPointer.orbit{--ring:42px}
+ .lessonTrack{gap:2px}
+}
+@media (orientation:portrait) and (max-width:760px){
+ #lesson .lessonCard{width:auto;right:var(--right);top:calc(var(--rim) + 55px);padding:13px 15px;border-radius:18px}
+ #instructions{margin-top:9px;gap:11px}
+ #lessonTitle{font-size:18px}
+ #lessonTip{font-size:13px;line-height:1.35;margin-top:5px}
+ .lessonActions{position:absolute;right:0;top:-55px;margin:0}
+ #lesson .lessonActions button{background:#0c2130dc;height:44px}
+ #lesson .lessonActions #lessonNext{padding:0 12px}
+ #lesson .lessonActions #lessonRepeat{display:none}
+ #lesson:not([hidden])~#entryTools{left:var(--gutter);right:var(--right);gap:5px;justify-content:flex-start}
+ #lesson:not([hidden])~#entryTools #introLanguage,#lesson:not([hidden])~#entryTools #lessonSkip{padding:0 9px}
+ .lessonGlyph{width:32px;border-radius:10px}
+ #lessonPointer b{font-size:12px}
+}
+@media (orientation:portrait) and (max-width:365px){
+ #lesson .lessonActions #lessonNext svg{display:none}
+ #lesson .lessonActions #lessonNext{font-size:12px;padding:0 9px}
+ #lesson:not([hidden])~#entryTools{gap:4px}
+ #lesson:not([hidden])~#entryTools #lessonSkip{gap:3px}
+ #lesson:not([hidden])~#entryTools #lessonSkip svg{display:none}
+}
+@media(prefers-reduced-motion:reduce){
+ #lesson *,#game.touring .coachTarget{animation:none!important}
+}
+
+/* The optional example follows the live target as the camera settles. */
+#exampleInput{
+ position:absolute;z-index:2;pointer-events:none;color:#fff9e5;
+ --size:clamp(38px,6.4dvh,77px);
+ filter:drop-shadow(0 3px 4px #06131dc9)
+}
+#exampleInput i{
+ display:block;position:absolute;left:0;top:0;transform:translate(-50%,-50%);
+ width:var(--size);height:var(--size);border:3px solid currentColor;border-radius:50%;background:#fffce56b
+}
+#exampleInput svg{position:absolute;width:calc(.71 * var(--size));left:-2px;top:-2px}
+#exampleInput.touch svg,#exampleInput:not(.key) kbd,#exampleInput.key i,#exampleInput.key svg{display:none}
+#exampleInput.touch i{box-shadow:0 0 0 7px #061e2975,0 0 0 9px #ffffff85}
+#exampleInput.press i{
+ background:#ffba3ad6;color:#fff4c7;box-shadow:0 0 0 6px #ffcf6a73,0 0 0 9px #ffb85f48;
+ transform:translate(-50%,-50%) scale(.72)
+}
+#exampleInput.press svg{transform:scale(.88);transform-origin:top left}
+#exampleInput kbd{
+ display:block;transform:translate(-50%,-50%);color:#0d2732;background:#fff6e0;border-radius:.42em;
+ padding:.42em .9em;box-shadow:0 5px #8aa3ae,0 7px #103047;
+ font:800 clamp(16px,2.9dvh,38px)/1.18 var(--mono);letter-spacing:.06em
+}
+#exampleInput.key.press kbd{transform:translate(-50%,calc(-50% + 4px));background:var(--lit);box-shadow:0 2px #976020}
+
+
 /* Inspection deck uses the game's WebGL surface and an independent scene. */
-#entryTools #viewModels{padding:0 15px;border-radius:24px;gap:8px;font-size:14px}
+#entryTools #viewModels{padding:0 15px;gap:8px}
 #viewModels b,#exitModels b{font-weight:600}
-#entryTools #viewModels svg{width:18px;height:18px;color:var(--ice)}
+#entryTools #viewModels svg{width:1.25em;height:1.25em}
 body.inspecting #veil,body.inspecting #game>:not(#world),body.inspecting #arrival,body.inspecting #entryTools{display:none!important}
 #showroom{
  --mx:max(20px,5.2vw,calc(env(safe-area-inset-left) + 15px));
@@ -1023,7 +1166,7 @@ body.inspecting #veil,body.inspecting #game>:not(#world),body.inspecting #arriva
  #showroom .pageTurn,#showroom .lensControls{gap:6px}
 }
 @media(max-width:780px){
- #entryTools #viewModels{border-radius:50%;width:42px;padding:0}
+ #entryTools #viewModels{width:44px;padding:0}
  #viewModels b{display:none}
 }
 @media(max-height:375px) and (orientation:landscape){
@@ -1105,57 +1248,92 @@ body.inspecting #veil,body.inspecting #game>:not(#world),body.inspecting #arriva
 </main>
 <div id="veil" hidden><section id="dialog" class="glass" role="dialog" aria-modal="true" aria-labelledby="modalTitle"></section></div>
 <section id="arrival" role="dialog" aria-modal="true" aria-labelledby="gameTitle">
- <div class="poster"></div>
- <div class="plug">
-  <svg viewBox="0 0 38 20" aria-hidden="true"><rect x="1" y="1" width="31" height="18" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><path fill="currentColor" d="M34 7h2q2 0 2 2v2q0 2-2 2h-2zM4 4h15v12H4Z"/></svg>
-  <b>62%</b><i></i><span data-zh="充电还需 17 分钟">17 MIN TO FULL</span>
- </div>
+ <div class="poster" aria-hidden="true"></div>
  <div class="launch">
-  <div class="kicker"><i></i><span data-zh="停车场塔防">PARKING LOT DEFENSE</span></div>
-  <h1 id="gameTitle" aria-label="ANCHOR 17" data-zh-label="白昼锚点 · ANCHOR 17"><svg viewBox="0 0 877 134" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" fill-rule="evenodd" focusable="false">
+  <h1 id="gameTitle" aria-label="ANCHOR 17" data-zh-label="白昼锚点 · ANCHOR 17"><svg viewBox="0 0 1010 185" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" fill-rule="evenodd">
  <defs>
-  <linearGradient id="ivoryMark" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".6" stop-color="#f3f7fc"/><stop offset="1" stop-color="#bfccd2"/></linearGradient>
-  <linearGradient id="iceMark" x2="0" y2="1"><stop stop-color="#c7fff4"/><stop offset=".47" stop-color="#8dfbe8"/><stop offset="1" stop-color="#36d6c9"/></linearGradient>
+  <!-- Bespoke speed lettering. The visor / parking target forms the O. -->
+  <linearGradient id="dayChrome" x1="0" x2=".12" y1="0" y2="1">
+   <stop stop-color="#fffefa"/><stop offset=".56" stop-color="#fff5df"/><stop offset=".565" stop-color="#ffdaac"/><stop offset="1" stop-color="#fff1ce"/>
+  </linearGradient>
+  <linearGradient id="dayFlare" x1=".12" x2=".26" y1="0" y2="1">
+   <stop stop-color="#ffea76"/><stop offset=".52" stop-color="#ffb22a"/><stop offset=".53" stop-color="#ff7927"/><stop offset="1" stop-color="#fa3f23"/>
+  </linearGradient>
+  <g id="dayLatin">
+   <path d="M-32 126 34 0H81L112 112H76L73 94H31L21 112ZM44 67H66L59 32Z"/>
+   <path transform="translate(120)" d="M0 112V0H32L77 57V0H111V112H81L34 55V112Z"/>
+   <path transform="translate(241)" d="M0 91V24L26 0H102L88 30H45L36 38V76L44 83H102L88 112H23Z"/>
+   <path transform="translate(352)" d="M0 112V0H36V40H74V0H110V112H74V70H36V112Z"/>
+   <path transform="translate(472)" d="M0 91V25L26 0H96L118 21V86L92 112H23ZM36 74L44 82H73L82 73V38L74 30H45L36 39Z"/>
+   <path transform="translate(600)" d="M0 112V0H94L115 20V54L92 74H81L117 112H70L37 75H35V112ZM35 51H73L80 44V34L74 28H35Z"/>
+  </g>
+  <!-- Hand-drawn companion glyphs share the shoulders, chamfers and rake. -->
+  <g id="dayHan">
+   <path d="M0 117V16H43L53 0H90L80 16H142V99L124 117ZM32 56H110V37H32ZM32 95H104L110 89V77H32Z"/>
+   <path transform="translate(155)" d="M18 3H145V42H135L155 63H126L105 42H44L27 64H-2L18 34ZM47 27H116V18H47ZM32 96V48H120V96ZM56 66H96V60H56ZM56 84H96V78H56ZM7 103H148L138 118H-3Z"/>
+   <path transform="translate(317)" d="M18 0H45L38 12H66L57 30H27L20 41H1ZM12 37H58L51 52H42V61H62L54 79H42V93L59 88V107L17 121V79H0L7 61H17V52H5ZM61 12H77V0H100V12H119V0H143V12H158V30H143V39H119V30H100V39H77V30H61ZM65 45H155V103L140 117H65ZM87 73H100V62H87ZM87 99H100V88H87ZM119 73H133V62H119ZM119 99H129L133 95V88H119Z"/>
+   <path transform="translate(487)" d="M16 37H57V0H89V10H152L142 29H89V37H140V68L126 83H16ZM46 65H105L110 60V55H46ZM15 90H41L28 117H-7ZM53 90H75L80 117H51ZM88 90H110L120 117H91ZM122 90H145L161 117H129Z"/>
+  </g>
+  <g id="dayDigits">
+   <path d="M0 31 16 0H64V125L23 131V31Z"/>
+   <path d="M74 0H210L197 26L126 127L69 138L142 36H74Z"/>
+  </g>
  </defs>
- <g class="latinMark"><g transform="matrix(1 0 -.157 1 17 6)"><path fill="url(#ivoryMark)" transform="translate(0 0)" d="M0 100 37 0H73L110 100H80L74 81H33L27 100ZM40 60H67L54 20Z"/><path fill="url(#ivoryMark)" transform="translate(118 0)" d="M0 100V0H26L72 56V0H99V100H73L27 44V100Z"/><path fill="url(#ivoryMark)" transform="translate(227 0)" d="M0 77V23L23 0H95V23H35L28 30V70L35 77H95V100H23Z"/><path fill="url(#ivoryMark)" transform="translate(332 0)" d="M0 0H28V38H70V0H98V100H70V62H28V100H0Z"/><path fill="url(#ivoryMark)" transform="translate(440 0)" d="M0 78V22L22 0H81L103 22V78L81 100H22ZM28 69 36 77H67L75 69V31L67 23H36L28 31Z"/><path fill="url(#ivoryMark)" transform="translate(553 0)" d="M0 0H82L100 18V51L82 69H81L105 100H71L45 68H27V100H0ZM27 23V46H66L72 40V29L66 23Z"/></g></g>
- <g class="hanMark" fill="url(#ivoryMark)" transform="matrix(1.39 0 -.166 1.054 18 1)">
-  <!-- 白 -->
-  <path d="M44 1H66L58 16H100V102H5V16H35ZM24 32V51H81V32ZM24 66V86H81V66Z"/>
-  <!-- 昼 -->
-  <path transform="translate(117)" d="M12 3H96V39H74L106 56H80L55 39H28L15 58H0L12 34ZM31 15V26H79V15ZM21 46H87V87H21ZM37 56V63H71V56ZM37 70V77H71V70ZM4 91H103V103H4Z"/>
-  <!-- 锚 -->
-  <path transform="translate(234)" d="M11 2H28L25 12H42V25H20L15 33H39V47H29V57H42V71H29V84L43 77V92L20 104L12 99V71H1V57H12V47H4V35H0ZM53 1H68V12H83V1H98V12H106V26H98V36H83V26H68V36H53V26H44V12H53ZM46 41H104V102H46ZM59 53V66H69V53ZM81 53V66H91V53ZM59 77V90H69V77ZM81 77V90H91V77Z"/>
-  <!-- 点 -->
-  <path transform="translate(353)" d="M42 1H61V10H99V25H61V33H94V75H10V33H42ZM28 48V61H76V48ZM10 80H27L19 103H0ZM34 80H50V103H33ZM56 80H72L76 103H59ZM79 80H96L105 103H86Z"/>
- </g>
- <g transform="matrix(1 0 -.157 1 17 6)" fill="url(#iceMark)">
-  <path transform="translate(691 0)" d="M0 0H43V100H15V24H-8Z"/>
-  <path transform="translate(744 0)" d="M0 0H95V20L51 100H16L61 24H0Z"/>
-  <path d="M701 111H827L822 118H696ZM836 111H847L842 118H831Z"/>
+ <g transform="translate(77 42) skewY(-1.7) skewX(-13)" stroke-linejoin="miter" stroke-miterlimit="3">
+  <g class="latinMark">
+   <use href="#dayLatin" y="9" x="-2" fill="#0d192c" stroke="#0d192c" stroke-width="14"/>
+   <use href="#dayLatin" y="5" fill="#b94325" stroke="#110f21" stroke-width="6"/>
+   <use href="#dayLatin" fill="url(#dayChrome)" stroke="#fff3ce" stroke-width="1.2"/>
+   <path fill="#ff992f" d="M520 52L524 46H539L543 52V61L531 68L520 61ZM527 54V58L531 61L536 58V54Z"/>
+   <path fill="#141b2a" d="M255 50H282L262 57H237ZM480 55H503L463 62H458ZM654 71H681L684 74H661Z"/>
+   <path fill="#ff8e27" d="M-64 79H-15L-20 86ZM-38 92H-23L-27 99Z"/>
+  </g>
+  <g class="hanMark" transform="translate(7 -4) scale(1.086 1)">
+   <use href="#dayHan" y="8" fill="#0a1625" stroke="#0a1625" stroke-width="13"/>
+   <use href="#dayHan" y="4" fill="#c24226" stroke="#111423" stroke-width="5"/>
+   <use href="#dayHan" fill="url(#dayChrome)" stroke="#ffe9bc" stroke-width=".8"/>
+   <path fill="#ff9026" d="M-60 84H-7V91ZM-29 98H-7V105Z"/>
+  </g>
+  <g transform="translate(728 -9)">
+   <use href="#dayDigits" x="-2" y="7" fill="#341528" stroke="#0b1423" stroke-width="17"/>
+   <use href="#dayDigits" y="5" fill="#8f2021" stroke="#210f20" stroke-width="5"/>
+   <use href="#dayDigits" fill="url(#dayFlare)" stroke="#ffbd60" stroke-width="1.8"/>
+   <path fill="#181727" d="M99 64H158L102 75ZM159 80H206L153 87Z"/>
+   <path fill="#ff6924" d="M162 70H210L156 77ZM142 100H179L137 106Z"/>
+  </g>
  </g>
 </svg>
 </h1>
-  <h2 data-zh="插电。反击。">Plug in. Fight back.</h2>
-  <p data-zh="离充满电还有 17 分钟。外星人偏偏盯上了你的车位。武装邻车，守住红色的 P17。">Your car needs 17 minutes to charge. The aliens want your spot. Arm the cars around you and hold P17.</p>
+  <div class="kicker"><span data-zh="停车场塔防">PARKING LOT DEFENSE</span></div>
+  <p data-zh="充电还剩 17 分钟，守住车位，击退十波外星入侵。">17 minutes to charge. Ten waves to defend your spot.</p>
   <div id="load"><div><div id="loading" role="status" data-zh="正在载入三维停车场">Loading the parking lot</div><div id="progress"><i></i></div></div></div>
   <div id="launchActions" hidden>
-   <button id="briefing"><svg viewBox="0 0 16 18" aria-hidden="true"><path d="M1 1L15 9L1 17Z" fill="currentColor"/></svg><b data-zh="新手教程">Tutorial</b><span>18s</span></button>
-   <button id="skipIntro"><b data-zh="跳过，直接进入">Skip to game</b><span data-icon="forward"></span></button>
+   <button id="briefing"><svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" aria-hidden="true"><path d="M2 5q5-2 10 1 5-3 10-1v14q-5-2-10 1-5-3-10-1ZM12 6v14"/></svg><b data-zh="操作教学">Learn to play</b></button>
+   <button id="skipIntro"><b data-zh="跳过，直接进入">Skip to game</b><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="3" fill="none" aria-hidden="true"><path d="m4 5 7 7-7 7m9-14 7 7-7 7"/></svg></button>
   </div>
  </div>
 </section>
-<section id="lesson" hidden role="dialog" aria-modal="true" aria-labelledby="lessonTitle">
- <div class="frameGlow"></div>
- <div id="lessonPointer" aria-hidden="true"><span></span><b></b></div>
- <div class="lessonHead"><i></i><b data-zh="新手教程">TUTORIAL</b><span id="lessonPart"></span></div>
- <div class="lessonTrack" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
- <footer>
-  <div id="instructions" aria-live="polite" aria-atomic="true"><div id="lessonCaption"></div><h2 id="lessonTitle"></h2><p id="lessonTip"></p></div>
-  <div class="lessonActions">
-   <button id="lessonPause" aria-label="Pause tutorial"></button>
-   <button id="lessonNext"></button>
+<section id="lesson" hidden role="region" aria-labelledby="lessonTitle">
+ <div id="lessonPointer" aria-hidden="true"><i></i><span></span><b></b></div>
+ <div id="exampleInput" aria-hidden="true" hidden>
+  <i></i><svg viewBox="-3 -3 40 47" fill="currentColor"><path stroke="#102737" stroke-width="2.4" stroke-linejoin="round" d="M0 0 3 32l8-8 8 16 7-4-9-15 13-1Z"/></svg>
+  <kbd></kbd>
+ </div>
+ <div class="lessonCard">
+  <header>
+   <span class="lessonHead" data-zh="操作练习">PRACTICE</span>
+   <b id="lessonPart"></b>
+   <div class="lessonTrack" aria-hidden="true"></div>
+  </header>
+  <div id="instructions" aria-live="polite" aria-atomic="true">
+   <div class="lessonGlyph" aria-hidden="true"></div>
+   <div><h2 id="lessonTitle"></h2><p id="lessonTip"></p></div>
   </div>
- </footer>
+  <div class="lessonActions">
+   <button id="lessonNext"></button>
+   <button id="lessonRepeat" data-icon="refresh" aria-label="Repeat cue" data-zh-label="重听操作提示" title="Repeat cue" data-zh-title="重听操作提示"></button>
+  </div>
+ </div>
 </section>
 <nav id="entryTools" aria-label="Intro controls" data-zh-label="开场设置" hidden>
  <button id="viewModels" aria-label="3D field guide" data-zh-label="三维图鉴"><span data-icon="kit"></span><b data-zh="三维图鉴">3D Field Guide</b></button>
@@ -1189,7 +1367,7 @@ body.inspecting #veil,body.inspecting #game>:not(#world),body.inspecting #arriva
   </div>
  </footer>
 </section>
-<script src="./lot/61b82a5c83099ede0351.js"></script>
+<script src="./lot/7b0568035969b8739294.js"></script>
 </body><!--
 白昼锚点 / ANCHOR 17
 本地交互原型  ·  Prototype for local evaluation
