@@ -11,7 +11,7 @@
 <link rel="apple-touch-icon" href="./touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
-<link rel="preload" href="./lot/69fa4c01620fa8e383c5.js" as="script">
+<link rel="preload" href="./lot/ed750d86bbde1e10230a.js" as="script">
 <meta name="description" content="Defend the red car through 16 waves of alien invaders. Play on your phone, tablet or computer.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#101e2e">
@@ -280,36 +280,10 @@ h1,h2,h3,p{margin:0}#dialog h2{font-size:26px;line-height:1.35;letter-spacing:.0
 :root{--start:max(var(--edge),env(safe-area-inset-left));--end:max(var(--edge),env(safe-area-inset-right));--safe:max(var(--edge),env(safe-area-inset-bottom))}
 .top,.bottom{left:var(--start);right:var(--end)}
 #side,#trigger,#lens{right:var(--end)}
-#tally,#sky{position:absolute;top:calc(100% + 9px);height:38px;display:flex;align-items:center;gap:8px;padding:0 15px;border-radius:24px;color:#f2f9fa;font-size:13px}
-#tally{left:0;color:var(--gold);pointer-events:none}
-#score{display:inline-block;font-size:17px;line-height:1;letter-spacing:.02em}
-#tally small{font-size:12px}
-#tally svg,#sky svg{height:17px;width:17px}
-#tally svg{fill:#ffdc8e4d}#combo{font-size:12px;font-style:normal;border-left:1px solid #ffffff54;margin-left:1px;padding-left:9px;color:var(--ice)}
-#sky{right:0;font-weight:550;letter-spacing:.035em}
-#sky svg{color:#ffeeae}#sky.fixed{border-color:#95ded4;box-shadow:inset 0 0 10px #7be2cc2e}
-#sky:after{content:'';width:5px;height:5px;transform:rotate(45deg);border:solid #ecf5f7;border-width:0 1px 1px 0;margin:0 1px 3px 2px}
 .sheet .choices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
 .option{min-width:0;white-space:normal}.option .row{white-space:nowrap}
 .option:active:not(:disabled),.toolbar button:active,#side button:active,.round:active,#trigger:active{box-shadow:inset 0 0 16px #8bfff39e;background:#5afbe23b}
 #chapters button em{font-size:10px;color:var(--gold);font-style:normal}
-#dialog.settings{width:min(775px,95vw);display:grid;grid-template-columns:1.08fr 1fr;gap:27px;align-items:center}
-#dialog.settings p{font-size:12px;margin:7px 0 12px;line-height:1.54}
-#dialog.settings .row:last-child{margin-top:15px}
-#dialog.settings .row .pill{flex:1;padding:0 7px;font-size:13px;height:41px}
-#options h3{font-size:17px}#options{border-left:1px solid #cde6e62c;padding-left:25px}
-#options label{display:flex;gap:8px;align-items:center;height:41px;color:#edf8f7;font-size:13px}
-#options input{accent-color:var(--ice);flex:1;min-width:0;height:100%;cursor:pointer}
-#options output{font-size:11px;color:#c1d3d4;width:22px;text-align:right}
-#options label+div{margin-top:10px}
-#weatherGrid{display:grid;grid-template-columns:1fr 1fr;gap:6px}
-#weatherGrid button{padding:7px 11px;justify-content:flex-start;gap:12px;font-size:13px;border:1px solid #cdebfd26;border-radius:15px;background:#b5d1ed0d;text-align:left}
-#weatherGrid button svg{width:22px;height:22px;color:#ffda91}
-#weatherGrid button:nth-child(3) svg,#weatherGrid button:nth-child(6) svg,#weatherGrid button:nth-child(7) svg{color:#b7dcff}
-#weatherGrid small{display:block;color:#b6c5cc;line-height:1.18;margin-top:3px}
-#weatherGrid button:hover{background:#abc6da2e}
-#automatic{width:100%;margin-top:9px;border:1px solid transparent;font-size:13px}
-#weatherGrid button[aria-pressed=true],#automatic[aria-pressed=true]{color:var(--ice);background:#67ffe619;border-color:#82e5d8b5}
 #veil.report{animation:veil-in .74s ease-out both;background:radial-gradient(ellipse at 50% 48%,#143f448a,#06131cc4)}
 #dialog.victory{position:relative;text-align:center;width:min(630px,94vw);border:1px solid #c1f1ee73;padding:33px 33px 29px;box-shadow:0 22px 87px #02101885,inset 0 2px 2px #fff3;background:radial-gradient(ellipse at 50% 6%,#27777670,transparent 58%),linear-gradient(125deg,#193339f2,#101c24fa);animation:rise .66s .21s cubic-bezier(.18,.84,.37,1.1) both}
 .triumph{position:relative;isolation:isolate}
@@ -343,27 +317,16 @@ h1,h2,h3,p{margin:0}#dialog h2{font-size:26px;line-height:1.35;letter-spacing:.0
 @keyframes rise{from{opacity:0;transform:translateY(25px) scale(.95)}to{opacity:1;transform:none}}
 @keyframes award{0%{opacity:0;scale:.31}to{opacity:1;scale:1}}
 @media(max-width:920px){
- #tally,#sky{font-size:12px;top:calc(100% + 6px);height:34px;padding:0 11px;gap:6px}
- #tally small{font-size:11px}#score{font-size:15px}
  .sheet .choices .option{padding:7px 8px;gap:4px;font-size:13px}
  .option small{font-size:11px}.option .row{gap:4px}.option .price{font-size:12px}
  .sheet .choices .price svg{display:none}
- #dialog.settings{gap:19px;padding:22px}#options{padding-left:18px}
 }
 @media(max-width:680px) and (orientation:portrait){
- #tally,#sky{top:calc(100% + 9px);height:36px}
- #sky span,#sky:after,#tally small{display:none}
- #sky{width:38px;padding:0;justify-content:center}
  #combo{position:absolute;border:0;top:100%;left:0;width:max-content;background:#192e35d9;border-radius:12px;padding:4px 9px;margin-top:3px}
  .sheet .choices{grid-template-columns:repeat(2,minmax(0,1fr))}
  .sheet .choices .option{height:56px;align-items:stretch;padding:6px 9px}
  .sheet .choices .option .row{gap:6px}
  .sheet .choices .option small{font-size:10px}
- #dialog.settings{width:min(420px,94vw);display:block;padding:20px}
- #options{padding:11px 0 0;margin-top:14px;border-left:0;border-top:1px solid #ffffff28}
- #options label{height:36px}
- #weatherGrid button{padding:6px 11px}
- #weatherGrid small{font-size:10px}
  #dialog.victory{padding:27px 16px 18px}.medals{height:56px}
  .medals i{width:36px;height:36px}.medals i:nth-child(2){width:54px;height:54px}
  #reward{font-size:33px}.triumph small{font-size:11px}
@@ -385,10 +348,6 @@ h1,h2,h3,p{margin:0}#dialog h2{font-size:26px;line-height:1.35;letter-spacing:.0
  button:active{filter:brightness(1.29)}
 }
 @media(max-height:540px) and (orientation:landscape){
- #tally,#sky{top:calc(100% + 5px);height:30px;gap:5px;padding:0 11px;font-size:11px}
- #tally svg,#sky svg{width:15px;height:15px}#score{font-size:14px}
- #sky{min-height:32px}
- #tally small{font-size:10px}
  #story{max-width:53%;font-size:11px;line-height:1.32;white-space:normal;text-wrap:balance}
  .sheet.arsenal{width:min(925px,calc(100% - var(--start) - var(--end)));padding:7px 11px 10px;border-radius:21px}
  .sheet .choices{grid-template-columns:repeat(6,minmax(0,1fr));gap:5px}
@@ -416,23 +375,14 @@ h1,h2,h3,p{margin:0}#dialog h2{font-size:26px;line-height:1.35;letter-spacing:.0
  .challenges{gap:6px 11px}.challenges span{font-size:10px}.challenges svg{width:12px;height:12px}
  .forecast{margin-top:12px;padding-top:10px;font-size:12px}
  .forecast strong,#dialog .forecast p{font-size:12px}
- #dialog.victory .row:last-child,#dialog.settings .row:last-child{margin-top:12px}
- #dialog.victory .row:last-child button,#dialog.settings .row:last-child button{height:44px;font-size:13px}
- #dialog.settings{padding:16px 19px;gap:18px}
- #dialog.settings h2,#dialog.settings h3{font-size:16px}
- #dialog.settings p{font-size:11px;margin:6px 0}
- #options label{height:35px}
- #weatherGrid button{padding:5px 9px;gap:9px;min-height:42px}
- #weatherGrid button span{line-height:1;font-size:12px}#weatherGrid button small{font-size:10px}
- #weatherGrid svg{height:19px;width:19px}
- #automatic{height:36px;margin-top:5px}
+ #dialog.victory .row:last-child{margin-top:12px}
+ #dialog.victory .row:last-child button{height:44px;font-size:13px}
 }
 @media(max-width:735px) and (orientation:landscape){
  .sheet .choices .option .row>span:first-child{display:none}
  .sheet .choices .option{font-size:11px}
  .sheet .choices .option small{font-size:9px}
- .stats .health,.parts svg{display:none}
- #sky span,#sky:after{display:none}#sky{width:38px}
+ .stats .health{display:none}
  #pilotControls{gap:2px}#pilotControls #pilotInfo{min-width:112px}
  #story{max-width:49%}
 }
@@ -454,21 +404,8 @@ h1,h2,h3,p{margin:0}#dialog h2{font-size:26px;line-height:1.35;letter-spacing:.0
  .option small{white-space:normal;line-height:1.16}
  .sheet .choices .option .row{gap:3px}
  #count{padding:0 12px;gap:6px;font-size:12px}
- #dialog.settings .row .pill{font-size:12px;padding:0 6px}
 }
 @media(max-height:350px) and (orientation:landscape){
- #dialog.settings{padding:12px 15px;gap:12px;max-height:96dvh;border-radius:20px}
- #dialog.settings .eyebrow,#conditions p{display:none}
- #conditions h2{margin-bottom:6px}
- #dialog.settings .row:last-child{margin-top:6px}
- #options{padding-left:12px}
- #options label{height:30px;font-size:12px}
- #options label+div{margin-top:3px}
- #dialog.settings p{font-size:10px}
- #dialog.settings .row .pill{height:36px}
- #weatherGrid{gap:4px}
- #weatherGrid button{min-height:41px;padding:4px 7px}
- #automatic{height:36px;margin-top:7px}
  .inside #side{bottom:calc(var(--safe) + 153px)}
  :is(#lens,#stance){bottom:calc(var(--safe) + 107px)}
  #trigger{bottom:calc(var(--safe) + 55px);min-height:48px}
@@ -482,9 +419,8 @@ h1,h2,h3,p{margin:0}#dialog h2{font-size:26px;line-height:1.35;letter-spacing:.0
  .sheet .choices .option{padding:6px}
 }
 @media(max-width:370px) and (orientation:portrait){
- .stats .health,.stats .parts svg{display:none}.stats .parts{min-width:30px}
+ .stats .health{display:none}.stats .parts{min-width:30px}
  .top .wave{min-width:133px;padding:0 8px}.wave>div{gap:6px}
- #tally{padding:0 8px;gap:4px}#score{font-size:12px}
  .sheet .choices .option{padding:4px 5px;font-size:12px}
 }
 @media(orientation:landscape) and (max-height:560px){
@@ -540,33 +476,7 @@ h1,h2,h3,p{margin:0}#dialog h2{font-size:26px;line-height:1.35;letter-spacing:.0
  .cars button{line-height:1.08;min-height:44px}
  #dialog:has(.cars) .row:last-child button{height:40px}
 }
-#quality{display:flex;align-items:center;padding:4px;border-radius:26px;border:1px solid #ffffff2e;margin-top:16px}
-#quality button{flex:1;font-size:13px;min-height:35px;border-radius:22px}
-#quality [aria-pressed="true"]{color:#112725;background:var(--ice)}
-@media(max-height:500px) and (orientation:landscape){
- #dialog.settings{max-height:calc(100dvh - 16px);align-items:center;padding:12px 18px}
- #dialog.settings .eyebrow,#conditions p{display:none}
- #conditions h2{margin-bottom:8px}
- #weatherGrid{gap:4px}
- #weatherGrid button{min-height:42px;padding:2px 7px;gap:7px}
- #weatherGrid button span{line-height:1.04}
- #automatic{height:40px;margin-top:7px}
- #quality{margin-top:7px;padding:2px}
- #quality button{font-size:12px;min-height:36px}
- #options label{height:33px}
- #options #orient{font-size:10px;line-height:1.21}
- #dialog.settings .row:last-child{margin-top:5px}
-}
-@media(max-height:350px) and (orientation:landscape){
- #dialog.settings{padding:8px 13px}
- #dialog.settings #weatherGrid button{min-height:39px}
- #dialog.settings h2{font-size:15px;margin-bottom:5px}
- #options #orient{display:none}
- #quality{margin-top:6px}
-}
-
 /* Fleet communications */
-#language{font-size:13px;letter-spacing:.03em;font-weight:700;color:var(--ice)}
 #radio{--signal:#a0fbeb;position:absolute;top:calc(max(env(safe-area-inset-top),var(--edge)) + 116px);left:max(var(--edge),env(safe-area-inset-left));padding:11px 16px;border-radius:17px;pointer-events:none;max-width:min(324px,36vw);color:#f7fbfc;background:linear-gradient(110deg,rgba(19,40,45,.92),rgba(16,26,31,.8));font-size:15px;line-height:1.34;text-wrap:pretty;box-shadow:0 3px 12px #0a151637}
 #radio.urgent{--signal:#ffb790;border-color:#ff905f8a;background:linear-gradient(119deg,#49281bed,#1f1c20e3)}
 #callsign{color:var(--signal);font-size:11px;letter-spacing:.09em;font-weight:780;text-transform:uppercase;white-space:pre}
@@ -581,9 +491,6 @@ h1,h2,h3,p{margin:0}#dialog h2{font-size:26px;line-height:1.35;letter-spacing:.0
 #radio.textOnly .rf i{animation:none;height:3px}
 @media(prefers-reduced-motion:reduce){.rf i{animation:none}}
 #panel .alias{color:var(--ice);font-size:.78em;letter-spacing:.03em;font-weight:600}
-#options #switchLang{flex:0 0 auto;padding:0 15px}
-#options .channel{gap:6px;margin-bottom:8px}
-#options .channel button{border:1px solid #81e2d632;color:#b6f7ee;font-weight:620}
 html[lang="en"] #waveTitle{letter-spacing:.01em}
 html[lang="en"] #tip{letter-spacing:.01em;max-width:46vw;text-align:center}
 html[lang="en"] .sheet .option small{letter-spacing:0}
@@ -596,7 +503,6 @@ html[lang="en"] #story{letter-spacing:.015em;max-width:calc(100vw - 500px)}
 }
 @media(max-width:920px){
  #radio{top:calc(max(env(safe-area-inset-top),var(--edge)) + 97px);font-size:13px}
- #language{font-size:12px}
  .wave>div{gap:10px}
  html[lang="en"] #story{max-width:calc(100vw - 362px)}
 }
@@ -606,11 +512,6 @@ html[lang="en"] #story{letter-spacing:.015em;max-width:calc(100vw - 500px)}
  #speech{margin-top:2px}
  html[lang="en"] #story{font-size:12px;max-width:50vw}
  html[lang="en"] #waveTitle{font-size:12px}
- #options .channel{margin:4px 0}
- #dialog.settings #options .channel button{height:33px;font-size:12px}
- #dialog.settings #options label{height:30px}
- #dialog.settings #options .row:last-child button{height:38px}
- #dialog.settings #options #switchLang{height:34px;font-size:12px}
 }
 @media(orientation:landscape) and (max-width:735px){
  html[lang="en"] #story{max-width:54vw;font-size:11px}
@@ -623,16 +524,11 @@ html[lang="en"] #story{letter-spacing:.015em;max-width:calc(100vw - 500px)}
  .wave{padding:0 9px;min-width:135px}
  .wave>div{gap:5px;justify-content:center}
  #waveTitle,html[lang="en"] #waveTitle{font-size:11px}
- #language{font-size:11px}
  .top .toolbar{gap:0;padding:1px}
  .top .toolbar button{width:31px}
  .top .toolbar #speed{width:27px}
  #radio{max-width:30vw}
  html[lang="en"] #story{max-width:52vw}
-}
-@media(orientation:landscape) and (max-height:350px){
- #dialog.settings #options label{height:27px}
- #dialog.settings #options .row:last-child button{height:34px}
 }
 @media(orientation:portrait) and (max-width:680px){
  #radio{max-width:72vw;top:calc(var(--edge) + 167px)}
@@ -645,22 +541,6 @@ html[lang="en"] #story{letter-spacing:.015em;max-width:calc(100vw - 500px)}
 }
 
 
-@media(orientation:landscape) and (max-height:409px){
- #dialog.settings #orient{display:none}
- #dialog.settings{padding-top:8px;padding-bottom:8px}
- #options .channel{margin:2px 0}
- #dialog.settings #options label{height:28px}
- #dialog.settings #options .row:last-child{margin-top:4px}
- #options #quality{margin-top:4px}
-}
-@media(orientation:landscape) and (max-height:350px){
- #dialog.settings #options label{height:24px}
- #dialog.settings #options .channel button,#dialog.settings #options #quality button{height:29px;min-height:29px}
- #dialog.settings #weatherGrid button{min-height:37px}
- #options #quality{padding:1px}
- #dialog.settings #options .row .pill{height:32px}
- #dialog.settings #automatic{height:34px;margin-top:5px}
-}
 @media(orientation:landscape) and (max-width:735px){
  #radio{top:calc(var(--edge) + 94px)}
  html[lang="en"] #story{line-height:1.18}
@@ -668,18 +548,8 @@ html[lang="en"] #story{letter-spacing:.015em;max-width:calc(100vw - 500px)}
 @media(max-width:680px) and (orientation:portrait){
  .inside #pilotControls{bottom:calc(max(var(--edge),env(safe-area-inset-bottom)) + 68px)}
  .inside #trigger{bottom:calc(max(var(--edge),env(safe-area-inset-bottom)) + 136px)}
- .inside :is(#stance,#lens){bottom:calc(max(var(--edge),env(safe-area-inset-bottom)) + 207px)}
- #dialog.settings{max-height:calc(100dvh - 24px);padding:14px}
- #dialog.settings h2{font-size:21px;margin:0 0 8px}
- #dialog.settings #conditions :is(.eyebrow,p){display:none}
- #dialog.settings #weatherGrid button{padding:4px 8px;min-height:41px;line-height:1.12}
- #dialog.settings #options label{height:32px}
- #dialog.settings #options .row:last-child{margin-top:6px}
- #dialog.settings #options .row .pill{height:36px}
- #dialog.settings #options{margin-top:8px;padding-top:8px}
- #dialog.settings #quality{margin-top:8px}
- #dialog.settings #orient{margin:4px 0 6px}
- #dialog.settings #automatic{height:38px}
+ .inside :is(#stance,#lens){bottom:calc(var(--safe) + 207px)}
+ .inside #side{bottom:calc(var(--safe) + 261px)}
 }
 
 /* Lv.5 readout stays at the former purchase position, with no action on it. */
@@ -702,45 +572,6 @@ html[lang="en"] #story{letter-spacing:.015em;max-width:calc(100vw - 500px)}
  .sheet .option.maxed small{white-space:normal;font-size:10px}
  .sheet .option.maxed svg{display:none}
 }
-
-/* Four rows leave room for all sixteen forecasts on a landscape tablet. */
-#conditions{min-width:0}
-#dialog.settings{width:min(955px,95vw);grid-template-columns:1.48fr 1fr}
-#dialog.settings #weatherGrid{grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
-#dialog.settings #weatherGrid button{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:6px;min-height:80px;padding:6px 1px;white-space:normal}
-#dialog.settings #weatherGrid button span{font-size:13px;line-height:1.13}
-#dialog.settings #weatherGrid button small{font-size:11px}
-#weatherGrid button:is([data-sky="10"],[data-sky="11"],[data-sky="12"]) svg{color:#c2ebff}
-#weatherGrid button:is([data-sky="13"],[data-sky="14"]) svg{color:#ffbc72}
-@media(max-width:930px),(max-height:650px){
- #dialog.settings{grid-template-columns:1.25fr 1fr}
- #dialog.settings #weatherGrid button{min-height:70px;gap:5px}
- #dialog.settings #weatherGrid button span{font-size:12px}
-}
-@media(max-height:530px) and (orientation:landscape){
- #dialog.settings{grid-template-columns:1.32fr 1fr}
- #dialog.settings #weatherGrid{gap:4px}
- #dialog.settings #weatherGrid button{min-height:clamp(44px,14dvh,63px);gap:3px;padding:2px 1px;border-radius:10px}
- #dialog.settings #weatherGrid button small{margin-top:1px;font-size:10px}
- #dialog.settings #weatherGrid button svg{width:17px;height:17px}
- #dialog.settings #weatherGrid button span{font-size:11px}
-}
-@media(max-height:360px) and (orientation:landscape),(max-width:719px) and (orientation:landscape){
- #dialog.settings #weatherGrid button small{display:none}
- #dialog.settings #weatherGrid button span{font-size:10px}
- #dialog.settings #weatherGrid button{min-height:42px;height:100%;padding:4px 1px}
-}
-@media(max-width:680px) and (orientation:portrait){
- #dialog.settings{width:min(95vw,465px);display:block}
- #dialog.settings #weatherGrid button{min-height:53px;padding:3px 1px;gap:3px}
- #dialog.settings #weatherGrid button span{font-size:11px}
- #dialog.settings #weatherGrid button svg{width:18px;height:18px}
- #dialog.settings #weatherGrid button small{font-size:10px;margin-top:1px}
-}
-@media(max-width:400px) and (orientation:portrait){
- #dialog.settings #weatherGrid button small{display:none}
-}
-
 
 /* A single clock near the map control. Bay badges repeat its fill at a glance. */
 #drive{position:absolute;left:0;bottom:calc(100% + 8px);height:33px;display:flex;align-items:center;gap:7px;color:var(--ice);pointer-events:none;border-radius:18px;overflow:hidden;padding:0 13px 3px;font-size:12px;white-space:pre;font-variant-numeric:tabular-nums}
@@ -806,8 +637,6 @@ html[lang="en"] #story{letter-spacing:.015em;max-width:calc(100vw - 500px)}
 /* Match the score chip and battle report, including the compact landscape HUD. */
 #game #tally{pointer-events:auto;cursor:pointer}
 #game #tally:disabled{opacity:1;pointer-events:none}
-#tally .rankTab{display:flex;align-items:center;gap:6px;border-left:1px solid #ffe9c54a;padding-left:10px;font-size:13px;font-weight:650;white-space:nowrap}
-#tally:disabled .rankTab{display:none}
 #tally:not(:disabled):hover{border-color:var(--gold)}
 #dialog .row .ranksLink{gap:6px;white-space:nowrap;color:var(--gold);border-color:#ffd58c56;min-width:48px}
 #dialog .ranksLink svg{width:18px;height:18px}
@@ -863,7 +692,6 @@ html[lang="en"] #story{letter-spacing:.015em;max-width:calc(100vw - 500px)}
 .rankEmpty strong{font-size:17px}
 .rankEmpty small{font-size:14px;color:#b8ccca}
 @media(max-width:900px){
- #tally .rankTab{padding-left:6px;gap:4px;font-size:12px}
  #dialog.rankPanel{padding:19px 21px}
  .rankBody{gap:18px;grid-template-columns:minmax(196px,.81fr) minmax(274px,1.23fr)}
  .rankPersonal{padding-right:17px}
@@ -871,10 +699,8 @@ html[lang="en"] #story{letter-spacing:.015em;max-width:calc(100vw - 500px)}
  .rankLabels{font-size:12px}
 }
 @media(max-width:760px),(max-height:540px){
- #tally .rankTab>span+span{display:none}
  #dialog .row:last-child:has(.ranksLink) .ranksLink{flex:0 0 44px;padding:0;min-width:42px}
  #reportRanks.ranksLink span{display:none}
- #dialog #pauseRanks{font-size:0;gap:0}
 }
 @media(orientation:landscape) and (max-height:580px){
  #dialog.rankPanel{padding:12px 17px 14px;border-radius:20px;max-height:calc(100dvh - max(7px,env(safe-area-inset-top)) - max(7px,env(safe-area-inset-bottom)))}
@@ -919,9 +745,6 @@ html[lang="en"] #story{letter-spacing:.015em;max-width:calc(100vw - 500px)}
 }
 @media(max-width:380px){#rankScope{display:none}.rankBrand>svg{height:19px;width:19px}}
 @media(max-width:360px){#dialog.rankPanel{padding:10px}.rankTools .round{width:32px;height:32px}}
-@media(min-width:790px) and (max-height:540px){
- #tally .rankTab>span+span{display:inline}
-}
 @media(pointer:coarse){
  #tally:after{content:'';position:absolute;inset:-4px 0}
 }
@@ -1280,8 +1103,8 @@ html[lang="en"] #story{letter-spacing:.015em;max-width:calc(100vw - 500px)}
 .p17:after{content:"";position:absolute;inset:75% -11% -3%;background:radial-gradient(ellipse closest-side,#030814e8 15%,transparent 91%);z-index:-1;transform:rotate(-2deg)}
 .poster:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 84%,#071320a6 100%)}
 .launch{
- --action:clamp(48px,6.4dvh,87px);--space:clamp(7px,1.14dvh,20px);
- position:absolute;top:48.9%;left:50%;transform:translate(-50%,-50%);
+ --action:clamp(52px,7.2dvh,88px);--space:clamp(12px,2dvh,25px);
+ position:absolute;top:49.2%;left:50%;transform:translate(-50%,-50%);
  display:flex;flex-direction:column;align-items:center;justify-content:center;
  text-align:center;pointer-events:none
 }
@@ -1301,18 +1124,6 @@ html[lang="en"] #story{letter-spacing:.015em;max-width:calc(100vw - 500px)}
 .kicker span{padding-left:.38em}
 .kicker span:before{content:"";position:absolute;z-index:-1;inset:-20% -15%;background:linear-gradient(90deg,transparent,#0c1829ed 20% 80%,transparent)}
 :lang(zh) .kicker{font-size:clamp(10px,1.6dvh,25px);letter-spacing:.75em}
-#chooseThreat{
- display:flex;gap:2px;margin-top:var(--space);
- background:linear-gradient(132deg,#15283bea,#091524f5);border:1px solid #fff2cd8c;
- border-radius:11px;padding:3px;box-shadow:0 4px 10px #03112366;
- backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)
-}
-#chooseThreat button{
- padding:0 .86em;gap:.65em;height:clamp(36px,4.8dvh,68px);
- color:#fffbf0;letter-spacing:.008em;font-size:clamp(13px,1.8dvh,30px);font-weight:680;
- border-radius:7px;min-width:clamp(83px,12.6dvh,205px)
-}
-#chooseThreat [aria-pressed="true"]{color:#1b232c;background:#fff2d3;box-shadow:0 1.5px 3px #0005}
 [data-mode] i,.grade i{display:inline-block;flex:none;width:4px;height:.86em;border-radius:1px;background:currentColor;transform:skewX(-14deg);color:#8ef0d0}
 [data-mode="standard"] i,.grade.standard i{color:#ffc159;box-shadow:6px 0 currentColor;margin-right:6px}
 [data-mode="expert"] i,.grade.expert i{color:#ff7950;box-shadow:6px 0 currentColor,12px 0 currentColor;margin-right:12px}
@@ -1324,9 +1135,8 @@ html[lang="en"] #story{letter-spacing:.015em;max-width:calc(100vw - 500px)}
  line-height:1.42;letter-spacing:.018em;text-shadow:0 1px 5px #010919;text-align:center;text-wrap:balance
 }
 #tiltNote{position:absolute;top:calc(var(--rim) + 59px);right:var(--right);background:#0a1929ee;padding:.58em 1.1em;border-radius:10px;font-size:14px}
-#entryTools #tilt[aria-pressed=true]{color:#ffdb8a;border-color:#ffde9cb5}
 #launchActions,#arrival #load{margin-top:var(--space);height:var(--action);flex-shrink:0}
-#arrival #load{min-height:calc(var(--action)*1.85);min-width:40vw}
+#arrival #load{min-height:var(--action);min-width:40vw}
 #launchActions{display:flex;align-items:stretch;gap:max(12px,calc(var(--action)*.28))}
 #launchActions button{
  color:var(--paper);font-size:clamp(14px,2.07dvh,33px);letter-spacing:.018em;
@@ -1337,7 +1147,7 @@ html[lang="en"] #story{letter-spacing:.015em;max-width:calc(100vw - 500px)}
 #launchActions button>*{transform:skewX(12deg)}
 #launchActions button b{font-weight:760}
 #launchActions svg{width:1.24em;height:1.24em}
-#launchActions:not(.returning) #briefing,#launchActions.returning #skipIntro{
+#launchActions #skipIntro{
  order:-1;color:#1c1821;background:linear-gradient(175deg,#ffe68d 0,#ffb43a 68%,#ffa62a 100%);border-color:#ffe398;
  box-shadow:0 4px 0 #c94222,0 8px 21px #070c17a8
 }
@@ -1355,8 +1165,7 @@ html[lang="en"] #story{letter-spacing:.015em;max-width:calc(100vw - 500px)}
 #entryTools{position:fixed;inset:var(--rim) var(--right) auto var(--gutter);z-index:19;display:flex;gap:9px;justify-content:flex-end;pointer-events:none}
 #entryTools button,#lesson button{pointer-events:auto;background:#0a1a2ad9;box-shadow:0 2px 4px #08102139;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid #ffefd261;border-radius:12px;font-size:clamp(13px,1.82dvh,25px);font-weight:650;color:var(--paper);height:clamp(44px,5.6dvh,66px);min-width:44px}
 #entryTools #viewModels{margin-right:auto}
-#entryTools #introLanguage,#entryTools #lessonSkip{padding:0 17px;gap:6px}
-#entryTools #introAudio{width:clamp(44px,5.6dvh,66px)}
+#entryTools #entrySettings,#entryTools #lessonSkip{padding:0 17px;gap:6px}
 #entryTools button svg{width:1.4em;height:1.4em}
 #entryTools #viewModels svg{color:#ffca75}
 #arrival #load{background:radial-gradient(ellipse closest-side,#07192bf5 19%,#07192b96 71%,transparent 100%);text-shadow:0 1px 4px #061522}
@@ -1389,7 +1198,6 @@ html[lang="en"] #story{letter-spacing:.015em;max-width:calc(100vw - 500px)}
  .launch{top:49.5%}
  .premise{padding:0 3vw}
  #launchActions button{width:min(41vw,24dvh);font-size:clamp(13px,3.58vw,1.92dvh);gap:.54em}
- #chooseThreat button{min-width:23vw;font-size:clamp(13px,3.17vw,1.85dvh)}
 }
 @media(max-aspect-ratio:7/10){
  #arrival{--title:92vw}
@@ -1398,25 +1206,21 @@ html[lang="en"] #story{letter-spacing:.015em;max-width:calc(100vw - 500px)}
  .guard{width:29vw;top:18%;left:83%}
  .dart{width:22vw;top:7.5%;left:68%}
  .launch{--space:clamp(5px,.9dvh,12px);--action:clamp(46px,6.1dvh,65px);top:47.4%}
- #chooseThreat button{min-width:24vw;height:max(37px,4.6dvh);padding:0 2.3vw}
  .p17{top:71%;width:102vw}
  .kicker{font-size:10px}
  #arrival .premise{bottom:calc(9dvh + 22px + env(safe-area-inset-bottom));font-size:clamp(12px,3.54vw,20px)}
  #arrival:not([hidden])~#entryTools{top:auto;bottom:max(1.65dvh,env(safe-area-inset-bottom));left:6vw;right:6vw;gap:7px}
  #arrival:not([hidden])~#entryTools #viewModels{width:auto;gap:5px;padding:0 8px}
  #arrival:not([hidden])~#entryTools #viewModels b{display:block}
- #entryTools #introLanguage{padding:0 10px}
 }
 @media(max-height:690px) and (orientation:landscape){
  .launch{top:50.5%;--action:clamp(42px,8.6dvh,52px);--space:1.65dvh}
- #chooseThreat{padding:2px;border-radius:9px}
- #chooseThreat button{height:clamp(32px,6.8dvh,38px);min-width:clamp(76px,17dvh,113px);padding:0 .64em}
  #arrival{--title:min(76vw,85dvh)}
  #launchActions button{width:clamp(142px,32dvh,182px)}
  .kicker{display:none}
  .p17{top:80%;width:67dvh}
  #entryTools{gap:5px}
- #entryTools #introLanguage,#entryTools #lessonSkip{padding:0 12px}
+ #entryTools #entrySettings,#entryTools #lessonSkip{padding:0 12px}
 }
 @media(max-height:519px) and (orientation:landscape){
  .launch{top:48.7%}
@@ -1557,7 +1361,7 @@ html[lang="en"] #story{letter-spacing:.015em;max-width:calc(100vw - 500px)}
  #lesson .lessonActions #lessonNext{padding:0 12px}
  #lesson .lessonActions #lessonRepeat{display:none}
  #lesson:not([hidden])~#entryTools{left:var(--gutter);right:var(--right);gap:5px;justify-content:flex-start}
- #lesson:not([hidden])~#entryTools #introLanguage,#lesson:not([hidden])~#entryTools #lessonSkip{padding:0 9px}
+ #lesson:not([hidden])~#entryTools #entrySettings,#lesson:not([hidden])~#entryTools #lessonSkip{padding:0 9px}
  .lessonGlyph{width:32px;border-radius:10px}
  #lessonPointer b{font-size:12px}
 }
@@ -1815,6 +1619,444 @@ body.inspecting #veil,body.inspecting #game>:not(#world),body.inspecting #arriva
  .lineup #unitSpecs dt{font-size:clamp(10px,2.9vw,14px);letter-spacing:.025em}
  .lineup #unitDescription{grid-row:3}
 }
+
+
+/* Daylight lane. Reuse the wordmark's angle, the car paint reflection and the
+   dark road throughout the controls. Mint is reserved for friendly units. */
+:root{
+ --paper:#fff6e5;--night:#101b2d;--gold:#ffd071;
+ --rimlight:#d9e7ff38;--sub:#b5c4d5;
+ --glass:linear-gradient(135deg,#1b2d42ee,#0a1525f2 85%);
+ --deep:linear-gradient(130deg,#1c3046fa,#0d192afa 73%);
+ --amber:linear-gradient(171deg,#ffe7a0,#ffc551 57%,#ffad32);
+ --corner:7px;
+}
+.glass{border-color:var(--rimlight);box-shadow:0 3px 13px #020c2038,inset 0 1px #ffffff0d}
+button:focus-visible,input:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+#launchActions #skipIntro,#go,.primary,#lesson #lessonNext{
+ background:var(--amber);color:#151c28;font-weight:800;border-radius:5px;
+ box-shadow:inset 0 1px 0 #ffe7a9,inset 0 -3px 0 #e06723,0 4px 18px #0813254d
+}
+#go{min-width:clamp(145px,13vw,218px);transform:skewX(-10deg);margin-right:5px;gap:16px;letter-spacing:0}
+#go svg{transform:skewX(10deg);stroke-width:2.5}
+#go:hover{transform:skewX(-10deg) translateY(-2px)}
+#go:active:not(:disabled){transform:skewX(-10deg) translateY(1px)}
+#entryTools button,#entryTools #viewModels{
+ border-radius:var(--corner);border:1px solid #fff3dc61;background:var(--glass);
+ padding-inline:16px;gap:.57em;width:auto
+}
+#entryTools #viewModels svg,#entryTools #entrySettings svg{color:var(--gold);width:1.32em;height:1.32em}
+#entryTools #viewModels b,#entryTools #entrySettings b{font-weight:680}
+#launchActions button{font-size:clamp(16px,2.36dvh,34px);border-radius:5px;letter-spacing:0}
+#launchActions #skipIntro b{font-weight:840}
+#launchActions #skipIntro{box-shadow:inset 0 1px #fff2ae,0 4px #d85124,0 8px 18px #071428b8}
+#launchActions #briefing{background:var(--glass)}
+#arrival .premise{font-weight:580}
+#game:not(.touring) .top{--bar:52px;align-items:center}
+.top{display:grid;grid-template-columns:minmax(max-content,1fr) auto minmax(max-content,1fr);gap:8px}
+.top .instruments{justify-self:start}
+.top .systems{justify-self:end}
+.top #stages{position:relative;left:auto;transform:none}
+.top #stages:active{transform:scale(.96)}
+.top .instruments,.top .stats,.systems,.systems .toolbar{
+ display:flex;align-items:center;height:var(--bar);border-radius:var(--corner);font-weight:700
+}
+.top .instruments{position:relative;gap:0}
+.top .stats{padding:0 14px;gap:13px;white-space:nowrap}
+.top .health,.prefHeading h2:before,#dialog:not(.victory,.final,.rankPanel) #modalTitle:before{
+ display:inline-block;content:"";width:4px;height:1.08em;flex:none;transform:skew(-17deg);
+ color:var(--gold);background:currentColor;box-shadow:6px 0 currentColor;margin:0 7px 0 2px
+}
+.top .parts svg{display:block}
+.top .hull{width:77px;letter-spacing:.01em;font-weight:760}
+.top .hull>span{gap:4px}
+.top .hull b{font-size:14px;color:#fff}
+.top .hull i{height:3px;border-radius:0;transform:skew(-17deg);background:#455165}
+.top .hull #bar{background:var(--gold);border-radius:0}
+.top .parts,.top #tally{
+ display:flex;align-items:center;gap:7px;color:white;font-size:15px;
+ padding:0;margin:0;font-weight:720;border:0;min-width:0
+}
+.top .parts{padding-left:13px;border-left:1px solid var(--rimlight)}
+.top .parts svg,.top #tally svg{color:var(--gold);width:19px;height:19px}
+.top #tally{
+ height:100%;position:relative;padding:0 14px;gap:6px;white-space:nowrap;
+ border-radius:0 var(--corner) var(--corner) 0;background:#030c1a3b;
+}
+.top #tally:before{content:"";position:absolute;left:0;top:28%;height:44%;width:1px;background:var(--rimlight)}
+.top #score{font-size:inherit;font-variant-numeric:tabular-nums;line-height:1;letter-spacing:.01em}
+.top #tally small{font-size:10px;color:var(--sub);letter-spacing:.04em}
+.top #combo{
+ position:absolute;right:0;top:calc(100% + 6px);background:var(--gold);color:var(--night);
+ padding:4px 12px;border-radius:3px;font-size:12px;font-weight:780;transform:skewX(-8deg)
+}
+.top .rankTab{
+ position:absolute;right:0;top:calc(100% + 8px);background:var(--night);
+ padding:6px 11px;opacity:0;pointer-events:none;font-size:12px;border-radius:4px
+}
+@media(hover:hover){
+ .top #tally:not(:disabled):is(:hover,:focus-visible) .rankTab{opacity:1}
+ .top #tally:not(:disabled):hover,.systems button:not(:disabled):hover{background-color:#f7e3b81a}
+}
+.top .wave{top:0;height:var(--bar);min-width:0;border-radius:var(--corner);gap:5px;padding:0 15px;white-space:nowrap}
+.top .wave:after{content:"";position:absolute;inset:auto 8px -1px;height:1px;background:linear-gradient(to right,transparent,#ffd88b7a,transparent)}
+.top #wave .grade{color:var(--paper);font-size:12px}
+.top #wave b,.top #waveTitle{letter-spacing:0;font-weight:740}
+.top #wave b{font-size:16px}
+.top #steps i{border-radius:0;background:#d5e3ff40;transform:skewX(-15deg);min-width:3px}
+.top #steps i.done{background:var(--gold)}
+.top #steps i.active{background:#fff5ce;box-shadow:0 0 5px #ffd579b3}
+#sky{
+ position:absolute;left:50%;top:calc(100% + 6px);transform:translateX(-50%);pointer-events:none;
+ display:flex;align-items:center;gap:6px;padding:4px 11px;color:#f3f1eb;
+ font-size:12px;white-space:nowrap;font-weight:620;background:#0c172ade;border-radius:4px
+}
+#sky svg{color:var(--gold);width:15px;height:15px}
+#sky.fixed svg{color:var(--ice)}
+#game:has(#story:not([hidden])) #sky,#game.phase-alert #sky,.inside #sky,.touring #sky{display:none}
+.systems{gap:12px;pointer-events:none}
+.top .systems .toolbar{gap:0;padding:2px;position:relative}
+.top .systems .toolbar:after{content:'';position:absolute;left:50%;width:1px;height:43%;pointer-events:none;background:var(--rimlight)}
+.top .systems .toolbar :is(button,#speed),.top .systems #settings{
+ width:calc(var(--bar) - 4px);height:calc(var(--bar) - 4px);border-radius:5px;pointer-events:auto
+}
+.top .systems #settings{width:var(--bar);height:var(--bar);border-radius:var(--corner);color:var(--gold)}
+.top .systems #speed.fast{color:var(--gold)}
+#settings svg{width:23px;height:23px}
+#game #side button,#modes,#pilotControls,#count,#game :is(#drive,#lens,#stance,#radio){border-radius:var(--corner)}
+#modes button,#pilotControls button{border-radius:4px}
+#modes .chosen{background:var(--paper);color:var(--night);font-weight:740}
+#pilotControls{background:var(--glass);border-color:var(--rimlight)}
+#game #trigger{color:var(--night);background:var(--amber);font-weight:790;border-radius:9px}
+#side #emp{border-color:#a3e8ebad}
+#story,#notice{background:#101e32ed;border-radius:5px;font-weight:590}
+#tip{font-weight:610;text-shadow:0 2px 5px #04101d,0 0 10px #04101d}
+#panel,#dialog.glass:not(.rankPanel),.lessonCard{background:var(--deep);border-radius:13px;border-color:var(--rimlight)}
+#panel .option,#panel .pill,#dialog .pill,#panel .round,#dialog .round,#lesson button,.metrics,.cars button,.challenges span{border-radius:6px}
+#panel .pill,#dialog .pill{background:#cedbff0c;border:1px solid var(--rimlight);color:var(--paper)}
+#panel .pill:hover,#dialog .pill:hover,.pauseTools button:hover{background-color:#fff2}
+#panel .option,#dialog .cars button{background-color:#13253a;border-color:var(--rimlight)}
+#panel .option:not(:disabled):hover,#dialog .cars button:not(:disabled):hover{background-color:#273b52;border-color:var(--gold)}
+#panel .option .price,#panel .price,#dialog .eyebrow,#dialog.glass b{color:var(--gold)}
+#panel .round,.lessonCard,#panel .option,.lessonActions button{border-color:var(--rimlight)}
+#dialog:not(.victory,.final,.rankPanel) #modalTitle,#prefTitle{display:flex;gap:.36em;align-items:center;font-weight:820;letter-spacing:-.02em}
+#dialog:not(.victory,.final,.rankPanel) #modalTitle:before,.prefHeading h2:before{height:.97em;margin-left:5px;margin-right:11px}
+#dialog.paused{width:min(486px,94vw)}
+#dialog.paused p{margin-top:6px;line-height:1.5}
+.pauseTools{display:grid;grid-template-columns:1.15fr 1fr 1.24fr;gap:6px;margin-top:20px}
+.pauseTools button{font-size:13px;color:#fff6e6;flex-direction:column;background:#ffffff09;border:1px solid var(--rimlight);border-radius:6px;gap:6px;padding:12px 2px;font-weight:640}
+.pauseTools svg{color:var(--gold)}
+#dialog.paused .row:last-child{margin-top:18px}
+#dialog.manual{width:min(622px,95vw)}
+#dialog.manual .row:last-child{position:sticky;bottom:-2px;background:#101c2e;padding-top:8px;box-shadow:0 -6px 14px #101c2eee}
+#dialog.glass.victory{background:radial-gradient(ellipse at 50% 0,#5349386b,transparent 58%),var(--deep)}
+#game :is(#lens.on,#stance[aria-pressed=true]){background:var(--paper);color:var(--night)}
+#game .coachTarget,#lesson .lessonHead,#lesson .lessonGlyph,#lessonPointer{--ice:var(--gold)}
+#veil:not(.epilogue){background:#0510238a;-webkit-backdrop-filter:blur(7px);backdrop-filter:blur(7px)}
+#dialog.rankPanel{--ice:var(--gold);border-radius:12px;background:var(--deep)}
+#showroom .shelves,#showroom .shelves button,#showroom #exitModels,#showroom button,#modeTabs,#modeTabs button,#chapters button,#brief{border-radius:6px}
+#modeTabs [aria-pressed=true],#chapters [aria-pressed=true]{background:var(--paper);color:var(--night)}
+#dialog #chapters button[aria-pressed=true] em{color:#83511a}
+#chapters button[aria-pressed=true] span{color:#59402b}
+#modeTabs button[aria-pressed=true] i{color:#9b5c19}
+#showroom .indexmark{--ice:var(--gold)}
+#showroom .shelves{background:var(--glass)}
+#showroom .shelves button[aria-pressed=true]{background:var(--paper);color:var(--night)}
+#showroom #exitModels{background:var(--glass)}
+@media(max-width:1080px),(max-height:650px){
+ #game:not(.touring) .top{--bar:46px}
+ .top .stats{gap:8px;padding:0 11px}
+ .top .hull{width:66px;font-size:11px}
+ .top .parts{padding-left:9px}
+ .top .parts,.top #tally{gap:5px;font-size:14px}
+ .top #tally{padding:0 10px}
+ .top #tally small{display:none}
+ .top .wave{padding:0 11px}
+ .top .wave>div{gap:9px}
+ .top #waveTitle{font-size:13px}
+ .systems{gap:9px}
+ #go{min-width:124px}
+}
+@media(max-width:930px){
+ .top #wave .grade span{display:none}
+ .top .wave{min-width:160px}
+ .top .health{display:none}
+ .top .parts svg,.top #tally svg{height:17px;width:17px}
+ .top .parts{padding-left:7px}
+}
+@media(max-width:808px),(max-height:510px){
+ #sky{display:none}
+ .top .instruments .stats{gap:5px;padding:0 7px}
+ .top #tally{padding:0 8px}
+ .top .wave{padding:0 9px;min-width:139px;gap:3px}
+ .top #waveTitle:after{margin-left:7px}
+ .top .wave #wave{font-size:11px;gap:2px}
+ .top .wave #wave b{font-size:14px}
+ .top .systems .toolbar :is(button,#speed){width:39px}
+ .systems{gap:6px}
+ #settings svg{width:20px;height:20px}
+ .top #waveTitle{font-size:12px}
+ #entryTools #viewModels,#entryTools #entrySettings{padding-inline:11px}
+ #go{min-width:112px;padding:0 16px;gap:10px}
+}
+@media(max-width:740px) and (orientation:landscape){
+ .top .hull{width:55px;font-size:10px}
+ .top .hull b,.top #tally,.top .parts{font-size:12px}
+ .top .parts,.top #tally{gap:3px}
+ .top .parts svg,.top #tally svg{width:15px;height:15px}
+ .top .hull i{height:3px;margin-top:3px}
+ #game #story{max-width:85vw}
+}
+@media(max-width:640px) and (orientation:landscape){
+ .top #waveTitle{display:none}
+ .top .wave{min-width:95px}
+ .top .wave>div{justify-content:center}
+ .top .wave #steps{gap:1px}
+ .top .wave #steps i{min-width:2px}
+ .top .systems .toolbar :is(button,#speed){width:34px}
+}
+@media(max-width:710px) and (orientation:portrait), (max-width:497px){
+ .top{grid-template-columns:auto auto;justify-content:space-between}
+ .top #stages{position:absolute;left:50%;transform:translateX(-50%);top:53px}
+ .top #stages:active{transform:translateX(-50%) scale(.96)}
+ #game #story{max-width:92vw}
+ .top .hull{width:56px;font-size:10px}
+ .top .hull b,.top .parts,.top #tally{font-size:12px}
+ .top #tally,.top .parts{gap:4px}
+ .top .systems .toolbar :is(button,#speed){width:35px}
+ .top #tally{padding:0 6px}
+ .top .parts svg,.top #tally svg{width:15px;height:15px}
+}
+@media(max-width:450px){
+ .top #tally{position:absolute;top:calc(100% + 7px);left:0;padding:0 9px;border-radius:5px;height:43px;background:var(--glass);border:1px solid var(--rimlight)}
+ .top #tally:before{display:none}
+ .top #stages{left:auto;right:0;transform:none}
+ .top #stages:active{transform:scale(.96)}
+ .top #combo{left:0;right:auto}
+}
+@media(max-width:373px){
+ .top .parts,.top #tally{gap:2px}
+ .top .systems .toolbar :is(button,#speed){width:30px}
+ .top .instruments .stats,.top #tally{padding:0 5px}
+ .top .hull{width:46px}
+ .top #tally svg,.top .parts svg{width:14px}
+ .pauseTools button{font-size:11px}
+}
+@media(max-height:440px){
+ #dialog.paused{padding:14px 17px}
+ #dialog.paused h2{font-size:20px}
+ .pauseTools{margin-top:10px}
+ .pauseTools button{padding:8px 1px;gap:4px}
+ #dialog.paused .row:last-child{margin-top:11px}
+}
+@media(prefers-reduced-motion:reduce){
+ button,#preferences[open]{transition:none}
+}
+
+
+/* One settings sheet. Only the active section scrolls so Close, the tabs
+   and Done never leave the screen when an iPhone rotates. */
+#preferences{
+ --insetX:max(12px,env(safe-area-inset-left),env(safe-area-inset-right));
+ --insetY:max(14px,env(safe-area-inset-top),env(safe-area-inset-bottom));
+ --gutter:clamp(18px,2.1vw,31px);--choose:44px;
+ width:min(740px,calc(100vw - 2 * var(--insetX)));
+ height:min(490px,calc(100dvh - 2 * var(--insetY)));
+ max-width:none;max-height:none;overflow:hidden;overscroll-behavior:contain;
+ position:fixed;inset:0;margin:auto;padding:0 var(--gutter);
+ border:1px solid #d4e7ff4a;border-radius:13px;color:#fff;
+ background:linear-gradient(135deg,#1c3046fc,#0c192afa 86%);
+ box-shadow:0 22px 95px #0008,inset 0 1px #eed99f21;
+ font-size:15px;line-height:1.3;text-align:left
+}
+#preferences[open]{display:grid;grid-template-rows:auto auto minmax(0,1fr) auto}
+#preferences::backdrop{background:#030d20a1;-webkit-backdrop-filter:blur(7px);backdrop-filter:blur(7px)}
+#preferences :is(button,input):focus-visible{outline-offset:-3px;outline-color:#fff0b3}
+#preferences :is([aria-selected=true],[aria-pressed=true],#prefDone):focus-visible{outline-color:#4a300f}
+#preferences button{font-weight:670}
+#preferences button:disabled{opacity:.61}
+#preferences svg{width:19px;height:19px}
+.prefHeading,.prefRow,#preferences footer,#modePrompt,#modePrompt>div{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.prefHeading{padding:18px 0 14px}
+#prefTitle{font-size:30px;line-height:1.2}
+:lang(en) #prefTitle,:lang(en) #dialog:not(.victory,.final,.rankPanel) #modalTitle{font-style:italic}
+#prefClose{width:44px;height:44px;margin-right:-8px;color:#e4e9ef;border-radius:6px}
+#prefClose svg{height:23px;width:23px}
+#prefTabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+#prefTabs button{
+ color:#d7e1ea;background:#fff1;height:var(--choose);border:1px solid #b9dbff18;
+ gap:9px;border-radius:5px;font-size:15px
+}
+#prefTabs [aria-selected=true],#preferences .segments [aria-pressed=true],#modeYes{
+ color:var(--night);background:var(--amber);box-shadow:inset 0 1px #ffecb4,0 1px 6px #0002
+}
+.prefPages{min-height:0;display:grid;grid-template-rows:minmax(0,1fr);margin-top:11px;min-width:0}
+.prefPages>section{
+ display:flex;flex-direction:column;min-width:0;min-height:0;
+ overflow:auto;overflow-x:hidden;touch-action:pan-y;overscroll-behavior:contain;
+ scrollbar-color:#5c728b transparent;scrollbar-width:thin;
+ margin-right:calc(-.62 * var(--gutter));padding-right:calc(.62 * var(--gutter))
+}
+.prefPages>section>*{flex-shrink:0}
+.prefRow{flex:auto;min-height:calc(var(--choose) + 14px);padding:6px 0}
+.prefRow+.prefRow,#modePrompt+.prefRow,#levels+.prefRow{border-top:1px solid #e0edff20}
+.prefRow b,.prefRow>label{font-weight:660}
+.prefRow small{font-size:12px;font-weight:510;color:var(--sub);margin-top:4px;display:block}
+.prefRow small:empty{display:none}
+.segments{
+ display:flex;padding:3px;background:#040f205c;border:1px solid #c4d6f32b;
+ border-radius:6px;gap:3px;flex-shrink:0;color:#e0e9f2
+}
+.segments button{
+ min-height:calc(var(--choose) - 6px);border-radius:4px;flex:1;min-width:88px;
+ font-size:14px;padding:0 10px;gap:7px
+}
+#languages button{min-width:111px}
+#chooseThreat button{min-width:102px}
+#preferences .breaker{
+ min-height:var(--choose);gap:11px;color:var(--sub);
+ font-size:14px;padding:0 6px 0 11px;border-radius:6px
+}
+.breaker i{
+ position:relative;width:45px;height:25px;background:#495a70;
+ box-shadow:inset 0 0 0 1px #d1edff25;border-radius:21px;transition:background .16s
+}
+.breaker i:after{
+ position:absolute;left:4px;top:4px;width:17px;height:17px;border-radius:50%;
+ background:white;content:'';transition:transform .17s ease-in-out
+}
+#preferences .breaker:is([aria-checked=true],[aria-pressed=true]){color:var(--gold)}
+.breaker:is([aria-checked=true],[aria-pressed=true]) i{background:var(--gold)}
+.breaker:is([aria-checked=true],[aria-pressed=true]) i:after{background:var(--night);transform:translateX(20px)}
+#modePrompt{background:#ffbd4421;border-left:3px solid var(--gold);padding:8px 12px;gap:12px;border-radius:3px}
+#confirmText{color:#ffebcf;font-size:13px;line-height:1.36}
+#modePrompt button,.prefAction{border:1px solid var(--rimlight);border-radius:5px;padding:0 16px;font-size:14px;min-height:var(--choose)}
+#levels{display:grid;grid-template-columns:1fr 1fr;gap:6px 32px;padding:6px 0 12px;flex:auto;align-items:center}
+#levels label{display:flex;align-items:center;min-width:0;gap:10px;font-size:14px;font-weight:640}
+#levels label span{min-width:4.4em}
+#levels input{
+ flex:1;appearance:none;-webkit-appearance:none;min-width:0;width:100%;height:var(--choose);margin:0;
+ background:linear-gradient(to right,var(--gold) var(--value),#829ab863 var(--value)) 0 center/100% 4px no-repeat;
+ border-radius:5px;cursor:pointer;touch-action:none;accent-color:var(--gold)
+}
+#levels input::-webkit-slider-thumb{
+ -webkit-appearance:none;appearance:none;border-radius:50%;background:var(--paper);border:2px solid #ffc354;
+ height:18px;width:18px;box-shadow:0 2px 5px #060b174d
+}
+#levels input::-moz-range-thumb{background:var(--paper);border:2px solid #ffc354;height:15px;width:15px}
+#levels output{width:2.1em;text-align:right;color:var(--gold);font-variant-numeric:tabular-nums;font-size:13px;flex:none}
+.tiltRow:has([hidden]){display:none}
+#fullscreen{min-width:96px;color:var(--paper)}
+#automatic{margin:1px 0 9px;background:#d6e6fc0a;border:1px solid var(--rimlight)}
+#automatic span{font-weight:550;font-size:13px;color:var(--sub);margin-left:auto}
+#weatherGrid{flex:auto;display:grid;gap:6px;grid-template-columns:repeat(4,minmax(0,1fr));padding-bottom:10px}
+#weatherGrid button{
+ display:flex;gap:9px;justify-content:flex-start;text-align:left;
+ padding:5px 12px;background:#bfcdf50c;border:1px solid #b7d2ee26;border-radius:5px;
+ min-width:0;white-space:normal;line-height:1.19;min-height:48px
+}
+#weatherGrid button svg{color:#ffdb8a;width:21px;height:21px}
+#weatherGrid button:nth-child(n+10):nth-child(-n+13) svg{color:#badeff}
+#weatherGrid b{font-weight:690;font-size:13px;display:block}
+#weatherGrid small{display:block;font-size:11px;font-weight:570;color:var(--sub);margin-top:2px}
+#prefWeather button[aria-pressed=true]{box-shadow:inset 3px 0 var(--gold);border-color:#ffd577ad;background:#efac2f1f;color:var(--gold)}
+#preferences:has(#modePrompt:not([hidden])) footer{display:none}
+#preferences footer{min-height:80px;border-top:1px solid var(--rimlight)}
+#prefHint{font-weight:500;color:var(--sub);font-size:13px;line-height:1.3;text-wrap:balance}
+#preferences #prefDone{
+ height:46px;min-width:143px;flex:none;transform:skewX(-10deg);margin:0 5px;
+ gap:14px;font-size:16px;font-weight:760
+}
+#prefDone span{transform:skewX(10deg)}
+#prefDone svg{stroke-width:2.4}
+#prefDone:hover{filter:brightness(1.09)}
+@media(hover:hover){
+ #preferences button:not([aria-pressed=true],[aria-selected=true],:disabled,#modeYes,#prefDone):hover{background-color:#fff2}
+}
+@media(prefers-reduced-motion:no-preference){
+ #preferences[open]{animation:appear .17s ease-out}
+ @keyframes appear{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:none}}
+}
+@media(max-height:530px){
+ #preferences{--insetY:max(7px,env(safe-area-inset-top),env(safe-area-inset-bottom));--choose:41px;--gutter:17px}
+ #prefTitle{font-size:24px}
+ .prefHeading{padding:3px 0}
+ #prefTabs button{font-size:14px}
+ .prefPages{margin-top:6px}
+ .prefRow{min-height:calc(var(--choose) + 9px);padding:4px 0}
+ #preferences footer{min-height:58px}
+ #preferences #prefDone{height:41px;min-width:114px;font-size:15px}
+ #levels{padding:2px 0 7px;gap:4px 26px}
+ #weatherGrid{gap:4px}
+ #weatherGrid button{padding:4px 8px;min-height:44px}
+ #automatic{margin-bottom:6px}
+ #modePrompt button{padding:0 10px}
+}
+@media(max-height:390px){
+ #preferences{--choose:38px;--gutter:14px;font-size:14px}
+ #prefClose{width:40px;height:38px}
+ #prefTitle{font-size:21px}
+ .prefHeading{padding:1px 0}
+ .prefPages{margin-top:3px}
+ #preferences footer{min-height:49px}
+ #preferences #prefDone{height:38px}
+ .prefRow{padding:3px 0}
+ #levels{gap:0 22px;padding:0 0 3px}
+ #weatherGrid button{min-height:42px}
+}
+@media(max-width:690px){
+ #prefTabs{gap:4px}
+ #prefTabs button{gap:5px;font-size:13px}
+ .segments button,#chooseThreat button{min-width:75px;padding:0 8px;font-size:13px}
+ #chooseThreat button i{display:none}
+ #prefHint,.prefRow small{font-size:11px}
+ #weatherGrid button{gap:6px;padding-inline:7px}
+ #weatherGrid button svg{width:18px;height:18px}
+ #weatherGrid b{font-size:12px}
+ #levels{column-gap:16px}
+ #levels label{font-size:12px;gap:5px}
+ #modePrompt{padding:6px 8px}
+ #confirmText{font-size:12px}
+ #modePrompt button{font-size:13px}
+}
+/* Fit all display and audio controls above Done in short landscape windows. */
+@media(min-width:531px) and (max-height:427px){
+ #prefDisplay:has(#tilt:not([hidden])){
+  display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(3,minmax(max-content,1fr))
+ }
+ #prefDisplay .prefRow:first-child,#prefDisplay .prefRow:last-child{grid-column:1/-1}
+ #prefDisplay:has(#tilt:not([hidden])) .prefRow:nth-child(2){padding-right:16px}
+ #prefDisplay .tiltRow{padding-left:16px;position:relative}
+ #prefDisplay .tiltRow:before{content:'';position:absolute;top:19%;height:62%;left:0;width:1px;background:var(--rimlight)}
+ #prefDisplay .tiltRow small{font-size:11px}
+ #prefAudio .prefRow{min-height:40px;padding:2px 0}
+ #levels{gap:0 16px;padding:0 0 2px}
+ #levels input{height:34px}
+}
+@media(max-width:530px){
+ #preferences{--insetX:max(8px,env(safe-area-inset-right),env(safe-area-inset-left));--gutter:13px;--choose:44px;
+  font-size:14px;height:min(623px,calc(100dvh - 2 * var(--insetY)))}
+ #prefTitle{font-size:24px}
+ .prefHeading{padding:8px 0}
+ #prefTabs button{flex-direction:column;gap:4px;height:58px;font-size:12px}
+ #prefTabs button svg{height:18px;width:18px}
+ .segments button,#chooseThreat button,#languages button{min-width:0;padding:0 9px;font-size:13px}
+ .prefRow:has(.segments),#modePrompt{flex-direction:column;align-items:stretch;gap:7px;justify-content:center;padding-block:10px}
+ #levels{grid-template-columns:1fr;gap:1px;padding:3px 0 5px}
+ #levels label{font-size:14px}
+ #levels output{font-size:12px}
+ #modePrompt>div{justify-content:flex-end;gap:6px}
+ #modePrompt button{padding:0 12px}
+ #automatic{padding:0 10px}
+ #automatic span{font-size:11px}
+ #weatherGrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #weatherGrid button{min-height:52px;padding:7px 10px;gap:9px}
+ #weatherGrid b{font-size:13px}
+ #preferences footer{min-height:66px}
+ #prefHint{font-size:12px}
+ #preferences #prefDone{font-size:14px;min-width:101px;height:43px;gap:7px}
+}
+@media(prefers-reduced-motion:reduce){.breaker i,.breaker i:after{transition:none}}
 </style>
 <body class="booting">
 <main id="game">
@@ -1825,23 +2067,25 @@ body.inspecting #veil,body.inspecting #game>:not(#world),body.inspecting #arriva
 <canvas id="hud"></canvas>
 <div id="pins"></div>
 <div class="top">
- <div class="stats glass">
-   <span data-icon="shield" class="health"></span>
-   <div class="hull"><span data-zh="P17 本车 ">P17 <b id="hp">100</b></span><i><em id="bar"></em></i></div>
+ <div class="instruments glass">
+ <div class="stats">
+   <span aria-hidden="true" class="health"></span>
+   <div class="hull" title="P17 hull" data-zh-title="本车耐久"><span>P17 <b id="hp">100</b></span><i><em id="bar"></em></i></div>
    <span class="parts" title="Parts for upgrades and repairs" data-zh-title="改装与维修共用零件"><span data-icon="kit"></span><b id="coins">125</b></span>
  </div>
- <button id="tally" class="glass" title="Leaderboard · K" data-zh-title="游戏排行 · K" aria-label="Score and leaderboard" data-zh-label="积分与游戏排行"><span data-icon="star"></span><strong id="score">0</strong><small data-zh="积分">PTS</small><em id="combo" hidden></em><span class="rankTab"><span data-icon="trophy"></span><span data-zh="游戏排行">Leaderboard</span></span></button>
+ <button id="tally" title="Leaderboard · K" data-zh-title="游戏排行 · K" aria-label="Score and leaderboard" data-zh-label="积分与游戏排行"><span data-icon="trophy"></span><strong id="score">0</strong><small data-zh="积分">PTS</small><em id="combo" hidden></em><span class="rankTab"><span data-zh="游戏排行">Leaderboard</span></span></button>
+ </div>
  <button class="wave glass" id="stages" title="Waves and progress · L" data-zh-title="关卡与进度 · L" aria-label="Waves and progress" data-zh-label="关卡与进度">
   <div><span id="wave"></span><strong id="waveTitle"></strong></div><div id="steps"></div>
  </button>
+ <div class="systems">
  <div class="toolbar glass">
-  <button id="language" aria-label="切换至中文" lang="zh-CN">中文</button>
-  <button id="help" aria-label="How to play" data-zh-label="操作说明" title="How to play · ?" data-zh-title="操作说明 · ?" data-icon="help"></button>
-  <button id="audio" aria-label="Sound" data-zh-label="音效开关" title="Toggle sound" data-zh-title="开关音效" data-icon="sound"></button>
   <button id="speed" aria-label="Change speed" data-zh-label="切换倍速" title="Change speed · V" data-zh-title="切换倍速 · V">1×</button>
   <button id="pause" title="Pause · Esc" data-zh-title="暂停 · Esc" aria-label="Pause" data-zh-label="暂停" data-icon="pause"></button>
  </div>
- <button id="sky" class="glass" title="Weather, audio and language · T" data-zh-title="天气 · 视听设置" aria-label="Settings" data-zh-label="天气与视听设置"></button>
+ <button class="glass" id="settings" aria-haspopup="dialog" aria-controls="preferences" title="Settings / 设置 · T" data-zh-title="设置 · T" aria-label="Settings" data-zh-label="设置" data-icon="gear"></button>
+ </div>
+ <div id="sky"></div>
 </div>
 <div id="radio" class="glass" hidden role="status" aria-live="polite" aria-atomic="true"><span class="rf" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><strong id="callsign"></strong><span id="speech"></span></div>
 <div id="story" role="status" hidden></div>
@@ -1939,15 +2183,10 @@ body.inspecting #veil,body.inspecting #game>:not(#world),body.inspecting #arriva
 </svg>
 </h1>
   <div class="kicker"><span data-zh="停车场塔防">PARKING LOT DEFENSE</span></div>
-  <div id="chooseThreat" hidden role="group" aria-label="Difficulty" data-zh-label="难度">
-   <button data-mode="easy" aria-pressed="false"><i></i><span data-zh="休闲">Easy</span></button>
-   <button data-mode="standard" aria-pressed="true"><i></i><span data-zh="标准">Standard</span></button>
-   <button data-mode="expert" aria-pressed="false"><i></i><span data-zh="专家">Expert</span></button>
-  </div>
   <div id="load"><div><div id="loading" role="status" data-zh="正在载入三维停车场">Loading the parking lot</div><div id="progress"><i></i></div></div></div>
   <div id="launchActions" hidden>
-   <button id="briefing"><svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" aria-hidden="true"><path d="M2 5q5-2 10 1 5-3 10-1v14q-5-2-10 1-5-3-10-1ZM12 6v14"/></svg><b data-zh="操作教学">Learn to play</b></button>
-   <button id="skipIntro"><b data-zh="跳过，直接进入">Skip to game</b><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="3" fill="none" aria-hidden="true"><path d="m4 5 7 7-7 7m9-14 7 7-7 7"/></svg></button>
+   <button id="skipIntro"><b data-zh="进入游戏">Play</b><span data-icon="forward"></span></button>
+   <button id="briefing"><span data-icon="book"></span><b data-zh="操作教学">Tutorial</b></button>
   </div>
  </div>
  <span id="tiltNote" role="status" hidden></span>
@@ -1976,11 +2215,70 @@ body.inspecting #veil,body.inspecting #game>:not(#world),body.inspecting #arriva
  </div>
 </section>
 <nav id="entryTools" aria-label="Intro controls" data-zh-label="开场设置" hidden>
- <button id="viewModels" aria-label="3D field guide" data-zh-label="三维图鉴"><span data-icon="kit"></span><b data-zh="三维图鉴">3D Field Guide</b></button>
- <button id="tilt" hidden aria-label="Tilt to look around" data-zh-label="倾斜设备移动封面" title="Tilt to look around" data-zh-title="倾斜设备移动封面" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7.5" y="3" width="9" height="18" rx="2" transform="rotate(21 12 12)"/><path d="m4 5-2 3 3 1m15 10 2-3-3-1M11 17h.4"/></svg></button>
- <button id="introAudio"></button><button id="introLanguage"></button>
+ <button id="viewModels" aria-label="3D field guide" data-zh-label="三维图鉴"><span data-icon="kit"></span><b data-zh="三维图鉴">Field Guide</b></button>
+ <button id="entrySettings" aria-label="Settings" data-zh-label="设置" aria-haspopup="dialog" aria-controls="preferences" title="Settings / 设置 · T" data-zh-title="设置 · T"><span data-icon="gear"></span><b data-zh="设置">Settings</b></button>
  <button id="lessonSkip" hidden><b data-zh="跳过">Skip</b><span data-icon="forward"></span></button>
 </nav>
+<dialog id="preferences" aria-labelledby="prefTitle">
+ <header class="prefHeading">
+  <h2 id="prefTitle" data-zh="设置">Settings</h2>
+  <button id="prefClose" data-icon="close" aria-label="Close settings" data-zh-label="关闭设置"></button>
+ </header>
+ <nav id="prefTabs" role="tablist" aria-label="Categories" data-zh-label="设置类别">
+  <button id="tabGame" role="tab" aria-selected="true" aria-controls="prefGame" tabindex="0"><span data-icon="gamepad"></span><span data-zh="游戏">Game</span></button>
+  <button id="tabAudio" role="tab" aria-selected="false" aria-controls="prefAudio" tabindex="-1"><span data-icon="sound"></span><span data-zh="音频">Audio</span></button>
+  <button id="tabDisplay" role="tab" aria-selected="false" aria-controls="prefDisplay" tabindex="-1"><span data-icon="display"></span><span data-zh="画面">Display</span></button>
+  <button id="tabWeather" role="tab" aria-selected="false" aria-controls="prefWeather" tabindex="-1"><span data-icon="sun"></span><span data-zh="天气">Weather</span></button>
+ </nav>
+ <div class="prefPages">
+  <section id="prefGame" role="tabpanel" aria-labelledby="tabGame">
+   <div class="prefRow"><b id="langLabel" data-zh="语言">Language</b>
+    <div class="segments" role="group" id="languages" aria-labelledby="langLabel">
+     <button lang="en" data-lang="en">English</button><button lang="zh-CN" data-lang="zh">简体中文</button>
+    </div>
+   </div>
+   <div class="prefRow difficulty">
+    <div><b data-zh="难度">Difficulty</b><small id="ruleHint"></small></div>
+    <div id="chooseThreat" class="segments" role="group" aria-label="Difficulty" data-zh-label="难度">
+   <button data-mode="easy" aria-pressed="false"><i></i><span data-zh="休闲">Easy</span></button>
+   <button data-mode="standard" aria-pressed="true"><i></i><span data-zh="标准">Standard</span></button>
+   <button data-mode="expert" aria-pressed="false"><i></i><span data-zh="专家">Expert</span></button>
+  </div>
+   </div>
+   <div id="modePrompt" hidden>
+    <p id="confirmText" role="status"></p>
+    <div><button id="modeNo" data-zh="取消">Cancel</button><button id="modeYes" data-zh="重新开始">Start over</button></div>
+   </div>
+   <div class="prefRow"><b id="soundLabel" data-zh="游戏声音">Sound</b><button class="breaker" id="master" role="switch" aria-labelledby="soundLabel"></button></div>
+  </section>
+  <section id="prefAudio" role="tabpanel" aria-labelledby="tabAudio" hidden>
+   <div id="levels"></div>
+   <div class="prefRow comms"><b id="radioLabel" data-zh="车队电台">Fleet radio</b>
+    <div id="chatter" role="group" class="segments" aria-labelledby="radioLabel">
+     <button data-channel="1" data-zh="全部">All</button><button data-channel="2" data-zh="仅预警">Alerts</button><button data-channel="0" data-zh="关闭">Off</button>
+    </div>
+   </div>
+   <div class="prefRow"><b id="captionLabel" data-zh="电台字幕">Radio captions</b><button class="breaker" role="switch" id="captions" aria-labelledby="captionLabel"></button></div>
+  </section>
+  <section id="prefDisplay" role="tabpanel" aria-labelledby="tabDisplay" hidden>
+   <div class="prefRow"><b id="displayLabel" data-zh="画面精度">Graphics</b>
+    <div id="quality" role="group" class="segments" aria-labelledby="displayLabel">
+     <button data-quality="0" data-zh="自适应">Auto</button><button data-quality="1" data-zh="超清">Ultra</button><button data-quality="2" data-zh="省电">Eco</button>
+    </div>
+   </div>
+   <div class="prefRow"><b id="shakeLabel" data-zh="镜头震动">Camera shake</b><button id="shake" class="breaker" role="switch" aria-labelledby="shakeLabel"></button></div>
+   <div class="prefRow tiltRow"><div><b id="tiltLabel" data-zh="封面体感">Cover tilt</b><small id="tiltStatus"></small></div>
+    <button id="tilt" class="breaker" hidden aria-labelledby="tiltLabel" aria-describedby="tiltStatus" aria-pressed="false"></button>
+   </div>
+   <div class="prefRow"><div><b id="fullLabel" data-zh="全屏模式">Full screen</b><small id="orient" role="status"></small></div><button class="prefAction" id="fullscreen" aria-describedby="fullLabel orient"></button></div>
+  </section>
+  <section id="prefWeather" role="tabpanel" aria-labelledby="tabWeather" hidden>
+   <button id="automatic" class="prefAction"></button>
+   <div id="weatherGrid" role="group" aria-label="Time and weather" data-zh-label="时间与天气"></div>
+  </section>
+ </div>
+ <footer><div id="prefHint"></div><button class="primary" id="prefDone"><span data-zh="完成">Done</span><span data-icon="forward"></span></button></footer>
+</dialog>
 <section id="showroom" role="dialog" aria-modal="true" aria-labelledby="unitTitle" hidden>
  <header>
   <div class="indexmark"><i></i> ANCHOR <b>17</b><span data-zh="三维图鉴">FIELD GUIDE</span></div>
@@ -2083,9 +2381,9 @@ body.inspecting #veil,body.inspecting #game>:not(#world),body.inspecting #arriva
  }
  function toggle(){
   const active=!cover.hidden&&!document.hidden&&!document.body.classList.contains('inspecting');
-  live=active&&!reduce.matches;tilt.hidden=!live||!supported;
-  tilt.setAttribute('aria-pressed',String(enabled&&live));
-  tilt.toggleAttribute('data-motion-pending',live&&enabled&&!granted);
+  live=active&&!reduce.matches;tilt.hidden=!supported||reduce.matches;
+  tilt.setAttribute('aria-pressed',String(enabled&&!reduce.matches));
+  tilt.toggleAttribute('data-motion-pending',enabled&&!granted&&!reduce.matches);
   const want=live&&enabled;
   if(want!==tracking){
    if(want)window.addEventListener('deviceorientation',turn,{passive:true});
@@ -2100,14 +2398,15 @@ body.inspecting #veil,body.inspecting #game>:not(#world),body.inspecting #arriva
   $('tiltNote').hidden=true;centre();toggle()
  }
  async function permit(){
-  if(pending||!ask||granted||!live)return;
+  const panel=$('preferences');
+  if(pending||!ask||granted||(!live&&!panel.open))return;
   const own=++seq;
   pending=true;
   let ok=false;
   // Safari can present this dialog only in a user activation handler.
   try{ok=(await sensor.requestPermission())==='granted'}catch{}finally{pending=false}
-  if(own!==seq||!live)return;
-  granted=ok;preference(ok);
+  if(own!==seq||(!live&&!panel.open))return;
+  granted=ok;preference(ok);tilt.toggleAttribute('data-denied',!ok);
   if(!ok){
    const note=$('tiltNote');note.hidden=false;
    note.textContent=document.documentElement.lang==='en'?'Tilt unavailable. Drag the artwork.':'体感未开启，可直接拖动封面。';
@@ -2460,7 +2759,7 @@ body.inspecting #veil,body.inspecting #game>:not(#world),body.inspecting #arriva
  }catch{remove()}
 })();
 </script>
-<script src="./lot/23dd6f540cb675e9fc76.js"></script>
+<script src="./lot/8807e4dd0d33e27c3626.js"></script>
 </body><!--
 白昼锚点 / ANCHOR 17
 本地交互原型  ·  Prototype for local evaluation
